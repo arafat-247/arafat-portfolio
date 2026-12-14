@@ -137,9 +137,9 @@
       "article_id": "5d7f4c97a6f6de5833aa",
       "title": "3 Public Universities: VCs’ greetings to BNP leaders raise ethical questions",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679199+00:00",
+      "last_checked": "2026-12-14T18:00:34.609274+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:00.941516+00:00",
+      "last_success": "2026-12-14T18:00:37.975342+00:00",
       "failures": 0,
       "error": "",
       "fallback_candidate": true
@@ -3170,9 +3170,9 @@
     },
     "https://www.thedailystar.net/news/bangladesh/news/culture-not-easy-its-political-well-artistic-4265761": {
       "discovered_at": "2026-09-06T12:27:00.834581+00:00",
-      "last_checked": "2026-12-07T09:54:17.803859+00:00",
+      "last_checked": "2026-12-14T18:00:34.609269+00:00",
       "status": "saved",
-      "last_success": "2026-12-07T09:54:21.251173+00:00",
+      "last_success": "2026-12-14T18:00:37.370606+00:00",
       "failures": 0,
       "error": "",
       "article_id": "50c0946db1b351f9cd98",
@@ -4850,9 +4850,9 @@
       "discovered_at": "2026-10-09T00:23:38.563600+00:00",
       "author_listing": true,
       "fallback_candidate": true,
-      "last_checked": "2026-12-14T05:05:54.679249+00:00",
+      "last_checked": "2026-12-14T18:00:34.609302+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:23.051438+00:00",
+      "last_success": "2026-12-14T18:01:00.497836+00:00",
       "failures": 0,
       "error": "",
       "article_id": "e5420c5af2374795bfd8",
@@ -5598,9 +5598,9 @@
       "discovered_at": "2026-10-11T13:28:42.751684+00:00",
       "author_listing": true,
       "fallback_candidate": true,
-      "last_checked": "2026-12-14T05:05:54.679247+00:00",
+      "last_checked": "2026-12-14T18:00:34.609301+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:21.227772+00:00",
+      "last_success": "2026-12-14T18:01:00.042406+00:00",
       "failures": 0,
       "error": "",
       "article_id": "d8e19630cabfdf5ce511",
@@ -5609,82 +5609,82 @@
     "https://www.thedailystar.net/news/crime-justice/news/bnp-leader-accused-leading-crowd-besiege-police-station-thakurgaon-4296046": {
       "discovered_at": "2026-10-11T13:30:24.380248+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803913+00:00",
+      "last_checked": "2026-12-14T18:00:34.609303+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/crime-justice/news/ayas-3-others-remanded-over-attempt-deface-tagore-graffiti-4296041": {
       "discovered_at": "2026-10-11T13:30:24.380251+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803914+00:00",
+      "last_checked": "2026-12-14T18:00:34.609304+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/crime-justice/news/10-accused-bogura-over-santal-youths-alleged-killing-after-theft-claim-4296011": {
       "discovered_at": "2026-10-11T13:30:24.380254+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803916+00:00",
+      "last_checked": "2026-12-14T18:00:34.609305+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/crime-justice/news/palak-says-war-prosecution-accuses-defence-delaying-july-uprising-case-4295931": {
       "discovered_at": "2026-10-11T13:30:24.380257+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803917+00:00",
+      "last_checked": "2026-12-14T18:00:34.609306+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/crime-justice/news/ex-dmp-chief-former-al-mp-indicted-over-killing-mugdho-10-others-4295901": {
       "discovered_at": "2026-10-11T13:30:24.380260+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803918+00:00",
+      "last_checked": "2026-12-14T18:00:34.609307+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/education/news/ugc-chairman-elected-chairperson-the-governing-board-south-asian-university-4296076": {
       "discovered_at": "2026-10-11T13:30:24.380311+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803919+00:00",
+      "last_checked": "2026-12-14T18:00:34.609308+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/opinion/views/news/strengthening-consumer-protection-must-go-beyond-mobile-court-raids-4296026": {
       "discovered_at": "2026-10-11T13:30:24.380437+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803921+00:00",
+      "last_checked": "2026-12-14T18:00:34.609309+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/opinion/editorial/news/why-cant-the-state-keep-girls-safe-4296036": {
       "discovered_at": "2026-10-11T13:30:24.380466+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803922+00:00",
+      "last_checked": "2026-12-14T18:00:34.609309+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/crime-justice/news/high-court-says-not-every-demand-money-husband-amounts-dowry-4296186": {
       "discovered_at": "2026-10-11T15:42:25.699019+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803923+00:00",
+      "last_checked": "2026-12-14T18:00:34.609310+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/education/news/ugc-led-panel-review-public-university-admission-english-medium-students-milon-4296191": {
       "discovered_at": "2026-10-11T15:42:25.699082+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803924+00:00",
+      "last_checked": "2026-12-14T18:00:34.609311+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 9
+      "failures": 10
     },
     "https://www.thedailystar.net/news/crime-justice/news/3-arrested-allegedly-demanding-tk-50-lakh-monthly-gulshan-society-4296476": {
       "discovered_at": "2026-10-11T20:18:19.752564+00:00",
@@ -5922,9 +5922,9 @@
       "discovered_at": "2026-10-12T16:09:35.333082+00:00",
       "author_listing": true,
       "fallback_candidate": true,
-      "last_checked": "2026-12-14T05:05:54.679246+00:00",
+      "last_checked": "2026-12-14T18:00:34.609300+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:20.463385+00:00",
+      "last_success": "2026-12-14T18:00:58.786708+00:00",
       "failures": 0,
       "error": "",
       "article_id": "67107632b302b3dbb406",
@@ -6925,9 +6925,9 @@
     "https://www.thedailystar.net/weekend-read/news/durga-puja-the-joy-coming-home-4300376": {
       "discovered_at": "2026-10-16T19:04:58.630781+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679245+00:00",
+      "last_checked": "2026-12-14T18:00:34.609299+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:20.205776+00:00",
+      "last_success": "2026-12-14T18:00:58.110701+00:00",
       "failures": 0,
       "error": "",
       "article_id": "5548be2014e299c9f494",
@@ -6936,9 +6936,9 @@
     "https://www.thedailystar.net/opinion/views/news/give-ssc-students-who-failed-second-chance-fix-the-learning-gaps-too-4301156": {
       "discovered_at": "2026-10-18T07:25:41.276257+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679244+00:00",
+      "last_checked": "2026-12-14T18:00:34.609299+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:19.477397+00:00",
+      "last_success": "2026-12-14T18:00:57.020910+00:00",
       "failures": 0,
       "error": "",
       "article_id": "b8b676dd8f69ae866fd3",
@@ -6947,9 +6947,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/govt-plans-tk-21900cr-digital-makeover-schools-4305456": {
       "discovered_at": "2026-10-23T15:59:11.018129+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679243+00:00",
+      "last_checked": "2026-12-14T18:00:34.609298+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:17.740114+00:00",
+      "last_success": "2026-12-14T18:00:56.624286+00:00",
       "failures": 0,
       "error": "",
       "article_id": "1e216598b1bbf4540586",
@@ -6958,9 +6958,9 @@
     "https://www.thedailystar.net/news/crime-justice/news/bewildering-convictions-4306696": {
       "discovered_at": "2026-10-24T22:06:04.679787+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679241+00:00",
+      "last_checked": "2026-12-14T18:00:34.609297+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:16.158764+00:00",
+      "last_success": "2026-12-14T18:00:55.754796+00:00",
       "failures": 0,
       "error": "",
       "article_id": "f053bdc98a50af3a6424",
@@ -6969,9 +6969,9 @@
     "https://www.thedailystar.net/opinion/views/news/police-and-media-have-no-right-shame-detainees-4306606": {
       "discovered_at": "2026-10-25T05:11:43.602856+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679240+00:00",
+      "last_checked": "2026-12-14T18:00:34.609296+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:16.874806+00:00",
+      "last_success": "2026-12-14T18:00:54.366881+00:00",
       "failures": 0,
       "error": "",
       "article_id": "4cb8e463fbbba5db4753",
@@ -6980,9 +6980,9 @@
     "https://www.thedailystar.net/news/crime-justice/news/who-protects-families-when-they-report-child-sexual-abuse-4307126": {
       "discovered_at": "2026-10-25T13:59:13.885333+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679239+00:00",
+      "last_checked": "2026-12-14T18:00:34.609295+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:16.523191+00:00",
+      "last_success": "2026-12-14T18:00:53.376127+00:00",
       "failures": 0,
       "error": "",
       "article_id": "4b7f5a04c1f9d304e9c3",
@@ -6991,9 +6991,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/schools-pupils-down-4307476": {
       "discovered_at": "2026-10-25T22:33:49.592360+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679238+00:00",
+      "last_checked": "2026-12-14T18:00:34.609294+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:15.237091+00:00",
+      "last_success": "2026-12-14T18:00:52.451803+00:00",
       "failures": 0,
       "error": "",
       "article_id": "5770ba9b03ea548d53f5",
@@ -7002,9 +7002,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/five-universities-student-unions-hog-headlines-wrong-reasons-4308396": {
       "discovered_at": "2026-10-26T21:50:52.317602+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679237+00:00",
+      "last_checked": "2026-12-14T18:00:34.609293+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:14.265134+00:00",
+      "last_success": "2026-12-14T18:00:52.795992+00:00",
       "failures": 0,
       "error": "",
       "article_id": "3ff1849a6f11de1fecae",
@@ -7013,9 +7013,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/digital-trail-track-learning-gaps-4308286": {
       "discovered_at": "2026-10-26T21:50:52.317622+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679235+00:00",
+      "last_checked": "2026-12-14T18:00:34.609292+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:12.164894+00:00",
+      "last_success": "2026-12-14T18:00:49.830724+00:00",
       "failures": 0,
       "error": "",
       "article_id": "8f69af16d90af1e74d95",
@@ -7025,8 +7025,8 @@
       "discovered_at": "2026-10-28T13:42:25.553458+00:00",
       "author_listing": true,
       "status": "saved",
-      "last_checked": "2026-12-14T05:05:54.679234+00:00",
-      "last_success": "2026-12-14T05:06:13.301632+00:00",
+      "last_checked": "2026-12-14T18:00:34.609292+00:00",
+      "last_success": "2026-12-14T18:00:51.201619+00:00",
       "failures": 0,
       "error": "",
       "article_id": "6d701b4e12b75f0f5b88",
@@ -7046,9 +7046,9 @@
     "https://www.thedailystar.net/news/education/news/hsc-pass-rate-hits-22-year-low-over-5-lakh-fail-4311876": {
       "discovered_at": "2026-10-31T08:54:01.370939+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679233+00:00",
+      "last_checked": "2026-12-14T18:00:34.609291+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:12.975054+00:00",
+      "last_success": "2026-12-14T18:00:50.254302+00:00",
       "failures": 0,
       "error": "",
       "article_id": "1e831214f242c8c2458f",
@@ -7058,9 +7058,9 @@
     "https://www.thedailystar.net/news/education/news/barishal-board-falls-hsc-top-bottom-three-years-4311926": {
       "discovered_at": "2026-10-31T15:20:26.523619+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679231+00:00",
+      "last_checked": "2026-12-14T18:00:34.609290+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:11.003996+00:00",
+      "last_success": "2026-12-14T18:00:49.374941+00:00",
       "failures": 0,
       "error": "",
       "article_id": "c2b8a4181c0d08967b27",
@@ -7070,9 +7070,9 @@
     "https://www.thedailystar.net/news/bangladesh/education/news/notre-dame-college-outdoes-five-education-boards-gpa-5-tally-4312126": {
       "discovered_at": "2026-10-31T19:30:26.382036+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679230+00:00",
+      "last_checked": "2026-12-14T18:00:34.609289+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:09.587908+00:00",
+      "last_success": "2026-12-14T18:00:48.831857+00:00",
       "failures": 0,
       "error": "",
       "article_id": "ad29a941248a80c61648",
@@ -7082,9 +7082,9 @@
     "https://www.thedailystar.net/news/education/news/only-half-the-students-pass-4312376": {
       "discovered_at": "2026-10-31T22:47:02.191983+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679227+00:00",
+      "last_checked": "2026-12-14T18:00:34.609287+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:07.473444+00:00",
+      "last_success": "2026-12-14T18:00:47.580376+00:00",
       "failures": 0,
       "error": "",
       "article_id": "b4f643ab08f4978e9d3a",
@@ -7094,9 +7094,9 @@
     "https://www.thedailystar.net/news/bangladesh/education/news/alim-technical-pass-rates-hit-2-decade-lows-4312446": {
       "discovered_at": "2026-10-31T22:47:02.191999+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679228+00:00",
+      "last_checked": "2026-12-14T18:00:34.609288+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:09.814048+00:00",
+      "last_success": "2026-12-14T18:00:48.318832+00:00",
       "failures": 0,
       "error": "",
       "article_id": "fa8f4e7a8f3e2f1c6366",
@@ -7106,9 +7106,9 @@
     "https://www.thedailystar.net/slow-reads/wisdom/news/death-the-metro-rail-and-the-questions-it-leaves-behind-4313146": {
       "discovered_at": "2026-11-02T02:31:32.024968+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679224+00:00",
+      "last_checked": "2026-12-14T18:00:34.609285+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:07.201693+00:00",
+      "last_success": "2026-12-14T18:00:46.464630+00:00",
       "failures": 0,
       "error": "",
       "article_id": "c22d60d8c47d588cab9d",
@@ -7117,9 +7117,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/zero-passes-twice-row-4313226": {
       "discovered_at": "2026-11-02T02:31:32.024987+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679226+00:00",
+      "last_checked": "2026-12-14T18:00:34.609286+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:06.332029+00:00",
+      "last_success": "2026-12-14T18:00:46.602399+00:00",
       "failures": 0,
       "error": "",
       "article_id": "83fea793fa8a2fc596c5",
@@ -7128,9 +7128,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/hsc-result-shock-deep-urban-rural-divide-laid-bare-4314171": {
       "discovered_at": "2026-11-03T01:56:20.229214+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679223+00:00",
+      "last_checked": "2026-12-14T18:00:34.609284+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:04.220258+00:00",
+      "last_success": "2026-12-14T18:00:44.791835+00:00",
       "failures": 0,
       "error": "",
       "article_id": "26f6393a89e8937b7ce9",
@@ -7139,9 +7139,9 @@
     "https://www.thedailystar.net/news/bangladesh/education/news/admission-schedule-medical-colleges-univs-mull-relief-hsc-retakers-4315036": {
       "discovered_at": "2026-11-03T22:18:54.250340+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679222+00:00",
+      "last_checked": "2026-12-14T18:00:34.609283+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:03.882455+00:00",
+      "last_success": "2026-12-14T18:00:43.801714+00:00",
       "failures": 0,
       "error": "",
       "article_id": "a068916fe31a02bcedaf",
@@ -7151,9 +7151,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/no-ai-guidelines-universities-4316876": {
       "discovered_at": "2026-11-06T00:16:19.801152+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679220+00:00",
+      "last_checked": "2026-12-14T18:00:34.609282+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:04.249057+00:00",
+      "last_success": "2026-12-14T18:00:44.413731+00:00",
       "failures": 0,
       "error": "",
       "article_id": "b30e8f2f4ac1141bf7b3",
@@ -7173,9 +7173,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/ugc-drafting-rules-foreign-univ-campuses-here-4319731": {
       "discovered_at": "2026-11-09T20:14:12.889998+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679219+00:00",
+      "last_checked": "2026-12-14T18:00:34.609282+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:10.640795+00:00",
+      "last_success": "2026-12-14T18:00:44.764718+00:00",
       "failures": 0,
       "error": "",
       "article_id": "157d1ddeb1e018f94df0",
@@ -9136,122 +9136,122 @@
     "https://www.thedailystar.net/news/bangladesh/rights/news/proposed-cyber-law-could-stifle-govt-criticism-4324046": {
       "discovered_at": "2026-11-15T20:24:26.843238+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753196+00:00",
+      "last_checked": "2026-12-14T18:00:34.609312+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/one-persons-reject-lifeline-another-4324051": {
       "discovered_at": "2026-11-15T20:24:26.843240+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753198+00:00",
+      "last_checked": "2026-12-14T18:00:34.609313+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/woman-stranded-no-mans-land-five-days-4324071": {
       "discovered_at": "2026-11-15T20:24:26.843243+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753199+00:00",
+      "last_checked": "2026-12-14T18:00:34.609314+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/crime-justice/news/2-killed-after-being-pushed-moving-bus-rangpur-4324351": {
       "discovered_at": "2026-11-16T00:19:36.081094+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803925+00:00",
+      "last_checked": "2026-12-14T18:00:34.609315+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/crime-justice/news/6-bgb-platoons-deployed-gopalganj-maintain-law-and-order-4324311": {
       "discovered_at": "2026-11-16T00:19:36.081096+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803926+00:00",
+      "last_checked": "2026-12-14T18:00:34.609316+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/crime-justice/news/2-lands-jail-juvie-after-body-8-yr-old-madrasa-recovered-toilet-4324271": {
       "discovered_at": "2026-11-16T00:19:36.081099+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803928+00:00",
+      "last_checked": "2026-12-14T18:00:34.609316+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/crime-justice/news/bnp-jubo-dal-offices-attacked-gopalganjs-tungipara-4324191": {
       "discovered_at": "2026-11-16T00:19:36.081102+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803929+00:00",
+      "last_checked": "2026-12-14T18:00:34.609317+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/crime-justice/news/four-journos-sent-jail-tangail-extortion-case-4324141": {
       "discovered_at": "2026-11-16T00:19:36.081121+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803930+00:00",
+      "last_checked": "2026-12-14T18:00:34.609318+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/8-die-dengue-4324841": {
       "discovered_at": "2026-11-16T00:19:36.081148+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803931+00:00",
+      "last_checked": "2026-12-14T18:00:34.609319+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/eight-more-die-measles-symptoms-4324846": {
       "discovered_at": "2026-11-16T00:19:36.081151+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803932+00:00",
+      "last_checked": "2026-12-14T18:00:34.609320+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/dscc-plans-regular-eviction-drives-dhanmondi-4324851": {
       "discovered_at": "2026-11-16T00:19:36.081153+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803933+00:00",
+      "last_checked": "2026-12-14T18:00:34.609321+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/malaysia-bound-workers-leave-late-november-4324856": {
       "discovered_at": "2026-11-16T00:19:36.081156+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803934+00:00",
+      "last_checked": "2026-12-14T18:00:34.609322+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/law-and-order-situation-under-control-salahuddin-4324861": {
       "discovered_at": "2026-11-16T00:19:36.081159+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803935+00:00",
+      "last_checked": "2026-12-14T18:00:34.609323+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/19-year-old-killed-fire-korail-slum-4324866": {
       "discovered_at": "2026-11-16T00:19:36.081161+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803936+00:00",
+      "last_checked": "2026-12-14T18:00:34.609324+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/bangladesh/news/three-sued-over-rape-girl-netrokona-4324836": {
       "discovered_at": "2026-11-16T00:19:36.081167+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803938+00:00",
+      "last_checked": "2026-12-14T18:00:34.609324+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 4
+      "failures": 5
     },
     "https://www.thedailystar.net/news/crime-justice/news/turf-wars-among-9-gangs-turn-khulna-deadly-4324971": {
       "discovered_at": "2026-11-16T07:11:29.835002+00:00",
@@ -9664,9 +9664,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/second-chance-hsc-not-university-admission-4326636": {
       "discovered_at": "2026-11-17T17:51:38.682763+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679217+00:00",
+      "last_checked": "2026-12-14T18:00:34.609281+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:00.909174+00:00",
+      "last_success": "2026-12-14T18:00:41.469416+00:00",
       "failures": 0,
       "error": "",
       "article_id": "a27208ba072e355f5277",
@@ -9852,9 +9852,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/student-union-polls-limbo-4326776": {
       "discovered_at": "2026-11-18T00:04:52.014156+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679216+00:00",
+      "last_checked": "2026-12-14T18:00:34.609280+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:00.970283+00:00",
+      "last_success": "2026-12-14T18:00:41.238861+00:00",
       "failures": 0,
       "error": "",
       "article_id": "2eb50616689eddfcc984",
@@ -11159,474 +11159,474 @@
     "https://www.thedailystar.net/news/bangladesh/education/news/notre-dame-outdoes-5-education-boards-gpa-5-tally-4312436": {
       "discovered_at": "2026-11-21T21:15:42.041199+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255176+00:00",
+      "last_checked": "2026-12-14T18:00:34.609325+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/petrol-bombs-hurled-grameen-bank-netrokona-another-branch-set-fire-tangail-4329416": {
       "discovered_at": "2026-11-21T21:15:42.041334+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460726+00:00",
+      "last_checked": "2026-12-14T18:00:34.609326+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/man-beaten-death-over-theft-suspicion-khilgaon-4329376": {
       "discovered_at": "2026-11-21T21:15:42.041337+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460727+00:00",
+      "last_checked": "2026-12-14T18:00:34.609327+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/keep-your-burial-shroud-ready-4329166": {
       "discovered_at": "2026-11-21T21:15:42.041341+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460728+00:00",
+      "last_checked": "2026-12-14T18:00:34.609328+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/two-more-push-attempts-foiled-4329186": {
       "discovered_at": "2026-11-21T21:15:42.041345+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460730+00:00",
+      "last_checked": "2026-12-14T18:00:34.609329+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/govt-changes-justice-taqi-elusive-4329191": {
       "discovered_at": "2026-11-21T21:15:42.041348+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460731+00:00",
+      "last_checked": "2026-12-14T18:00:34.609330+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/mtfe-scam-cid-finds-362-million-struggles-find-victims-4329256": {
       "discovered_at": "2026-11-21T21:15:42.041352+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460732+00:00",
+      "last_checked": "2026-12-14T18:00:34.609331+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/education/news/four-day-national-debate-festival-ends-ju-4329931": {
       "discovered_at": "2026-11-21T21:15:42.041409+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T11:00:56.460733+00:00",
+      "last_checked": "2026-12-14T18:00:34.609332+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/bgmea-questions-cpds-proposal-4329131": {
       "discovered_at": "2026-11-21T21:15:42.041437+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216759+00:00",
+      "last_checked": "2026-12-14T18:00:34.609332+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/tk-16cr-bridge-leads-nowhere-4329136": {
       "discovered_at": "2026-11-21T21:15:42.041441+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216761+00:00",
+      "last_checked": "2026-12-14T18:00:34.609333+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/3-ctg-education-board-staffers-arrested-over-ssc-result-tampering-4329541": {
       "discovered_at": "2026-11-22T01:23:40.763555+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216763+00:00",
+      "last_checked": "2026-12-14T18:00:34.609334+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/288-detained-cumilla-drives-4329456": {
       "discovered_at": "2026-11-22T01:23:40.763560+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216764+00:00",
+      "last_checked": "2026-12-14T18:00:34.609335+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/houses-al-leaders-set-fire-narail-after-killing-two-bnp-men-4329451": {
       "discovered_at": "2026-11-22T01:23:40.763564+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216766+00:00",
+      "last_checked": "2026-12-14T18:00:34.609336+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/dmp-arrests-299-24-hours-including-57-members-banned-groups-4329446": {
       "discovered_at": "2026-11-22T01:23:40.763568+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216767+00:00",
+      "last_checked": "2026-12-14T18:00:34.609337+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/uprooted-climate-change-invisible-the-government-4329146": {
       "discovered_at": "2026-11-22T01:23:40.763640+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216769+00:00",
+      "last_checked": "2026-12-14T18:00:34.609338+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/no-home-no-safety-net-4329151": {
       "discovered_at": "2026-11-22T01:23:40.763643+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216770+00:00",
+      "last_checked": "2026-12-14T18:00:34.609339+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/one-public-toilet-every-25-lakh-people-4329161": {
       "discovered_at": "2026-11-22T01:23:40.763647+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216771+00:00",
+      "last_checked": "2026-12-14T18:00:34.609339+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/diu-hosts-iaup-semi-annual-meeting-4329176": {
       "discovered_at": "2026-11-22T01:23:40.763650+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216773+00:00",
+      "last_checked": "2026-12-14T18:00:34.609340+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/local-initiatives-shaped-womens-education-the-subcontinent-4329181": {
       "discovered_at": "2026-11-22T01:23:40.763653+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216774+00:00",
+      "last_checked": "2026-12-14T18:00:34.609341+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/armed-forces-day-today-4329196": {
       "discovered_at": "2026-11-22T01:23:40.763656+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216776+00:00",
+      "last_checked": "2026-12-14T18:00:34.609342+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/politics/news/alienated-own-land-deprived-rights-4329261": {
       "discovered_at": "2026-11-22T01:23:40.763658+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216777+00:00",
+      "last_checked": "2026-12-14T18:00:34.609343+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/star-multimedia/news/will-india-extradite-sheikh-hasina-what-does-sreeradha-dattas-analysis-say-4330126": {
       "discovered_at": "2026-11-22T08:43:48.491017+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216779+00:00",
+      "last_checked": "2026-12-14T18:00:34.609344+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/star-multimedia/news/why-does-political-violence-continue-despite-the-change-power-4330121": {
       "discovered_at": "2026-11-22T08:43:48.491046+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216780+00:00",
+      "last_checked": "2026-12-14T18:00:34.609345+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/local-bnp-leader-shot-khulnas-terokhada-4329866": {
       "discovered_at": "2026-11-22T08:43:48.491273+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216782+00:00",
+      "last_checked": "2026-12-14T18:00:34.609346+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/40-narail-houses-burnt-retaliation-killing-bnp-men-4329906": {
       "discovered_at": "2026-11-22T08:43:48.491276+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216783+00:00",
+      "last_checked": "2026-12-14T18:00:34.609346+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/bnp-men-try-take-boishakhi-tv-dmd-away-4329916": {
       "discovered_at": "2026-11-22T08:43:48.491278+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216784+00:00",
+      "last_checked": "2026-12-14T18:00:34.609347+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/former-al-leaders-son-father-law-shot-attackers-loot-house-keraniganj-4329696": {
       "discovered_at": "2026-11-22T08:43:48.491281+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216786+00:00",
+      "last_checked": "2026-12-14T18:00:34.609348+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/crude-bomb-explodes-front-bpdb-officers-quarters-dhakas-mugda-4329691": {
       "discovered_at": "2026-11-22T08:43:48.491284+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216787+00:00",
+      "last_checked": "2026-12-14T18:00:34.609349+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/diplomacy/news/bangladesh-set-host-malaysian-pm-maldivian-president-next-month-4329441": {
       "discovered_at": "2026-11-22T08:43:48.491327+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216789+00:00",
+      "last_checked": "2026-12-14T18:00:34.609350+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/opinion/views/news/ai-worsening-online-child-sexual-abuse-are-we-prepared-respond-4328516": {
       "discovered_at": "2026-11-22T08:43:48.491383+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216790+00:00",
+      "last_checked": "2026-12-14T18:00:34.609351+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/opinion/views/news/failing-our-children-we-are-failing-the-future-our-society-4328506": {
       "discovered_at": "2026-11-22T08:43:48.491385+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T19:16:48.216792+00:00",
+      "last_checked": "2026-12-14T18:00:34.609352+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/opinion/views/news/why-contraception-still-seen-solely-womans-responsibility-4328061": {
       "discovered_at": "2026-11-22T08:43:48.491388+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753200+00:00",
+      "last_checked": "2026-12-14T18:00:34.609353+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/opinion/views/open-sky/news/why-bangladeshs-gdp-growth-losing-momentum-4327706": {
       "discovered_at": "2026-11-22T08:43:48.491397+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753201+00:00",
+      "last_checked": "2026-12-14T18:00:34.609354+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/oprotim-murder-trial-begin-nov-29-4329926": {
       "discovered_at": "2026-11-22T10:20:32.375701+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753202+00:00",
+      "last_checked": "2026-12-14T18:00:34.609354+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/86-bgb-platoons-deployed-dhaka-six-districts-4329936": {
       "discovered_at": "2026-11-22T10:20:32.375704+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T01:16:00.753203+00:00",
+      "last_checked": "2026-12-14T18:00:34.609355+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/news/investors-run-ailing-state-factories-under-ppp-4329901": {
       "discovered_at": "2026-11-22T10:20:32.375746+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803939+00:00",
+      "last_checked": "2026-12-14T18:00:34.609356+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/campus/news/when-we-mistake-acquaintances-friends-4327076": {
       "discovered_at": "2026-11-22T16:45:10.635727+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803940+00:00",
+      "last_checked": "2026-12-14T18:00:34.609357+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/campus/news/the-benefits-being-commuter-student-4327096": {
       "discovered_at": "2026-11-22T16:45:10.635729+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803941+00:00",
+      "last_checked": "2026-12-14T18:00:34.609358+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/campus/news/jcd-shibir-men-engage-scuffle-during-cu-diamond-jubilee-celebrations-4327241": {
       "discovered_at": "2026-11-22T16:45:10.635731+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803942+00:00",
+      "last_checked": "2026-12-14T18:00:34.609359+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/campus/news/street-fighter-unapologetically-fun-and-faithful-love-letter-the-games-4327186": {
       "discovered_at": "2026-11-22T16:45:10.635733+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803943+00:00",
+      "last_checked": "2026-12-14T18:00:34.609360+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/eight-al-activists-arrested-savar-ashulia-and-dhamrai-4330231": {
       "discovered_at": "2026-11-22T16:45:10.635900+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T09:54:17.803945+00:00",
+      "last_checked": "2026-12-14T18:00:34.609361+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/army-led-joint-force-rescues-eight-rohingyas-suspected-trafficking-den-teknaf-4330221": {
       "discovered_at": "2026-11-22T16:45:10.635902+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655135+00:00",
+      "last_checked": "2026-12-14T18:00:34.609361+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/tension-persists-pabnas-bera-after-bnp-al-clashes-oc-withdrawn-4330156": {
       "discovered_at": "2026-11-22T16:45:10.635904+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655137+00:00",
+      "last_checked": "2026-12-14T18:00:34.609362+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/al-activists-tried-torch-my-khagrachhari-home-shadik-kayem-4330146": {
       "discovered_at": "2026-11-22T16:45:10.635906+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655138+00:00",
+      "last_checked": "2026-12-14T18:00:34.609363+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/bgb-deploys-95-platoons-across-seven-districts-maintain-law-and-order-4330136": {
       "discovered_at": "2026-11-22T16:45:10.635909+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655140+00:00",
+      "last_checked": "2026-12-14T18:00:34.609364+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/bus-catches-fire-dhaka-chattogram-highway-arson-suspected-4330111": {
       "discovered_at": "2026-11-22T16:45:10.635911+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655141+00:00",
+      "last_checked": "2026-12-14T18:00:34.609365+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/three-edn-board-staff-held-over-ssc-result-tampering-4330021": {
       "discovered_at": "2026-11-22T16:45:10.635924+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655143+00:00",
+      "last_checked": "2026-12-14T18:00:34.609366+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/over-half-rangpur-brick-kilns-illegal-4330031": {
       "discovered_at": "2026-11-22T16:45:10.635926+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655144+00:00",
+      "last_checked": "2026-12-14T18:00:34.609367+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/man-beaten-death-over-theft-suspicion-4330036": {
       "discovered_at": "2026-11-22T16:45:10.635928+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655146+00:00",
+      "last_checked": "2026-12-14T18:00:34.609368+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/bangladesh-first-spirit-can-thwart-any-plot-4329911": {
       "discovered_at": "2026-11-22T16:45:10.635946+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655147+00:00",
+      "last_checked": "2026-12-14T18:00:34.609368+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/man-held-yaba-making-machine-ctg-4330491": {
       "discovered_at": "2026-11-22T22:11:43.338933+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655149+00:00",
+      "last_checked": "2026-12-14T18:00:34.609369+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/2-crude-bombs-explode-abudharr-ghifari-college-malibagh-4330426": {
       "discovered_at": "2026-11-22T22:11:43.338937+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655150+00:00",
+      "last_checked": "2026-12-14T18:00:34.609370+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/bgb-seizes-firearms-explosives-teknaf-2-detained-4330406": {
       "discovered_at": "2026-11-22T22:11:43.338941+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655152+00:00",
+      "last_checked": "2026-12-14T18:00:34.609371+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/2-ex-railway-officials-jailed-altering-recruitment-scores-ctg-4330401": {
       "discovered_at": "2026-11-22T22:11:43.338944+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655153+00:00",
+      "last_checked": "2026-12-14T18:00:34.609372+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/petrol-bombs-hurled-2-grameen-bank-branches-madaripur-4330371": {
       "discovered_at": "2026-11-22T22:11:43.338948+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655155+00:00",
+      "last_checked": "2026-12-14T18:00:34.609373+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/crime-justice/news/probe-awami-leagues-alleged-crimes-against-humanity-progressing-prosecutor-4330241": {
       "discovered_at": "2026-11-22T22:11:43.338952+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655156+00:00",
+      "last_checked": "2026-12-14T18:00:34.609374+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/probe-report-still-pending-no-arrests-made-4330706": {
       "discovered_at": "2026-11-22T22:11:43.339010+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655158+00:00",
+      "last_checked": "2026-12-14T18:00:34.609375+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/univs-must-align-courses-job-market-needs-4330726": {
       "discovered_at": "2026-11-22T22:11:43.339014+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655159+00:00",
+      "last_checked": "2026-12-14T18:00:34.609375+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/malraux-saw-our-struggle-one-freedom-and-dignity-4330731": {
       "discovered_at": "2026-11-22T22:11:43.339029+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-07T12:08:56.655161+00:00",
+      "last_checked": "2026-12-14T18:00:34.609376+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 3
+      "failures": 4
     },
     "https://www.thedailystar.net/news/bangladesh/news/key-planners-ecb-housing-project-attack-still-large-4330746": {
       "discovered_at": "2026-11-22T22:11:43.339033+00:00",
@@ -12511,514 +12511,514 @@
     "https://www.thedailystar.net/campus/news/stamford-university-bangladesh-meets-president-bangabhaban-4332101": {
       "discovered_at": "2026-11-25T20:45:03.355807+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255177+00:00",
+      "last_checked": "2026-12-14T18:00:34.609377+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/three-arrested-over-alleged-snatching-attempts-jatrabari-4332931": {
       "discovered_at": "2026-11-25T20:45:03.356039+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255178+00:00",
+      "last_checked": "2026-12-14T18:00:34.609378+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/four-held-sylhet-hotel-including-ex-mp-bodis-son-and-brothers-4332876": {
       "discovered_at": "2026-11-25T20:45:03.356042+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255179+00:00",
+      "last_checked": "2026-12-14T18:00:34.609379+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/six-arrested-over-narayanganj-constable-killing-4332831": {
       "discovered_at": "2026-11-25T20:45:03.356045+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255180+00:00",
+      "last_checked": "2026-12-14T18:00:34.609380+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/man-arrested-over-arson-attack-police-vehicle-during-gazipur-workers-protest-4332816": {
       "discovered_at": "2026-11-25T20:45:03.356048+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255181+00:00",
+      "last_checked": "2026-12-14T18:00:34.609381+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/ziaul-mohanayok-killings-enforced-disappearances-4332676": {
       "discovered_at": "2026-11-25T20:45:03.356051+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255181+00:00",
+      "last_checked": "2026-12-14T18:00:34.609382+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/ex-al-leader-shot-dead-khulna-4332721": {
       "discovered_at": "2026-11-25T20:45:03.356060+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255182+00:00",
+      "last_checked": "2026-12-14T18:00:34.609383+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/badal-farazi-out-parole-after-18yrs-4332736": {
       "discovered_at": "2026-11-25T20:45:03.356063+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255183+00:00",
+      "last_checked": "2026-12-14T18:00:34.609383+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/case-filed-over-killing-elderly-july-uprising-participant-following-toll-dispute-4332356": {
       "discovered_at": "2026-11-25T20:45:03.356066+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255184+00:00",
+      "last_checked": "2026-12-14T18:00:34.609384+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/gunmen-target-businessmans-house-restaurant-tea-stall-khulna-4332351": {
       "discovered_at": "2026-11-25T20:45:03.356069+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255185+00:00",
+      "last_checked": "2026-12-14T18:00:34.609385+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/kathalbagan-gas-blast-death-toll-rises-four-4333381": {
       "discovered_at": "2026-11-25T20:45:03.356113+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255186+00:00",
+      "last_checked": "2026-12-14T18:00:34.609386+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/al-man-dies-blast-while-making-crude-bombs-police-4333386": {
       "discovered_at": "2026-11-25T20:45:03.356116+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255187+00:00",
+      "last_checked": "2026-12-14T18:00:34.609387+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/prevent-violence-against-women-online-and-offline-4333406": {
       "discovered_at": "2026-11-25T20:45:03.356119+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255188+00:00",
+      "last_checked": "2026-12-14T18:00:34.609388+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/end-impunity-violence-against-women-4333411": {
       "discovered_at": "2026-11-25T20:45:03.356122+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255188+00:00",
+      "last_checked": "2026-12-14T18:00:34.609389+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/restore-womens-quota-govt-jobs-4333416": {
       "discovered_at": "2026-11-25T20:45:03.356125+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255189+00:00",
+      "last_checked": "2026-12-14T18:00:34.609390+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/declare-ziaul-persona-non-grata-world-4333421": {
       "discovered_at": "2026-11-25T20:45:03.356129+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255190+00:00",
+      "last_checked": "2026-12-14T18:00:34.609390+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/when-even-public-hospitals-are-beyond-the-poors-reach-4333526": {
       "discovered_at": "2026-11-25T20:45:03.356132+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-10T17:19:46.965641+00:00",
+      "last_checked": "2026-12-14T18:00:34.609391+00:00",
       "status": "failed",
       "error": "HTTP Error 401: Unauthorized",
-      "failures": 12
+      "failures": 13
     },
     "https://www.thedailystar.net/news/bangladesh/news/six-held-over-nganj-constable-killing-4333366": {
       "discovered_at": "2026-11-25T20:45:03.356135+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255192+00:00",
+      "last_checked": "2026-12-14T18:00:34.609392+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/js-body-form-panel-strengthen-15-institutions-4333371": {
       "discovered_at": "2026-11-25T20:45:03.356138+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255193+00:00",
+      "last_checked": "2026-12-14T18:00:34.609393+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/two-more-die-dengue-1152-get-hospitalised-4333376": {
       "discovered_at": "2026-11-25T20:45:03.356142+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255194+00:00",
+      "last_checked": "2026-12-14T18:00:34.609394+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/education/news/mbbs-bds-admission-test-2026-27-session-december-18-4333191": {
       "discovered_at": "2026-11-25T20:45:03.356145+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255195+00:00",
+      "last_checked": "2026-12-14T18:00:34.609395+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/world/south-asia/news/india-says-hasinas-voluntary-return-separate-extradition-request-4333186": {
       "discovered_at": "2026-11-25T20:45:03.356148+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255195+00:00",
+      "last_checked": "2026-12-14T18:00:34.609396+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/rights/news/stronger-legal-frameworks-effective-enforcement-laws-needed-end-gender-violence-speakers-4333086": {
       "discovered_at": "2026-11-25T20:45:03.356152+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255196+00:00",
+      "last_checked": "2026-12-14T18:00:34.609397+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/over-half-rape-victims-2001-were-girls-4332531": {
       "discovered_at": "2026-11-25T20:45:03.356155+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255197+00:00",
+      "last_checked": "2026-12-14T18:00:34.609397+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/music-dance-mark-ras-festival-kamalganj-4332541": {
       "discovered_at": "2026-11-25T20:45:03.356158+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255198+00:00",
+      "last_checked": "2026-12-14T18:00:34.609398+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/96-e-rickshaw-drivers-lack-licences-permits-4332551": {
       "discovered_at": "2026-11-25T20:45:03.356162+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255199+00:00",
+      "last_checked": "2026-12-14T18:00:34.609399+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/hasinas-extradition-talks-will-be-india-not-convict-4332626": {
       "discovered_at": "2026-11-25T20:45:03.356165+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255200+00:00",
+      "last_checked": "2026-12-14T18:00:34.609400+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/the-poor-getting-squeezed-out-public-healthcare-facilities-4332656": {
       "discovered_at": "2026-11-25T20:45:03.356168+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255201+00:00",
+      "last_checked": "2026-12-14T18:00:34.609401+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/countrys-first-self-injectable-contraceptive-launched-4332671": {
       "discovered_at": "2026-11-25T20:45:03.356172+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255202+00:00",
+      "last_checked": "2026-12-14T18:00:34.609402+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-unsc-meets-today-discuss-icj-ruling-4332726": {
       "discovered_at": "2026-11-25T20:45:03.356175+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255203+00:00",
+      "last_checked": "2026-12-14T18:00:34.609403+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/cuet-teachers-seek-vc-within-university-4333396": {
       "discovered_at": "2026-11-26T03:15:58.434921+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255203+00:00",
+      "last_checked": "2026-12-14T18:00:34.609404+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/restore-womens-quota-govt-jobs-says-mahila-parishad-4333416": {
       "discovered_at": "2026-11-26T03:15:58.434928+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255204+00:00",
+      "last_checked": "2026-12-14T18:00:34.609405+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/opinion/views/news/why-are-elephants-still-dying-preventable-causes-4331551": {
       "discovered_at": "2026-11-26T03:15:58.434963+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255205+00:00",
+      "last_checked": "2026-12-14T18:00:34.609405+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/opinion/views/news/bangladesh-cannot-afford-another-cycle-violence-and-repression-4331556": {
       "discovered_at": "2026-11-26T03:15:58.434966+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255206+00:00",
+      "last_checked": "2026-12-14T18:00:34.609406+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/star-multimedia/news/what-does-hasinas-reported-wish-return-mean-bangladeshs-politics-4333696": {
       "discovered_at": "2026-11-26T11:30:54.629552+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255207+00:00",
+      "last_checked": "2026-12-14T18:00:34.609407+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/star-multimedia/news/how-much-further-could-gold-prices-drop-4333691": {
       "discovered_at": "2026-11-26T11:30:54.629578+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255208+00:00",
+      "last_checked": "2026-12-14T18:00:34.609408+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/campus/news/iubat-delegation-pays-courtesy-call-president-bangabhaban-4332106": {
       "discovered_at": "2026-11-26T11:30:54.629585+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255209+00:00",
+      "last_checked": "2026-12-14T18:00:34.609409+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/srb-officer-abul-hasan-sent-jail-over-2022-killing-bnp-activist-4333151": {
       "discovered_at": "2026-11-26T11:30:54.629961+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255210+00:00",
+      "last_checked": "2026-12-14T18:00:34.609410+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/secretary-accused-embezzling-over-tk-59-lakh-govt-funds-netrokona-4333146": {
       "discovered_at": "2026-11-26T11:30:54.629970+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255210+00:00",
+      "last_checked": "2026-12-14T18:00:34.609411+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/gunmen-fire-khulna-mans-house-4333116": {
       "discovered_at": "2026-11-26T11:30:54.629975+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255211+00:00",
+      "last_checked": "2026-12-14T18:00:34.609412+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/writ-filed-seeking-ban-awami-league-designation-terrorist-organisation-4333111": {
       "discovered_at": "2026-11-26T11:30:54.629981+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255212+00:00",
+      "last_checked": "2026-12-14T18:00:34.609413+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/cmp-seize-two-phones-ex-sp-jahangir-sedition-case-4333091": {
       "discovered_at": "2026-11-26T11:30:54.629986+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255213+00:00",
+      "last_checked": "2026-12-14T18:00:34.609414+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/awami-league-activist-killed-blast-while-allegedly-making-crude-bombs-chapainawabganj-4333061": {
       "discovered_at": "2026-11-26T11:30:54.629992+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255214+00:00",
+      "last_checked": "2026-12-14T18:00:34.609414+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/ict-chief-prosecutor-wants-ziaul-declared-persona-non-grata-the-world-4332951": {
       "discovered_at": "2026-11-26T11:30:54.629997+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255215+00:00",
+      "last_checked": "2026-12-14T18:00:34.609415+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/opinion/views/news/are-we-paying-enough-attention-what-children-learn-screens-4332011": {
       "discovered_at": "2026-11-26T11:30:54.630190+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255216+00:00",
+      "last_checked": "2026-12-14T18:00:34.609416+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/opinion/views/news/the-marrakesh-treaty-must-lead-better-access-books-4331571": {
       "discovered_at": "2026-11-26T11:30:54.630195+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255217+00:00",
+      "last_checked": "2026-12-14T18:00:34.609417+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/opinion/views/macro-mirror/news/bangladesh-needs-employment-led-growth-strategy-4331526": {
       "discovered_at": "2026-11-26T11:30:54.630212+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255217+00:00",
+      "last_checked": "2026-12-14T18:00:34.609418+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/violence-against-women-girls-54-4333361": {
       "discovered_at": "2026-11-26T12:45:26.019699+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255218+00:00",
+      "last_checked": "2026-12-14T18:00:34.609419+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/how-sweden-aslam-reasserted-his-influence-over-tejgaons-underworld-after-securing-bail-2024-4333161": {
       "discovered_at": "2026-11-26T12:45:26.019702+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255219+00:00",
+      "last_checked": "2026-12-14T18:00:34.609420+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/opinion/views/news/cop31-failed-weak-climate-deal-would-have-been-worse-4332536": {
       "discovered_at": "2026-11-26T12:45:26.019832+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255220+00:00",
+      "last_checked": "2026-12-14T18:00:34.609421+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/narayanganj-seven-murder-case-appeal-hearing-adjourned-until-december-8-4333881": {
       "discovered_at": "2026-11-26T22:00:03.900903+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255221+00:00",
+      "last_checked": "2026-12-14T18:00:34.609422+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/man-arrested-allegedly-killing-mother-over-money-barishal-4333876": {
       "discovered_at": "2026-11-26T22:00:03.900905+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255222+00:00",
+      "last_checked": "2026-12-14T18:00:34.609422+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/rangpur-family-murders-police-identify-theft-motive-charge-mugdha-and-siddhartha-4333841": {
       "discovered_at": "2026-11-26T22:00:03.900908+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255223+00:00",
+      "last_checked": "2026-12-14T18:00:34.609423+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/attorney-general-seeks-death-penalty-ziaul-ahsan-4333786": {
       "discovered_at": "2026-11-26T22:00:03.900911+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255224+00:00",
+      "last_checked": "2026-12-14T18:00:34.609424+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/case-filed-against-604-people-over-vandalism-savar-garment-factory-4333751": {
       "discovered_at": "2026-11-26T22:00:03.900914+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255224+00:00",
+      "last_checked": "2026-12-14T18:00:34.609425+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/crude-bomb-explodes-outside-dhaka-cmm-court-one-reportedly-injured-4333701": {
       "discovered_at": "2026-11-26T22:00:03.900916+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255225+00:00",
+      "last_checked": "2026-12-14T18:00:34.609426+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/two-police-officers-detained-db-dhaka-4333681": {
       "discovered_at": "2026-11-26T22:00:03.900919+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255226+00:00",
+      "last_checked": "2026-12-14T18:00:34.609427+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/ex-mp-anars-daughter-dorin-held-dhaka-4333671": {
       "discovered_at": "2026-11-26T22:00:03.900921+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255227+00:00",
+      "last_checked": "2026-12-14T18:00:34.609428+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/crime-justice/news/hasinas-ex-deputy-press-secretary-2-others-sent-jail-anti-terrorism-case-4333616": {
       "discovered_at": "2026-11-26T22:00:03.900924+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255228+00:00",
+      "last_checked": "2026-12-14T18:00:34.609429+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/campus/news/ju-students-block-dhaka-aricha-highway-over-alleged-assault-army-personnel-4333491": {
       "discovered_at": "2026-11-26T22:00:03.900927+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255229+00:00",
+      "last_checked": "2026-12-14T18:00:34.609430+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/moonlit-night-baul-melodies-4334181": {
       "discovered_at": "2026-11-26T22:00:03.900958+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255230+00:00",
+      "last_checked": "2026-12-14T18:00:34.609431+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/news/bangladesh/news/7-more-die-measles-symptoms-4334186": {
       "discovered_at": "2026-11-26T22:00:03.900961+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255231+00:00",
+      "last_checked": "2026-12-14T18:00:34.609431+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/lawyers-want-speedy-trial-alif-murder-case-4334191": {
       "discovered_at": "2026-11-26T22:00:03.900964+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255232+00:00",
+      "last_checked": "2026-12-14T18:00:34.609432+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/energy-conference-november-28-30-4334196": {
       "discovered_at": "2026-11-26T22:00:03.900966+00:00",
       "fallback_candidate": true,
-      "last_checked": "2026-12-06T10:55:38.255232+00:00",
+      "last_checked": "2026-12-14T18:00:34.609433+00:00",
       "status": "author_unverified",
       "error": "Author not verified; retained in the discovery log, not published.",
-      "failures": 2
+      "failures": 3
     },
     "https://www.thedailystar.net/chattogram/news/20-brokers-fined-tk-259-lakh-cmch-4334201": {
       "discovered_at": "2026-11-26T22:00:03.900969+00:00",
@@ -13503,9 +13503,9 @@
     "https://www.thedailystar.net/news/education/news/61-youths-do-not-complete-hsc-unesco-4335536": {
       "discovered_at": "2026-11-29T01:49:40.175695+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679214+00:00",
+      "last_checked": "2026-12-14T18:00:34.609279+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:06:00.065797+00:00",
+      "last_success": "2026-12-14T18:00:41.112792+00:00",
       "failures": 0,
       "error": "",
       "article_id": "37cf6f47e336b435072f",
@@ -14915,9 +14915,9 @@
     "https://www.thedailystar.net/news/news/does-mps-accountability-end-the-doors-parliament-4338751": {
       "discovered_at": "2026-12-03T01:06:02.320568+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679213+00:00",
+      "last_checked": "2026-12-14T18:00:34.609277+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:05:57.949961+00:00",
+      "last_success": "2026-12-14T18:00:40.115803+00:00",
       "failures": 0,
       "error": "",
       "article_id": "480392e3d07aa8bd4c18",
@@ -15510,9 +15510,9 @@
     "https://www.thedailystar.net/weekend-read/news/school-museum-and-nations-history-4352881": {
       "discovered_at": "2026-12-04T23:15:05.310938+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679211+00:00",
+      "last_checked": "2026-12-14T18:00:34.609276+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:05:58.429338+00:00",
+      "last_success": "2026-12-14T18:00:38.305139+00:00",
       "failures": 0,
       "error": "",
       "article_id": "89e04f63f482a3b0838a",
@@ -16725,9 +16725,9 @@
     "https://www.thedailystar.net/news/bangladesh/news/the-pain-proving-they-exist-4357306": {
       "discovered_at": "2026-12-10T08:17:37.661989+00:00",
       "author_listing": true,
-      "last_checked": "2026-12-14T05:05:54.679209+00:00",
+      "last_checked": "2026-12-14T18:00:34.609275+00:00",
       "status": "saved",
-      "last_success": "2026-12-14T05:05:57.107157+00:00",
+      "last_success": "2026-12-14T18:00:38.186035+00:00",
       "failures": 0,
       "error": "",
       "article_id": "abb5e865ffeba904c19c",
@@ -17280,26 +17280,116 @@
     "https://www.thedailystar.net/opinion/views/the-third-view/news/are-we-hearing-the-cries-gazan-children-4358051": {
       "discovered_at": "2026-12-14T05:05:54.668894+00:00",
       "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/star-multimedia/news/55-years-the-promise-liberation-still-unfulfilled-4360566": {
+      "discovered_at": "2026-12-14T18:00:34.601095+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/star-multimedia/news/what-flew-over-bangladesh-what-fell-the-sky-faridpur-4360561": {
+      "discovered_at": "2026-12-14T18:00:34.601119+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/star-multimedia/news/winter-vegetables-remain-costly-low-and-middle-income-families-4360556": {
+      "discovered_at": "2026-12-14T18:00:34.601123+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/campus/news/how-should-you-approach-negative-marking-admission-tests-4356481": {
+      "discovered_at": "2026-12-14T18:00:34.601124+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/campus/news/why-private-unis-are-becoming-the-first-choice-many-students-4356486": {
+      "discovered_at": "2026-12-14T18:00:34.601126+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/indian-national-held-dhaka-airport-651-diamonds-hidden-wallet-4360501": {
+      "discovered_at": "2026-12-14T18:00:34.601305+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/court-accepts-charges-against-28-du-students-over-tofazzal-killing-4360341": {
+      "discovered_at": "2026-12-14T18:00:34.601307+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/hostage-talks-icrc-receives-knf-letter-seeking-mediation-4360371": {
+      "discovered_at": "2026-12-14T18:00:34.601309+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/arson-clashes-6-districts-4360376": {
+      "discovered_at": "2026-12-14T18:00:34.601312+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/healthcare/news/gopalganj-eye-hospital-director-says-bcl-activists-threatened-him-gunpoint-services-remain-suspended-4360091": {
+      "discovered_at": "2026-12-14T18:00:34.601314+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/999-receives-767-crore-calls-9-years-4359921": {
+      "discovered_at": "2026-12-14T18:00:34.601316+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/bgb-deploys-thermal-drones-floodlights-bolster-southwestern-border-security-4359906": {
+      "discovered_at": "2026-12-14T18:00:34.601318+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/al-activists-vandalise-bnp-office-block-highway-shariatpur-4359886": {
+      "discovered_at": "2026-12-14T18:00:34.601320+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/three-sentenced-death-raping-woman-during-robbery-jamalpur-4359806": {
+      "discovered_at": "2026-12-14T18:00:34.601322+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/five-critically-injured-eight-hour-bnp-al-clashes-madaripur-4359711": {
+      "discovered_at": "2026-12-14T18:00:34.601324+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/crime-justice/news/two-crude-bombs-explode-inside-secretariat-4359671": {
+      "discovered_at": "2026-12-14T18:00:34.601329+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/chattogram/news/gunmen-open-fire-bnp-mps-house-raozan-4361101": {
+      "discovered_at": "2026-12-14T18:00:34.601350+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/bangladesh/news/one-bangladeshi-missing-several-hurt-serbia-factory-blasts-4360356": {
+      "discovered_at": "2026-12-14T18:00:34.601352+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/bangladesh/news/govt-review-drug-price-hikes-4360211": {
+      "discovered_at": "2026-12-14T18:00:34.601370+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/news/bangladesh/news/family-planning-key-national-dev-president-4360236": {
+      "discovered_at": "2026-12-14T18:00:34.601379+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/opinion/views/news/why-we-should-prepare-the-ai-layoff-trap-4358561": {
+      "discovered_at": "2026-12-14T18:00:34.601398+00:00",
+      "fallback_candidate": true
+    },
+    "https://www.thedailystar.net/opinion/views/news/the-case-preserving-the-old-trade-fair-ground-green-space-4358551": {
+      "discovered_at": "2026-12-14T18:00:34.601402+00:00",
+      "fallback_candidate": true
     }
   },
-  "archive_cursor": 12,
-  "last_attempt": "2026-12-14T05:05:37.865305+00:00",
-  "last_discovery_success": "2026-12-14T05:05:51.050978+00:00",
-  "last_completed": "2026-12-14T05:06:32.330632+00:00",
-  "saved_this_run": 31,
-  "known_sources": 2149,
+  "archive_cursor": 48,
+  "last_attempt": "2026-12-14T17:59:39.404902+00:00",
+  "last_discovery_success": "2026-12-14T18:00:30.347068+00:00",
+  "last_completed": "2026-12-14T18:01:52.642947+00:00",
+  "saved_this_run": 32,
+  "known_sources": 2171,
   "pending": 0,
-  "errors": [],
+  "errors": [
+    "https://www.thedailystar.net/news/bangladesh/news/when-even-public-hospitals-are-beyond-the-poors-reach-4333526: HTTP Error 401: Unauthorized"
+  ],
   "unsupported": 3,
   "degraded_discovery": false,
   "refresh_ok": true,
-  "last_fallback_discovery_success": "2026-12-14T05:05:54.668946+00:00",
-  "fallback_candidates": 142,
-  "last_author_pages_checked": 9,
-  "last_author_pages_successful": 9,
+  "last_fallback_discovery_success": "2026-12-14T18:00:34.601449+00:00",
+  "fallback_candidates": 143,
+  "last_author_pages_checked": 39,
+  "last_author_pages_successful": 39,
   "last_author_pages_unavailable": 0,
-  "last_author_pages_empty": 0,
+  "last_author_pages_empty": 32,
   "last_author_pages_repeated": 0,
   "last_author_new_links": 0,
-  "pending_candidates": 253
+  "pending_candidates": 275
 }
