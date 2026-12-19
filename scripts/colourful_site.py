@@ -14,7 +14,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '2'
+VERSION = '3'
+
+# The new style is live for phones only for now (the user's choice on 2026-12-19).
+# Computer-width screens keep the existing design until it is approved.
+PHONE_MAX = 800
 
 NAV = [
     ('about/', 'About'), ('all-work/', 'Work'), ('reporting/', 'Reporting'), ('opinion/', 'Opinion'),
@@ -319,6 +323,7 @@ html body.cx .cx-reveal.cx-in{opacity:1;transform:none}
 
 JS = r"""
 (function(){
+  if (window.matchMedia && !window.matchMedia('(max-width: __PHONE_MAX__px)').matches) return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var bar = document.querySelector('.cx-bar');
   var progress = document.querySelector('.cx-progress');
@@ -441,12 +446,18 @@ def add_contact_card(source: str) -> str:
     return source[:end] + card + source[end:]
 
 
+def phone_only_css() -> str:
+    """Scope the whole style to phone widths; wider screens keep the old pages."""
+    return (f'@media (max-width:{PHONE_MAX}px){{\n{CSS}\n}}\n'
+            f'@media (min-width:{PHONE_MAX + 1}px){{.cx-progress,.cx-bar,.cx-cta{{display:none!important}}}}\n')
+
+
 def main() -> None:
     if not DIST.is_dir():
         raise FileNotFoundError('dist does not exist; run the build first')
     ASSET_DIR.mkdir(parents=True, exist_ok=True)
-    (ASSET_DIR / 'site.css').write_text(CSS + '\n', encoding='utf-8')
-    (ASSET_DIR / 'site.js').write_text(JS + '\n', encoding='utf-8')
+    (ASSET_DIR / 'site.css').write_text(phone_only_css(), encoding='utf-8')
+    (ASSET_DIR / 'site.js').write_text(JS.replace('__PHONE_MAX__', str(PHONE_MAX)) + '\n', encoding='utf-8')
     changed = sum(skin(p) for p in DIST.rglob('*.html') if 'admin' not in p.relative_to(DIST).parts)
     print(f'Colourful skin applied to {changed} inner pages')
 
