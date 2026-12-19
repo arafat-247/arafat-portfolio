@@ -604,6 +604,25 @@ body.home .portalhome-mobile>.cc{
 """.strip()
 
 
+# Gentle, repeating motion around the hero photo: a turning ring with a dot
+# that circles it, and the three labels drifting on their own loops.
+MOTION_CSS = r"""
+.cc .cc-pic::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:3px dashed var(--yellow);opacity:.85;animation:cc-spin 18s linear infinite;pointer-events:none}
+.cc .cc-pic::after{content:"";position:absolute;inset:-16px;border-radius:50%;background:radial-gradient(circle at 50% 0,var(--yellow) 0 7px,transparent 8px);animation:cc-spin 7s linear infinite reverse;pointer-events:none}
+.cc .cc-pic img{position:relative;z-index:1;animation:cc-glow 6s ease-in-out infinite}
+.cc .cc-st{z-index:2}
+.cc .cc-st1{animation:cc-drift1 7s ease-in-out infinite}
+.cc .cc-st2{animation:cc-drift2 8s ease-in-out infinite .8s}
+.cc .cc-st3{animation:cc-drift3 6.5s ease-in-out infinite 1.6s}
+@keyframes cc-spin{to{rotate:360deg}}
+@keyframes cc-glow{0%,100%{box-shadow:0 0 0 0 rgb(211 178 115 / 0%)}50%{box-shadow:0 0 0 10px rgb(211 178 115 / 22%)}}
+@keyframes cc-drift1{0%,100%{translate:0 0;rotate:0deg}25%{translate:-8px 10px;rotate:5deg}50%{translate:6px 16px;rotate:-3deg}75%{translate:10px -4px;rotate:4deg}}
+@keyframes cc-drift2{0%,100%{translate:0 0;rotate:0deg}30%{translate:10px -14px;rotate:-5deg}60%{translate:-8px -6px;rotate:4deg}80%{translate:4px 8px;rotate:-2deg}}
+@keyframes cc-drift3{0%,100%{translate:0 0;rotate:0deg}35%{translate:12px 6px;rotate:4deg}65%{translate:-6px 12px;rotate:-5deg}85%{translate:-10px -4px;rotate:2deg}}
+@media (prefers-reduced-motion:reduce){.cc .cc-pic::before,.cc .cc-pic::after,.cc .cc-pic img,.cc .cc-st{animation:none!important}}
+""".strip()
+
+
 def paint(css: str) -> str:
     return apply_theme(css) if THEME else apply_tone(css)
 
@@ -652,6 +671,12 @@ def main() -> None:
     source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{paint(CSS)}\n</style></head>', 1)
     if DESKTOP_HOME:
         source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}">\n{paint(DESKTOP_CSS)}\n</style></head>', 1)
+    marker = f'<style id="{STYLE_ID}-motion">'
+    while marker in source:
+        a = source.find(marker)
+        b = source.find('</style>', a) + len('</style>')
+        source = source[:a] + source[b:]
+    source = source.replace('</head>', f'<style id="{STYLE_ID}-motion">\n{paint(MOTION_CSS)}\n</style></head>', 1)
     extra = home_extra()
     if extra:
         source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}-theme">{extra}</style></head>', 1)
