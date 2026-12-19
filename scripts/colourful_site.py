@@ -17,7 +17,7 @@ from theme import THEME, apply_theme, inner_extra
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '10'
+VERSION = '11'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.

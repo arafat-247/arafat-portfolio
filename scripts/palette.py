@@ -5,7 +5,7 @@ swaps them for the chosen tone so both the homepage and the inner pages match.
 """
 from __future__ import annotations
 
-TONE = 'darker'  # 'deep' is one step lighter; 'bright' keeps the original colours
+TONE = 'soft'  # 'soft' = bottle green with muted accents; 'darker', 'deep', or 'bright' (original)
 
 DEEP = {
     # brand colours
@@ -50,14 +50,37 @@ html body.cx main#main{margin:14px auto 34px!important;padding:6px clamp(12px,2.
 """
 
 
+SOFT = dict(DARKER)
+SOFT.update({
+    '#0c5a52': '#173e38',  # bottle green
+    '#08443e': '#0f2c28',  # dark bottle green
+    '#ff7a59': '#c27a62',  # muted terracotta
+    '#ffd34d': '#d3b273',  # soft wheat
+    '#e0a92a': '#a98c55',  # dark wheat
+    '#9fe0cf': '#86ab9c',  # sage
+    '#fbf5ec': '#ddd3c1',  # page sheet (soft sand)
+    '#ffffff': '#eee7da',  # card surface (warm ivory, not bright white)
+    '#e6ddd0': '#c9bba3',  # card border
+    '#ffe6de': '#ead2c6', '#fff8df': '#ece0c2',
+    '#d4502f': '#a9654e', '#b8401f': '#94553f', '#e4572e': '#c27a62', '#d9471f': '#c27a62', '#e39b0b': '#d3b273', '#eeaa1a': '#d3b273',
+    'rgb(12 90 82': 'rgb(23 62 56',
+})
+
+SOFT_INNER_CSS = DARKER_INNER_CSS.replace('#04201d', '#122f2a').replace('#d9c6a8', '#ddd3c1').replace('rgb(0 0 0 / 35%)', 'rgb(0 0 0 / 22%)')
+
+
 def apply_tone(css: str) -> str:
-    mapping = {'deep': DEEP, 'darker': DARKER}.get(TONE)
+    mapping = {'deep': DEEP, 'darker': DARKER, 'soft': SOFT}.get(TONE)
     if not mapping:
         return css
     for old, new in mapping.items():
         css = css.replace(old, new).replace(old.upper(), new)
+    if TONE == 'soft':
+        import re
+        css = re.sub(r'#fff(?![0-9a-fA-F])', '#eee7da', css, flags=re.I)
+        css = re.sub(r'(?<=[:\s])white(?=[;}!\s])', '#eee7da', css)
     return css
 
 
 def inner_extra_css() -> str:
-    return DARKER_INNER_CSS if TONE == 'darker' else ''
+    return {'darker': DARKER_INNER_CSS, 'soft': SOFT_INNER_CSS}.get(TONE, '')
