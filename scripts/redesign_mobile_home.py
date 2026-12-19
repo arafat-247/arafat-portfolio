@@ -645,7 +645,7 @@ let tick=false;const depth=()=>{tick=false;const y=Math.min(scrollY,1000);if(out
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(depth)}},{passive:true});
 const beat=cc&&cc.querySelector('.cc-beat');
 if(beat){const list=(beat.dataset.beats||'').split('|').filter(Boolean);let b=0;setInterval(()=>{if(document.hidden||list.length<2)return;beat.classList.add('out');setTimeout(()=>{b=(b+1)%list.length;beat.textContent=list[b];beat.classList.remove('out')},360)},2800)}
-const count=el=>{const t=el.textContent.trim(),m=t.match(/^(\d+)(\D*)$/);if(!m)return;const n=+m[1];if(n>=1900&&n<=2100)return;const t0=performance.now(),d=1400;const f=now=>{const p=Math.min(1,(now-t0)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+m[2];if(p<1)requestAnimationFrame(f)};el.textContent='0'+m[2];requestAnimationFrame(f)};
+const count=el=>{const t=el.textContent.trim(),m=t.match(/^(\d+)(\D*)$/);if(!m)return;const n=+m[1];if(n>=1900&&n<=2100)return;const t0=performance.now(),d=1400;const f=now=>{const p=Math.min(1,Math.max(0,(now-t0)/d)),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+m[2];if(p<1)requestAnimationFrame(f)};el.textContent='0'+m[2];requestAnimationFrame(f)};
 const nums=cc?[...cc.querySelectorAll('.cc-stats b')]:[];
 const io1=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io1.unobserve(e.target);count(e.target)}}),{threshold:.6});nums.forEach(n=>io1.observe(n));
 const cards=cc?[...cc.querySelectorAll('.cc-story')]:[];
