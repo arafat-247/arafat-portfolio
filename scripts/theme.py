@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 
-THEME = 'light'  # 'dark', 'light', or '' to keep the colourful palette
+THEME = 'dark'  # 'dark', 'light', or '' to keep the colourful palette
 
 TEAL, TEAL2, CORAL, YELLOW, MINT = 'var(--cx-teal)', 'var(--cx-teal2)', 'var(--cx-coral)', 'var(--cx-yellow)', 'var(--cx-mint)'
 INK, SOFT, CREAM = 'var(--cx-ink)', 'var(--cx-soft)', 'var(--cx-cream)'
