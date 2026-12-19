@@ -411,6 +411,22 @@ body.inner main>.portfolio-related{
   html[data-theme="dark"] body.inner .storypublication strong{color:#30251d!important}
   html[data-theme="dark"] body.inner .storyactions button{color:#30251d!important;background:#eadcc4!important}
 }
+/* Saved-copy note at the top of archived stories */
+.savedcopy{
+  margin:0 0 26px!important;padding:14px 16px!important;
+  border:1px solid #cdbb9f!important;border-left:4px solid #8a4a2f!important;
+  background:#f7efe2!important;color:#4a3a2e!important;
+  font:500 14px/1.55 "DM Sans",Arial,sans-serif!important;border-radius:4px!important;
+}
+.savedcopy strong{color:#2b1d14!important}
+.savedcopy a{color:#8a3a1c!important;font-weight:700!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html[data-theme="dark"] .savedcopy{background:#2a211b!important;color:#e7dccb!important;border-color:#5b4a3c!important;border-left-color:#d9a27f!important}
+html[data-theme="dark"] .savedcopy strong{color:#fff4e6!important}
+html[data-theme="dark"] .savedcopy a{color:#f1b48f!important}
+/* On phones, skip the decorative panel so the story text starts sooner */
+@media(max-width:800px){
+  body.inner .storyhero-visual.storyhero-art{display:none!important}
+}
 '''.strip()
 
 
@@ -454,6 +470,32 @@ def move_related_after_article(source: str) -> str:
     return without.replace(marker, '</article>' + related + '</main>', 1)
 
 
+SOURCE_LINK_RE = re.compile(
+    r'<section class="publication-strip"[^>]*>.*?<strong class="publication-strip__logo">(?P<name>.*?)</strong>'
+    r'.*?<a class="publication-strip__action" href="(?P<url>https://[^"]+)"',
+    re.I | re.S,
+)
+SAVED_NOTE_ID = 'savedcopy'
+
+
+def add_saved_copy_note(source: str) -> str:
+    """Say at the top of an archived story that this is a saved copy and link the original."""
+    if f'class="{SAVED_NOTE_ID}"' in source:
+        return source
+    match = SOURCE_LINK_RE.search(source)
+    marker = '<div class="storymain"><div class="bodycopy">'
+    if not match or marker not in source:
+        return source
+    name = plain(match.group('name')) or 'the original publisher'
+    url = html.unescape(match.group('url'))
+    note = (
+        f'<p class="{SAVED_NOTE_ID}"><strong>Saved copy.</strong> This story was first published by '
+        f'{html.escape(name)}. This page keeps a copy for my portfolio; the original is the official version. '
+        f'<a href="{html.escape(url, quote=True)}" rel="noopener noreferrer">Read the original at {html.escape(name)} ↗</a></p>'
+    )
+    return source.replace(marker, '<div class="storymain">' + note + '<div class="bodycopy">', 1)
+
+
 def polish(path: Path) -> bool:
     source = path.read_text(encoding='utf-8')
     if '<article class="page reading">' not in source:
@@ -491,6 +533,7 @@ def polish(path: Path) -> bool:
         )
         source = source[:match.start()] + rebuilt + source[match.end():]
 
+    source = add_saved_copy_note(source)
     source = move_related_after_article(source)
     source = STYLE_RE.sub('', source)
     source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{CSS}\n</style></head>', 1)

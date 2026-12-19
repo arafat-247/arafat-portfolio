@@ -106,5 +106,19 @@
     "assets/photography/Rajshahi University-nightscape-Journalist-Arafat-Rahaman (4).webp",
     "assets/photography/Rajshahi University-nightscape-Journalist-Arafat-Rahaman (1).webp",
     "assets/photography/Rajshahi University-nightscape-Journalist-Arafat-Rahaman (6).webp"
+  ],
+  "research": [
+    {
+      "title": "Academic stream participation in Bangladesh's secondary education",
+      "status": "Under review",
+      "venue": "International Journal of Educational Development",
+      "note": "submitted September 2026"
+    },
+    {
+      "title": "Trust Along Party Lines: Political Partisanship and News Credibility in Bangladesh",
+      "status": "Working paper, in preparation",
+      "venue": "",
+      "note": "secondary analysis of World Values Survey data"
+    }
   ]
 }

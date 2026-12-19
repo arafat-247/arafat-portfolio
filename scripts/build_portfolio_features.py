@@ -95,13 +95,14 @@ def build_about(settings):
     source=p.read_text(encoding="utf-8")
     entries=[]
     for c in settings.get("career",[]): entries.append((str(c.get("years","")),"Role",c.get("role",""),c.get("organisation",""),c.get("location","")))
-    for r in settings.get("recognition",[]): entries.append((str(r.get("year","")),"Milestone",r.get("title",""),r.get("organisation",""),""))
     def year(row):
         m=re.search(r'\d{4}',row[0]); return int(m.group()) if m else 0
     entries.sort(key=year,reverse=True)
     timeline="".join(f'<li class="timeline-item"><div class="timeline-year">{esc(y)}</div><div class="timeline-copy"><span>{esc(k)}</span><h3>{esc(t)}</h3><p>{esc(o)}{(" · "+esc(l)) if l else ""}</p></div></li>' for y,k,t,o,l in entries)
     edu="".join(f'<li><strong>{esc(x.get("degree"))} · {esc(x.get("subject"))}</strong><span>{esc(x.get("institution"))} · {esc(x.get("year"))}</span></li>' for x in settings.get("education",[]))
-    block=f'''<section class="career-timeline" id="career-timeline"><header><div><span class="eyebrow">Career</span><h2>Timeline</h2></div><p>Newsroom roles and selected professional milestones.</p></header><ol>{timeline}</ol></section><section class="education-compact"><div><span class="eyebrow">Education</span><h2>Academic foundation</h2></div><ul>{edu}</ul></section>'''
+    research="".join(f'<li><strong>{esc(x.get("title"))}</strong><span>{esc(x.get("status"))}{(" · "+esc(x.get("venue"))) if x.get("venue") else ""}{(" · "+esc(x.get("note"))) if x.get("note") else ""}</span></li>' for x in settings.get("research",[]))
+    research_block=f'''<section class="education-compact research-compact" id="research"><div><span class="eyebrow">Research</span><h2>Academic research</h2></div><ul>{research}</ul></section>''' if research else ""
+    block=f'''<section class="career-timeline" id="career-timeline"><header><div><span class="eyebrow">Career</span><h2>Timeline</h2></div><p>Newsroom roles. Awards and fellowships are listed further down.</p></header><ol>{timeline}</ol></section><section class="education-compact"><div><span class="eyebrow">Education</span><h2>Academic foundation</h2></div><ul>{edu}</ul></section>{research_block}'''
     source=re.sub(r'<section class="profiledetails">.*?</section>',block,source,count=1,flags=re.S)
     p.write_text(source,encoding="utf-8")
 

@@ -343,7 +343,7 @@ def build():
         +'<span class="portalnumber">04</span><span class="portalcopy"><strong>Photography</strong><small>People, places and moments from Bangladesh through my lens.</small></span><i class="portalarrow" aria-hidden="true">→</i></a>'
     )
     work=(
-        '<section class="portalwork" id="mobile-work" aria-label="Selected work"><h2 class="sr-only">Selected work</h2>'
+        '<section class="portalwork" id="mobile-work" aria-label="Browse by section"><h2 class="sr-only">Browse by section</h2>'
         '<div class="portalgrid">'+reporting_panel+opinion_panel+thoughts_panel+photo_panel+'</div></section>'
     )
     home_footer=(

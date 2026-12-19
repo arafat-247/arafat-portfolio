@@ -42,3 +42,5 @@ body.home,body.home .right,body.home main{background:#110c09!important}
 .category-grid .reporting{order:1}.category-grid .opinion{order:2}.category-grid .thoughts{order:3}.category-grid .photography{order:4}
 .category-grid .card-label{position:absolute;width:1px;height:1px;min-height:0;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:1100px){.category-grid{gap:14px}}
+
+.intro .intro-credits{margin-top:14px!important;font:700 10.5px/1.5 'DM Sans',Arial,sans-serif!important;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase}.intro .intro-credits a{color:#f3d9b0;text-decoration:none;border-bottom:1px solid #f3d9b066}.intro .intro-credits a:hover{border-bottom-color:#f3d9b0}

@@ -151,7 +151,7 @@ def replace_jsonld(document, config, profile=False):
 
 def enrich_about(document, config):
     name = config.get("site_name", "Arafat Rahaman")
-    title = f"{name} — Journalist at The Daily Star"
+    title = f"About {name} — Journalist at The Daily Star"
     description = config.get("description", "")
     social = config.get("social", {})
 

@@ -109,9 +109,24 @@ def selected_reporting():
         visual=(f'<figure aria-hidden="true"><img src="{esc(cover)}" alt="" loading="lazy" decoding="async"></figure>' if cover else editorial_cover(title,date,label))
         return f'''<a class="{cls}" href="{esc(href)}">{visual}<div class="selectedstory-copy"><span class="selectedstory-meta">{esc(date)}{' · ' if date else ''}{esc(label)}</span><h3>{esc(title)}</h3>{f'<p>{esc(desc)}</p>' if lead and desc else ''}</div></a>'''
 
+    picks=picks[:1]+sorted(picks[1:],key=lambda pair:stamp(pair[0]),reverse=True)
     lead=card(*picks[0],lead=True)
     rest=''.join(card(item,label) for item,label in picks[1:])
     return f'''<section class="selectedreporting" id="selected-reporting" aria-labelledby="selected-reporting-title"><header class="selectedreporting-head"><h2 id="selected-reporting-title">Selected work</h2><a class="selectedreporting-all" href="all-work/">All work <span aria-hidden="true">↗</span></a></header><div class="selectedreporting-grid">{lead}<div class="selectedstory-pair">{rest}</div></div></section><div class="portfolio-divider" aria-label="The rest of the portfolio continues below"><span>Explore by section</span><b aria-hidden="true">↓</b></div>'''
+
+SETTINGS=ROOT/'content'/'settings.json'
+
+def credentials():
+    try:settings=json.loads(SETTINGS.read_text(encoding='utf-8'))
+    except (OSError,ValueError):return ''
+    wanted=[('Youth of the Year Award','Youth of the Year','The Daily Star'),('AccessFest Fellowship','AccessFest Fellow','Investigative Reporters & Editors')]
+    items=[]
+    for title,short,org in wanted:
+        for r in settings.get('recognition',[]):
+            if r.get('title')==title:
+                items.append(f'<li><strong>{esc(short)} {esc(r.get("year",""))}</strong><span>{esc(r.get("organisation") or org)}</span></li>')
+    items.append('<li><strong>300+ stories</strong><span>Reporting since 2017</span></li>')
+    return f'''<section class="portalcredits" aria-label="Recognition"><ul>{''.join(items)}</ul><a href="about/#recognition">All awards and fellowships →</a></section>'''
 
 CSS=r'''
 @media(max-width:800px){
@@ -129,6 +144,23 @@ CSS=r'''
 .portalart-reporting,.portalart-opinion,.portalart-thoughts,.portal-photography>.portalimage,.portal-reporting>.portalimage{opacity:0!important}
 .godeeper{position:relative;padding:30px 24px 24px;background:#f4eee4;color:#171512;border-top:1px solid rgb(59 43 28 / 13%)}.godeeper-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}.godeeper-head:after{content:"";height:1px;flex:1;background:rgb(59 43 28 / 24%)}.godeeper-kicker{display:block;color:#9c452f;font:850 8px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}.godeeper-list{display:grid}.godeeper-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;min-height:94px;padding:19px 0;border-bottom:1px solid rgb(59 43 28 / 22%);color:#171512;text-decoration:none}.godeeper-row:first-child{border-top:0}.godeeper-copy{display:grid;gap:6px;min-width:0}.godeeper-copy strong{font:600 clamp(22px,6.3vw,27px)/1.02 var(--serif);letter-spacing:-.03em}.godeeper-copy small{max-width:285px;color:#6f604e;font:400 10px/1.4 var(--serif)}.godeeper-arrow{align-self:center;color:#164f48;font:400 27px/1 var(--serif)}.godeeper-row:active{opacity:.62}
 }
+@media(max-width:800px){
+.portalnav{justify-content:space-between!important}
+.portalquickmenu{position:relative;margin-left:auto}
+.portalquickmenu>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid rgb(23 21 18 / 22%);border-radius:999px;color:#171512;font:700 12px/1 var(--sans);letter-spacing:.02em}
+.portalquickmenu>summary::-webkit-details-marker{display:none}
+.portalquickmenu>summary:before{content:"";width:14px;height:8px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.portalquickmenu[open]>summary{background:#171512;color:#f7f1e7}
+.portalquickmenu-list{position:absolute;right:0;top:calc(100% + 8px);z-index:40;display:grid;min-width:190px;padding:6px;border:1px solid rgb(39 29 20 / 14%);border-radius:10px;background:#fffaf2;box-shadow:0 14px 34px rgb(30 20 10 / 18%)}
+.portalquickmenu-list a{padding:12px 12px;border-radius:7px;color:#171512;font:600 15px/1.1 var(--serif);text-decoration:none}
+.portalquickmenu-list a:active,.portalquickmenu-list a:focus-visible{background:#efe5d6}
+.portalcredits{padding:16px 17px 18px;background:#0b3f38;color:#f3ede2;border-top:1px solid rgb(255 255 255 / 10%)}
+.portalcredits ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.portalcredits li{display:grid;gap:4px;align-content:start}
+.portalcredits strong{font:400 15px/1.1 var(--serif);color:#fff}
+.portalcredits span{font:600 8.5px/1.3 var(--sans);letter-spacing:.04em;color:#bcd3cc;text-transform:uppercase}
+.portalcredits a{display:inline-block;margin-top:13px;color:#f3d9b0;font:700 11px/1 var(--sans);text-decoration:none}
+}
 @media(max-width:360px){.portalnav{min-height:62px!important;padding-inline:13px!important}.portalmonogram{width:37px;height:37px;font-size:13px}.portalbrandcopy strong{font-size:19px}.portalhero{min-height:438px!important}.portalhero-copy{width:64%!important;min-height:438px!important;padding:58px 10px 28px 16px!important}.portalhero h1{font-size:34px!important}.portalhero-deck{font-size:11.3px!important}.portalhero-photo{width:48%!important}.selectedreporting{padding-inline:14px}.selectedstory-lead{grid-template-columns:1fr;min-height:0}.selectedstory-lead figure{min-height:0;aspect-ratio:16/9}.selectedstory-lead p{display:none}}
 '''.strip()
 
@@ -139,14 +171,14 @@ def main():
     hero_start=source.find('<section class="portalhero"',nav_start)
     work_start=source.find('<section class="portalwork"',hero_start)
     if min(nav_start,hero_start,work_start)<0:raise RuntimeError('Expected mobile homepage structure is missing')
-    nav='''<nav class="portalnav" aria-label="Homepage identity"><a class="portalbrand" href="./"><span class="portalmonogram" aria-hidden="true">AR</span><span class="portalbrandcopy"><strong>Arafat Rahaman</strong><small>Journalist · Bangladesh</small></span></a></nav>'''
+    nav='''<nav class="portalnav" aria-label="Homepage identity"><a class="portalbrand" href="./"><span class="portalmonogram" aria-hidden="true">AR</span><span class="portalbrandcopy"><strong>Arafat Rahaman</strong><small>Journalist · Bangladesh</small></span></a><details class="portalquickmenu"><summary>Menu</summary><div class="portalquickmenu-list"><a href="about/">About</a><a href="all-work/">All work</a><a href="case-studies/">Case studies</a><a href="about/#research">Research</a><a href="photography/">Photography</a><a href="contact/">Contact</a></div></details></nav>'''
     hero='''<section class="portalhero" aria-labelledby="portal-home-title"><div class="portalhero-copy"><span class="portalkicker">Journalist · Bangladesh</span><h1 id="portal-home-title">Arafat Rahaman</h1><p class="portalhero-deck">Journalist at The Daily Star, reporting on education, governance, public accountability and social issues across Bangladesh.</p><div class="portalhero-actions"><a class="portalhero-primary" href="about/">About me <b aria-hidden="true">→</b></a><a href="#selected-reporting">Explore my work <b aria-hidden="true">↓</b></a></div></div><div class="portalhero-visual" aria-hidden="true"><figure class="portalhero-photo"><picture><source srcset="assets/portraits/byline.avif" type="image/avif"><img src="assets/portraits/byline.webp" alt="" width="1000" height="991" loading="eager" fetchpriority="high" decoding="async"></picture></figure></div></section>'''
-    source=source[:nav_start]+nav+hero+selected_reporting()+source[work_start:]
+    source=source[:nav_start]+nav+hero+credentials()+selected_reporting()+source[work_start:]
     source=re.sub(r'<section class="godeeper".*?</section>','',source,flags=re.I|re.S)
     footer_positions=[p for p in (source.find('<footer class="sitefooter"'),source.find('<footer class="portalfooter"')) if p>=0]
     if footer_positions:
         footer_start=min(footer_positions)
-        go_deeper='''<section class="godeeper" aria-label="More from my work"><header class="godeeper-head"><span class="godeeper-kicker">More from my work</span></header><nav class="godeeper-list" aria-label="Explore more portfolio work"><a class="godeeper-row" href="case-studies/"><span class="godeeper-copy"><strong>Reporting case studies</strong><small>How selected stories were reported, sourced and developed.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a><a class="godeeper-row" href="collections/"><span class="godeeper-copy"><strong>Beats &amp; story series</strong><small>Follow recurring coverage across education, governance and other subjects.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a><a class="godeeper-row" href="all-work/"><span class="godeeper-copy"><strong>Browse the full archive</strong><small>Search all work by topic, year and format.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a></nav></section>'''
+        go_deeper='''<section class="godeeper" aria-label="More from my work"><header class="godeeper-head"><span class="godeeper-kicker">More from my work</span></header><nav class="godeeper-list" aria-label="Explore more portfolio work"><a class="godeeper-row" href="case-studies/"><span class="godeeper-copy"><strong>Reporting case studies</strong><small>How selected stories were reported, sourced and developed.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a><a class="godeeper-row" href="collections/"><span class="godeeper-copy"><strong>Beats &amp; story series</strong><small>Follow recurring coverage across education, governance and other subjects.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a><a class="godeeper-row" href="about/#research"><span class="godeeper-copy"><strong>Research</strong><small>Academic papers on education and news trust in Bangladesh.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a><a class="godeeper-row" href="all-work/"><span class="godeeper-copy"><strong>Browse the full archive</strong><small>Search all work by topic, year and format.</small></span><b class="godeeper-arrow" aria-hidden="true">→</b></a></nav></section>'''
         source=source[:footer_start]+go_deeper+source[footer_start:]
     source=re.sub(rf'<style id="{STYLE_ID}">.*?</style>','',source,flags=re.I|re.S)
     source=source.replace('</head>',f'<style id="{STYLE_ID}">\n{CSS}\n</style></head>',1)
