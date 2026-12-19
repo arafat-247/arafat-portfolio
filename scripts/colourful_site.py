@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '1'
+VERSION = '2'
 
 NAV = [
     ('about/', 'About'), ('all-work/', 'Work'), ('reporting/', 'Reporting'), ('opinion/', 'Opinion'),
@@ -232,6 +232,85 @@ html body.cx .casehero h1{font-size:clamp(32px,5vw,56px)!important;max-width:22c
 html body.cx .casehero{grid-template-columns:1fr!important}
 html body.cx .pageintro,html body.cx .featurehero,html body.cx .photohero,html body.cx .collectionintro,html body.cx .storyhead.storyhero{width:100%!important;max-width:none!important}
 
+/* one size system for every page (round 2) */
+html body.cx .pageintro,html body.cx .featurehero,html body.cx .photohero,html body.cx .collectionintro,html body.cx .storyhead.storyhero{margin:16px 0 22px!important;padding:clamp(22px,4vw,38px) clamp(18px,3.5vw,40px)!important;border-radius:28px!important;gap:14px!important;box-shadow:0 12px 28px rgb(12 90 82 / 18%)!important}
+html body.cx [data-cx-word]::before{font-size:clamp(64px,14vw,150px)!important;-webkit-text-stroke-color:rgb(255 255 255 / 14%)!important}
+html body.cx .pageintro::after,html body.cx .featurehero::after,html body.cx .photohero::after,html body.cx .collectionintro::after{width:150px;height:150px;right:-50px;bottom:-60px}
+html body.cx .pageintro h1,html body.cx .featurehero h1,html body.cx .photohero h1,html body.cx .collectionintro h1{font-size:clamp(30px,6.4vw,54px)!important;line-height:1.02!important;margin-top:8px!important}
+html body.cx .casehero h1{font-size:clamp(26px,4.6vw,42px)!important}
+html body.cx .pageintro p,html body.cx .featurehero p,html body.cx .photohero p,html body.cx .collectionintro p{font-size:clamp(15px,1.6vw,17px)!important;margin-top:8px!important}
+html body.cx .eyebrow,html body.cx .casekicker{padding:6px 10px!important;font-size:10.5px!important}
+html body.cx .archive-total,html body.cx .photoindex,html body.cx .archive-totals button{min-width:120px!important;padding:12px 16px!important;border-radius:18px!important;gap:4px!important}
+html body.cx .archive-total strong,html body.cx .photoindex strong,html body.cx .archive-totals strong{font-size:clamp(26px,3.6vw,34px)!important}
+html body.cx .archive-total span,html body.cx .photoindex span,html body.cx .archive-totals span{font-size:11px!important}
+html body.cx .featurelinks a,html body.cx .collectionintro>a{margin-top:10px!important;padding:8px 13px!important;font-size:13px!important}
+
+/* story top card: compact */
+html body.cx .storyhead.storyhero{padding:clamp(20px,3.5vw,32px)!important;gap:10px!important}
+html body.cx .storyhero h1{font-size:clamp(26px,5.4vw,42px)!important;line-height:1.08!important;letter-spacing:-.03em!important;margin-top:6px!important;max-width:24ch}
+html body.cx .storyhero .standfirst{font-size:clamp(15px,1.7vw,17px)!important;line-height:1.5!important;margin-top:8px!important}
+html body.cx .storyhero-copy .back{margin-bottom:8px!important;font-size:11px!important}
+html body.cx .storykicker{gap:6px!important;margin:0!important}
+html body.cx .storykicker>*,html body.cx .storyhero .storycategory,html body.cx .storyhero .storytype{padding:5px 9px!important;font-size:10.5px!important}
+html body.cx .storyfooter{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px 16px!important;margin-top:14px!important;padding-top:14px!important}
+html body.cx .storyfooter .byline{display:flex!important;align-items:center!important;gap:10px!important}
+html body.cx .storyfooter .byline img{width:38px!important;height:38px!important;border-radius:50%!important;object-fit:cover!important}
+html body.cx .storyfooter .byline strong{font:800 13.5px/1.2 var(--cx-sans)!important}
+html body.cx .storyfooter .byline span,html body.cx .storyfooter .byline small{font:500 12px/1.3 var(--cx-sans)!important}
+html body.cx .storypublication{display:none!important}
+html body.cx .storyactions{display:flex!important;flex-wrap:wrap!important;gap:6px!important;margin-left:auto!important}
+html body.cx .storyactions button{height:32px!important;padding:0 12px!important;font-size:12px!important}
+html body.cx .storyhero-visual.storyhero-photo{max-height:300px!important}
+html body.cx .bodycopy>p:first-child::first-letter{font-size:2.6em}
+html body.cx .savedcopy{padding:14px 16px!important;font-size:14px!important;line-height:1.5!important;margin-bottom:22px!important}
+
+/* cards: same size everywhere */
+html body.cx .featurecard,html body.cx .workitem,html body.cx .casecard,html body.cx .collectioncard{padding:16px!important;gap:10px!important;border-radius:22px!important}
+html body.cx .featurecard figure{margin:-16px -16px 0!important;aspect-ratio:16/9!important}
+html body.cx .featurecard h2,html body.cx .workitem h2,html body.cx .casecard h2,html body.cx .collectioncard h3{font-size:18px!important;line-height:1.3!important}
+html body.cx .featurecard p,html body.cx .workitem p,html body.cx .casecard p,html body.cx .collectioncard p{font-size:14.5px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+html body.cx .featuremeta>*,html body.cx .workmeta span{padding:5px 9px!important;font-size:10.5px!important}
+html body.cx .workitem .read,html body.cx .casecard .textlink,html body.cx .collectioncard small{padding:8px 13px!important;font-size:12.5px!important}
+html body.cx .collectionsection>h2,html body.cx section>header h2,html body.cx .coverage h2,html body.cx .recognition h2,html body.cx .education-compact h2,html body.cx .career-timeline h2,html body.cx .portfolio-related h2{font-size:clamp(22px,3vw,28px)!important;margin-bottom:12px!important}
+html body.cx .aboutlead{padding:20px!important;border-radius:24px!important}
+html body.cx .aboutlead figure{width:min(56vw,220px)!important}
+@media(min-width:800px){html body.cx .aboutlead{grid-template-columns:240px 1fr!important}}
+html body.cx .biocopy p{font-size:16px!important}
+html body.cx .aboutfacts>div{padding:14px 16px!important;border-radius:20px!important;gap:4px!important}
+html body.cx .aboutfacts strong{font-size:26px!important}
+html body.cx .coverage,html body.cx .career-timeline,html body.cx .education-compact,html body.cx .recognition,html body.cx .membership,html body.cx aside[aria-label="Professional profiles"],html body.cx .caseblock,html body.cx .casepanel,html body.cx .caseoriginal,html body.cx .portfolio-related{padding:20px!important;border-radius:24px!important}
+html body.cx .timeline-copy h3,html body.cx .recognition h3,html body.cx .education-compact strong{font-size:16px!important}
+
+/* contact: tidy list of ways to reach me */
+html body.cx .contactgrid{grid-template-columns:1fr!important;gap:10px!important;max-width:720px!important}
+@media(min-width:900px){html body.cx .contactgrid{grid-template-columns:repeat(3,1fr)!important;max-width:none!important}}
+html body.cx .contactgrid>*{position:relative!important;display:grid!important;grid-template-columns:44px 1fr auto!important;grid-template-rows:auto auto!important;align-items:center!important;column-gap:14px!important;row-gap:3px!important;min-height:0!important;padding:16px 18px!important;border-radius:22px!important;background:#fff!important;color:var(--cx-ink)!important;box-shadow:0 8px 24px rgb(11 47 43 / 7%)!important}
+html body.cx .contactgrid>*:nth-child(2),html body.cx .contactgrid>*:nth-child(3){background:#fff!important;color:var(--cx-ink)!important}
+html body.cx .contactgrid>*::before{content:"@"!important;display:grid!important;place-items:center;grid-column:1;grid-row:1 / span 2;width:44px!important;height:44px!important;border-radius:50%;background:var(--cx-coral)!important;color:var(--cx-ink);font:900 17px/1 var(--cx-sans);position:static!important}
+html body.cx .contactgrid>*:nth-child(2)::before{content:"in"!important;background:var(--cx-yellow)!important;color:#3a2a00}
+html body.cx .contactgrid>*:nth-child(3)::before{content:"⌂"!important;background:var(--cx-mint)!important}
+html body.cx .contactgrid span{grid-column:2;grid-row:1;font-size:11px!important;color:var(--cx-soft)!important}
+html body.cx .contactgrid strong{grid-column:2;grid-row:2;font-size:16.5px!important;line-height:1.25!important}
+html body.cx .contactgrid i{grid-column:3;grid-row:1 / span 2;align-self:center!important;padding:8px 12px;border-radius:999px;background:#eef6f4;color:var(--cx-teal)!important;font-size:12.5px!important;white-space:nowrap}
+html body.cx .contactgrid>div i{background:transparent;color:var(--cx-soft)!important;padding:0}
+@media(max-width:420px){html body.cx .contactgrid i{display:none!important}}
+html body.cx .contactgrid a:hover{transform:translateY(-3px)!important}
+
+/* contact layout + call-to-action card */
+html body.cx .contactgrid{grid-template-columns:1fr!important;max-width:none!important}
+html body.cx .contactpage{display:grid!important;grid-template-columns:1fr!important;gap:0 18px!important;align-items:start!important}
+html body.cx .contactpage>header{grid-column:1 / -1}
+@media(min-width:900px){html body.cx .contactpage{grid-template-columns:1.25fr 1fr!important}html body.cx .contactgrid{grid-template-columns:1fr!important}}
+.cx-cta{position:relative;overflow:hidden;margin-top:10px;padding:22px 20px;border-radius:22px;background:var(--cx-coral);color:var(--cx-ink)}
+.cx-cta::after{content:"";position:absolute;right:-46px;top:-46px;width:96px;height:96px;border-radius:50%;background:var(--cx-yellow);opacity:.9}
+.cx-cta h2{position:relative;margin:0 0 8px;font:900 clamp(22px,3vw,28px)/1.1 var(--cx-sans);letter-spacing:-.02em;color:var(--cx-ink)}
+.cx-cta p{position:relative;max-width:30ch;margin:0 0 16px;font:500 15px/1.5 var(--cx-sans);color:#4a1f12}
+.cx-cta div{position:relative;display:flex;flex-wrap:wrap;gap:8px}
+.cx-cta a{display:inline-flex;align-items:center;height:42px;padding:0 16px;border-radius:999px;background:var(--cx-ink);color:#fff!important;font:800 13.5px/1 var(--cx-sans);text-decoration:none!important;transition:transform .15s}
+.cx-cta a+a{background:transparent;color:var(--cx-ink)!important;border:2px solid var(--cx-ink)}
+.cx-cta a:active{transform:scale(.96)}
+@media(min-width:900px){.cx-cta{margin-top:0}}
+
 /* reveal motion */
 html body.cx .cx-reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
 html body.cx .cx-reveal.cx-in{opacity:1;transform:none}
@@ -330,8 +409,36 @@ def skin(path: Path) -> bool:
     head_add = f'<link rel="stylesheet" href="{root}assets/colourful/site.css?v={VERSION}">'
     source = source.replace('</head>', head_add + '</head>', 1)
     source = source.replace('</body>', f'<script src="{root}assets/colourful/site.js?v={VERSION}" defer></script></body>', 1)
+    if path.relative_to(DIST).parts[0] == 'contact':
+        source = add_contact_card(source)
     path.write_text(source, encoding='utf-8')
     return True
+
+
+def add_contact_card(source: str) -> str:
+    """A clear call to action beside the contact list, using links already on the page."""
+    email = re.search(r'href="(mailto:[^"]+)"', source)
+    linkedin = re.search(r'href="(https://[a-z]+\.linkedin\.com/[^"]+)"', source)
+    daily_star = re.search(r'href="(https://www\.thedailystar\.net/author/[^"]+)"', source)
+    links = ''
+    if email:
+        links += f'<a href="{email.group(1)}">Email me</a>'
+    if linkedin:
+        links += f'<a href="{linkedin.group(1)}" rel="me noopener">LinkedIn</a>'
+    if daily_star:
+        links += f'<a href="{daily_star.group(1)}" rel="noopener">My Daily Star page</a>'
+    card = ('<section class="cx-cta" aria-labelledby="cx-cta-title"><h2 id="cx-cta-title">Got a story or a lead?</h2>'
+            '<p>Write to me about reporting enquiries, story leads and professional work.</p>'
+            f'<div>{links}</div></section>')
+    marker = '<div class="contactgrid">'
+    start = source.find(marker)
+    if start < 0:
+        return source
+    end = source.find('</div></div>', start)
+    if end < 0:
+        return source
+    end += len('</div></div>')
+    return source[:end] + card + source[end:]
 
 
 def main() -> None:
