@@ -14,6 +14,7 @@ from datetime import datetime
 from pathlib import Path
 
 from palette import apply_tone
+from theme import THEME, apply_theme, home_extra
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
@@ -593,6 +594,10 @@ body.home .portalhome-mobile>.cc{
 """.strip()
 
 
+def paint(css: str) -> str:
+    return apply_theme(css) if THEME else apply_tone(css)
+
+
 def main() -> None:
     if not HOME.is_file():
         raise FileNotFoundError('dist/index.html does not exist; run the build first')
@@ -634,9 +639,12 @@ def main() -> None:
         a = source.find(marker)
         b = source.find('</style>', a) + len('</style>')
         source = source[:a] + source[b:]
-    source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{apply_tone(CSS)}\n</style></head>', 1)
+    source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{paint(CSS)}\n</style></head>', 1)
     if DESKTOP_HOME:
-        source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}">\n{apply_tone(DESKTOP_CSS)}\n</style></head>', 1)
+        source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}">\n{paint(DESKTOP_CSS)}\n</style></head>', 1)
+    extra = home_extra()
+    if extra:
+        source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}-theme">{extra}</style></head>', 1)
     HOME.write_text(source, encoding='utf-8')
     print(f'Portfolio phone homepage applied: {len(work)} bylined works, desktop untouched')
 
