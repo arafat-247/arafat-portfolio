@@ -29,6 +29,7 @@ DESKTOP_HOME = True
 THUMBS = 'assets/thumbs'
 
 STREAM_LABELS = {'reporting': 'Reporting', 'opinion': 'Opinion', 'thoughts': 'Thoughts'}
+BEATS = ['Education', 'Governance', 'Rights & justice', 'Public accountability', 'Youth & civic life']
 TICKER = ['Education', 'Governance', 'Public accountability', 'Rights & justice', 'Youth & civic life', 'Data stories', 'Photography']
 
 
@@ -129,7 +130,8 @@ def hero_block(work, settings) -> str:
         '<span class="cc-st cc-st1">Education</span><span class="cc-st cc-st2">Governance</span>'
         f'<span class="cc-st cc-st3">{len(work)} stories</span></div>'
         '<h1 id="portal-home-title">Arafat Rahaman</h1>'
-        f'<p class="cc-sub">Journalist at {esc(org)}, telling stories of people, power and policy in Bangladesh.</p>'
+        f'<p class="cc-sub"><span class="cc-beatline">Reporting on <b class="cc-beat" data-beats="{esc("|".join(BEATS))}">{esc(BEATS[0])}</b></span>'
+        f'Journalist at {esc(org)}, telling stories of people, power and policy in Bangladesh.</p>'
         '<div class="cc-btns"><a class="cc-btn cc-btn-white" href="#cc-work">See my work</a>'
         '<a class="cc-btn cc-btn-line" href="#cc-contact">Say hello</a></div></section>'
     )
@@ -616,8 +618,14 @@ MOTION_CSS = r"""
 .cc .cc-pic.spin::before,.cc .cc-pic.spin::after{animation:cc-turn 1.2s cubic-bezier(.5,0,.2,1)}
 .cc .cc-pic.spin img{animation:cc-pop 1.2s ease}
 @keyframes cc-turn{to{rotate:360deg}}
+.cc .cc-beatline{display:block;margin-bottom:8px;font:800 14px/1.3 var(--sans);letter-spacing:.02em;color:var(--yellow)}
+.cc .cc-beat{display:inline-block;color:var(--soft);transition:opacity .35s ease,translate .35s ease}
+.cc .cc-beat.out{opacity:0;translate:0 8px}
+.cc .cc-outline,.cc .cc-pic{will-change:translate}
+.cc.rise .cc-story{opacity:0;translate:0 28px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1)}
+.cc.rise .cc-story.in{opacity:1;translate:0 0}
 @keyframes cc-pop{40%{scale:1.03}}
-@media (prefers-reduced-motion:reduce){.cc .cc-pic.js .cc-st{transition:none}.cc .cc-pic.spin::before,.cc .cc-pic.spin::after,.cc .cc-pic.spin img{animation:none}}
+@media (prefers-reduced-motion:reduce){.cc .cc-beat{transition:none}.cc.rise .cc-story{opacity:1;translate:none;transition:none}.cc .cc-pic.js .cc-st{transition:none}.cc .cc-pic.spin::before,.cc .cc-pic.spin::after,.cc .cc-pic.spin img{animation:none}}
 """.strip()
 
 MOTION_JS = r"""
@@ -632,6 +640,16 @@ const play=()=>{const n=Date.now();if(n-lastT<900)return;lastT=n;k++;place();pic
 const seen=()=>{const r=pic.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight};
 addEventListener('scroll',()=>{const y=scrollY,d=y>lastY?1:y<lastY?-1:0;lastY=y;if(!d||d===dir)return;dir=d;if(seen())play()},{passive:true});
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&lastT)play()}),{threshold:.35}).observe(pic);
+const cc=pic.closest('.cc'),outline=cc&&cc.querySelector('.cc-outline');
+let tick=false;const depth=()=>{tick=false;const y=Math.min(scrollY,1000);if(outline)outline.style.translate=`0 ${(y*.32).toFixed(1)}px`;pic.style.translate=`0 ${(y*-.07).toFixed(1)}px`};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(depth)}},{passive:true});
+const beat=cc&&cc.querySelector('.cc-beat');
+if(beat){const list=(beat.dataset.beats||'').split('|').filter(Boolean);let b=0;setInterval(()=>{if(document.hidden||list.length<2)return;beat.classList.add('out');setTimeout(()=>{b=(b+1)%list.length;beat.textContent=list[b];beat.classList.remove('out')},360)},2800)}
+const count=el=>{const t=el.textContent.trim(),m=t.match(/^(\d+)(\D*)$/);if(!m)return;const n=+m[1];if(n>=1900&&n<=2100)return;const t0=performance.now(),d=1400;const f=now=>{const p=Math.min(1,(now-t0)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(n*e)+m[2];if(p<1)requestAnimationFrame(f)};el.textContent='0'+m[2];requestAnimationFrame(f)};
+const nums=cc?[...cc.querySelectorAll('.cc-stats b')]:[];
+const io1=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io1.unobserve(e.target);count(e.target)}}),{threshold:.6});nums.forEach(n=>io1.observe(n));
+const cards=cc?[...cc.querySelectorAll('.cc-story')]:[];
+if(cards.length){cc.classList.add('rise');const io2=new IntersectionObserver(es=>{let k=0;es.forEach(e=>{if(e.isIntersecting){io2.unobserve(e.target);const el=e.target;setTimeout(()=>el.classList.add('in'),k++*140)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});cards.forEach(c=>io2.observe(c))}
 })();
 """.strip()
 
