@@ -11,10 +11,12 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from palette import apply_tone
+
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '4'
+VERSION = '5'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.
@@ -451,8 +453,8 @@ def add_contact_card(source: str) -> str:
 def phone_only_css() -> str:
     """Scope the whole style to phone widths; wider screens keep the old pages."""
     if ALL_WIDTHS:
-        return CSS + '\n'
-    return (f'@media (max-width:{PHONE_MAX}px){{\n{CSS}\n}}\n'
+        return apply_tone(CSS) + '\n'
+    return (f'@media (max-width:{PHONE_MAX}px){{\n{apply_tone(CSS)}\n}}\n'
             f'@media (min-width:{PHONE_MAX + 1}px){{.cx-progress,.cx-bar,.cx-cta{{display:none!important}}}}\n')
 
 

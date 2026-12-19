@@ -13,6 +13,8 @@ import json
 from datetime import datetime
 from pathlib import Path
 
+from palette import apply_tone
+
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 HOME = DIST / 'index.html'
@@ -632,9 +634,9 @@ def main() -> None:
         a = source.find(marker)
         b = source.find('</style>', a) + len('</style>')
         source = source[:a] + source[b:]
-    source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{CSS}\n</style></head>', 1)
+    source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{apply_tone(CSS)}\n</style></head>', 1)
     if DESKTOP_HOME:
-        source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}">\n{DESKTOP_CSS}\n</style></head>', 1)
+        source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}">\n{apply_tone(DESKTOP_CSS)}\n</style></head>', 1)
     HOME.write_text(source, encoding='utf-8')
     print(f'Portfolio phone homepage applied: {len(work)} bylined works, desktop untouched')
 
