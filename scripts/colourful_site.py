@@ -14,11 +14,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '3'
+VERSION = '4'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.
 PHONE_MAX = 800
+# Set to True once the computer version is approved.
+ALL_WIDTHS = True
 
 NAV = [
     ('about/', 'About'), ('all-work/', 'Work'), ('reporting/', 'Reporting'), ('opinion/', 'Opinion'),
@@ -448,6 +450,8 @@ def add_contact_card(source: str) -> str:
 
 def phone_only_css() -> str:
     """Scope the whole style to phone widths; wider screens keep the old pages."""
+    if ALL_WIDTHS:
+        return CSS + '\n'
     return (f'@media (max-width:{PHONE_MAX}px){{\n{CSS}\n}}\n'
             f'@media (min-width:{PHONE_MAX + 1}px){{.cx-progress,.cx-bar,.cx-cta{{display:none!important}}}}\n')
 
@@ -457,7 +461,8 @@ def main() -> None:
         raise FileNotFoundError('dist does not exist; run the build first')
     ASSET_DIR.mkdir(parents=True, exist_ok=True)
     (ASSET_DIR / 'site.css').write_text(phone_only_css(), encoding='utf-8')
-    (ASSET_DIR / 'site.js').write_text(JS.replace('__PHONE_MAX__', str(PHONE_MAX)) + '\n', encoding='utf-8')
+    limit = '100000' if ALL_WIDTHS else str(PHONE_MAX)
+    (ASSET_DIR / 'site.js').write_text(JS.replace('__PHONE_MAX__', limit) + '\n', encoding='utf-8')
     changed = sum(skin(p) for p in DIST.rglob('*.html') if 'admin' not in p.relative_to(DIST).parts)
     print(f'Colourful skin applied to {changed} inner pages')
 
