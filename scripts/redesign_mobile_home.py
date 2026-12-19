@@ -337,8 +337,8 @@ body.home .portalhome-mobile>.cc{
 
 /* hero */
 .cc .cc-hero{position:relative;padding:0 20px 34px;text-align:center}
-.cc .cc-outline{margin:0 -20px;font:900 clamp(78px,24vw,104px)/.85 var(--sans);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgb(255 255 255 / 30%);white-space:nowrap;text-align:left;padding-left:12px}
-.cc .cc-pic{position:relative;width:min(62vw,240px);aspect-ratio:1;margin:-44px auto 0}
+.cc .cc-outline{margin:0 -6px;font:900 clamp(40px,14.2vw,104px)/.85 var(--sans);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgb(255 255 255 / 30%);white-space:nowrap;text-align:center;padding:14px 0 0}
+.cc .cc-pic{position:relative;width:min(62vw,240px);aspect-ratio:1;margin:6px auto 0}
 .cc .cc-pic img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:6px solid var(--coral)}
 .cc .cc-st{position:absolute;padding:8px 13px;border-radius:999px;font:800 12.5px/1 var(--sans);white-space:nowrap;box-shadow:0 8px 16px rgb(0 0 0 / 25%)}
 .cc .cc-st1{top:14px;left:-38px;background:var(--yellow);color:#3a2a00;transform:rotate(-10deg)}
