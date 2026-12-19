@@ -604,22 +604,35 @@ body.home .portalhome-mobile>.cc{
 """.strip()
 
 
-# Gentle, repeating motion around the hero photo: a turning ring with a dot
-# that circles it, and the three labels drifting on their own loops.
+# Motion around the hero photo that plays once each time the visitor changes
+# scroll direction (or the photo comes back into view): the dashed ring turns
+# once and the three labels move to new spots around the photo.
 MOTION_CSS = r"""
-.cc .cc-pic::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:3px dashed var(--yellow);opacity:.85;animation:cc-spin 18s linear infinite;pointer-events:none}
-.cc .cc-pic::after{content:"";position:absolute;inset:-16px;border-radius:50%;background:radial-gradient(circle at 50% 0,var(--yellow) 0 7px,transparent 8px);animation:cc-spin 7s linear infinite reverse;pointer-events:none}
-.cc .cc-pic img{position:relative;z-index:1;animation:cc-glow 6s ease-in-out infinite}
+.cc .cc-pic::before{content:"";position:absolute;inset:-16px;border-radius:50%;border:3px dashed var(--yellow);opacity:.8;pointer-events:none}
+.cc .cc-pic::after{content:"";position:absolute;inset:-16px;border-radius:50%;background:radial-gradient(circle at 50% 0,var(--yellow) 0 7px,transparent 8px);pointer-events:none}
+.cc .cc-pic img{position:relative;z-index:1}
 .cc .cc-st{z-index:2}
-.cc .cc-st1{animation:cc-drift1 7s ease-in-out infinite}
-.cc .cc-st2{animation:cc-drift2 8s ease-in-out infinite .8s}
-.cc .cc-st3{animation:cc-drift3 6.5s ease-in-out infinite 1.6s}
-@keyframes cc-spin{to{rotate:360deg}}
-@keyframes cc-glow{0%,100%{box-shadow:0 0 0 0 rgb(211 178 115 / 0%)}50%{box-shadow:0 0 0 10px rgb(211 178 115 / 22%)}}
-@keyframes cc-drift1{0%,100%{translate:0 0;rotate:0deg}25%{translate:-8px 10px;rotate:5deg}50%{translate:6px 16px;rotate:-3deg}75%{translate:10px -4px;rotate:4deg}}
-@keyframes cc-drift2{0%,100%{translate:0 0;rotate:0deg}30%{translate:10px -14px;rotate:-5deg}60%{translate:-8px -6px;rotate:4deg}80%{translate:4px 8px;rotate:-2deg}}
-@keyframes cc-drift3{0%,100%{translate:0 0;rotate:0deg}35%{translate:12px 6px;rotate:4deg}65%{translate:-6px 12px;rotate:-5deg}85%{translate:-10px -4px;rotate:2deg}}
-@media (prefers-reduced-motion:reduce){.cc .cc-pic::before,.cc .cc-pic::after,.cc .cc-pic img,.cc .cc-st{animation:none!important}}
+.cc .cc-pic.js .cc-st{top:var(--y);left:var(--x);right:auto;bottom:auto;transform:translate(-50%,-50%) rotate(var(--r));transition:top .9s cubic-bezier(.5,0,.2,1),left .9s cubic-bezier(.5,0,.2,1),transform .9s cubic-bezier(.5,0,.2,1)}
+.cc .cc-pic.spin::before,.cc .cc-pic.spin::after{animation:cc-turn 1.2s cubic-bezier(.5,0,.2,1)}
+.cc .cc-pic.spin img{animation:cc-pop 1.2s ease}
+@keyframes cc-turn{to{rotate:360deg}}
+@keyframes cc-pop{40%{scale:1.03}}
+@media (prefers-reduced-motion:reduce){.cc .cc-pic.js .cc-st{transition:none}.cc .cc-pic.spin::before,.cc .cc-pic.spin::after,.cc .cc-pic.spin img{animation:none}}
+""".strip()
+
+MOTION_JS = r"""
+(()=>{const pic=document.querySelector('.cc .cc-pic');if(!pic)return;
+const slots=[[10,14,-10],[96,30,7],[98,78,8],[70,102,-4],[18,96,-4],[-2,55,-8]];
+const st=[...pic.querySelectorAll('.cc-st')],base=[0,2,4];let k=0;
+const place=()=>st.forEach((e,i)=>{const s=slots[(base[i]+k)%slots.length];e.style.setProperty('--x',s[0]+'%');e.style.setProperty('--y',s[1]+'%');e.style.setProperty('--r',s[2]+'deg')});
+place();pic.classList.add('js');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+let lastY=scrollY,dir=0,lastT=0;
+const play=()=>{const n=Date.now();if(n-lastT<900)return;lastT=n;k++;place();pic.classList.remove('spin');void pic.offsetWidth;pic.classList.add('spin')};
+const seen=()=>{const r=pic.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight};
+addEventListener('scroll',()=>{const y=scrollY,d=y>lastY?1:y<lastY?-1:0;lastY=y;if(!d||d===dir)return;dir=d;if(seen())play()},{passive:true});
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&lastT)play()}),{threshold:.35}).observe(pic);
+})();
 """.strip()
 
 
@@ -677,6 +690,12 @@ def main() -> None:
         b = source.find('</style>', a) + len('</style>')
         source = source[:a] + source[b:]
     source = source.replace('</head>', f'<style id="{STYLE_ID}-motion">\n{paint(MOTION_CSS)}\n</style></head>', 1)
+    marker = f'<script id="{STYLE_ID}-motion-js">'
+    while marker in source:
+        a = source.find(marker)
+        b = source.find('</script>', a) + len('</script>')
+        source = source[:a] + source[b:]
+    source = source.replace('</body>', f'<script id="{STYLE_ID}-motion-js">\n{MOTION_JS}\n</script></body>', 1)
     extra = home_extra()
     if extra:
         source = source.replace('</head>', f'<style id="{DESKTOP_STYLE_ID}-theme">{extra}</style></head>', 1)
