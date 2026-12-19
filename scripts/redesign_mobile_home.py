@@ -9,6 +9,7 @@ research and contact. The desktop desk homepage is not touched.
 from __future__ import annotations
 
 import html
+import re
 import json
 from datetime import datetime
 from pathlib import Path
@@ -248,8 +249,17 @@ def research_block(settings) -> str:
         return ''
 
     def paper(p):
-        venue = f'<small>{esc(p.get("venue"))}</small>' if p.get('venue') else ''
-        return f'<li class="cc-card"><span class="cc-tag">{esc(p.get("status"))}</span><strong>{esc(p.get("title"))}</strong>{venue}</li>'
+        bits = [date_label(p.get('date')) if p.get('date') else '', str(p.get('venue') or '')]
+        co = ', '.join(str(c) for c in p.get('coauthors', []) if c)
+        if co:
+            bits.append(f'With {co}')
+        meta = ' · '.join(esc(b) for b in bits if b)
+        small = f'<small>{meta}</small>' if meta else ''
+        title = esc(p.get('title'))
+        doi = str(p.get('doi') or '').strip()
+        if doi and re.fullmatch(r'10\.\d{4,9}/[^\s"<>]+', doi):
+            title = f'<a href="https://doi.org/{esc(doi)}" rel="noopener">{title}</a>'
+        return f'<li class="cc-card"><span class="cc-tag">{esc(p.get("status"))}</span><strong>{title}</strong>{small}</li>'
 
     return (
         '<section class="cc-sec" aria-labelledby="cc-research-title">'

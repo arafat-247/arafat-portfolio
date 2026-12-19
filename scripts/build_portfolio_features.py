@@ -1,6 +1,7 @@
 """Build All Work search data, curated collections and the About career timeline."""
 from __future__ import annotations
 import html,json,re
+from datetime import datetime
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -100,7 +101,23 @@ def build_about(settings):
     entries.sort(key=year,reverse=True)
     timeline="".join(f'<li class="timeline-item"><div class="timeline-year">{esc(y)}</div><div class="timeline-copy"><span>{esc(k)}</span><h3>{esc(t)}</h3><p>{esc(o)}{(" · "+esc(l)) if l else ""}</p></div></li>' for y,k,t,o,l in entries)
     edu="".join(f'<li><strong>{esc(x.get("degree"))} · {esc(x.get("subject"))}</strong><span>{esc(x.get("institution"))} · {esc(x.get("year"))}</span></li>' for x in settings.get("education",[]))
-    research="".join(f'<li><strong>{esc(x.get("title"))}</strong><span>{esc(x.get("status"))}{(" · "+esc(x.get("venue"))) if x.get("venue") else ""}{(" · "+esc(x.get("note"))) if x.get("note") else ""}</span></li>' for x in settings.get("research",[]))
+    def paper(x):
+        doi=str(x.get("doi") or "").strip()
+        title=esc(x.get("title"))
+        if doi and re.fullmatch(r'10\.\d{4,9}/[^\s"<>]+', doi):
+            title=f'<a href="https://doi.org/{esc(doi)}" rel="noopener">{title}</a>'
+        bits=[esc(x.get("status"))]
+        if x.get("date"):
+            try:
+                d=datetime.fromisoformat(str(x["date"])); bits.append(f'{d.day} {d.strftime("%B %Y")}')
+            except ValueError: pass
+        if x.get("venue"): bits.append(esc(x.get("venue")))
+        if x.get("note"): bits.append(esc(x.get("note")))
+        co=", ".join(esc(c) for c in x.get("coauthors",[]) if c)
+        extra=f'<span>With {co}</span>' if co else ""
+        doi_line=f'<span>DOI: <a href="https://doi.org/{esc(doi)}" rel="noopener">{esc(doi)}</a></span>' if doi else ""
+        return f'<li><strong>{title}</strong><span>{" · ".join(b for b in bits if b)}</span>{extra}{doi_line}</li>'
+    research="".join(paper(x) for x in settings.get("research",[]))
     research_block=f'''<section class="education-compact research-compact" id="research"><div><span class="eyebrow">Research</span><h2>Academic research</h2></div><ul>{research}</ul></section>''' if research else ""
     block=f'''<section class="career-timeline" id="career-timeline"><header><div><span class="eyebrow">Career</span><h2>Timeline</h2></div><p>Newsroom roles. Awards and fellowships are listed further down.</p></header><ol>{timeline}</ol></section><section class="education-compact"><div><span class="eyebrow">Education</span><h2>Academic foundation</h2></div><ul>{edu}</ul></section>{research_block}'''
     source=re.sub(r'<section class="profiledetails">.*?</section>',block,source,count=1,flags=re.S)

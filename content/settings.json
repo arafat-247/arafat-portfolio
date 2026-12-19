@@ -109,16 +109,41 @@
   ],
   "research": [
     {
-      "title": "Academic stream participation in Bangladesh's secondary education",
-      "status": "Under review",
-      "venue": "International Journal of Educational Development",
-      "note": "submitted September 2026"
+      "title": "Institutional Concentration of Academic Stream Participation in Bangladesh Secondary Education: Evidence from Nine Education Boards between 2022 and 2025",
+      "status": "Preprint",
+      "date": "2026-12-16",
+      "venue": "Under review at International Journal of Educational Development",
+      "doi": "10.35542/osf.io/ujsa6",
+      "coauthors": []
     },
     {
-      "title": "Trust Along Party Lines: Political Partisanship and News Credibility in Bangladesh",
-      "status": "Working paper, in preparation",
+      "title": "Trust Along Party Lines? Partisanship and Confidence in the Press in Bangladesh, 1996–2018",
+      "status": "Preprint",
+      "date": "2026-12-08",
       "venue": "",
-      "note": "secondary analysis of World Values Survey data"
+      "doi": "10.31235/osf.io/mfn5e",
+      "coauthors": []
+    },
+    {
+      "title": "Missing Subject Teachers? Staffing Records, Science Provision and Examination Results in Bangladesh’s Secondary Schools",
+      "status": "Preprint",
+      "date": "2026-12-03",
+      "venue": "",
+      "doi": "10.21203/rs.3.rs-11824897/v1",
+      "coauthors": [
+        "Mst Jannatul Ferdous",
+        "Heya Mubasshira"
+      ]
+    },
+    {
+      "title": "Sticky at the Top, Churning at the Bottom: The Concentration and Persistence of Examination Success across Secondary Schools in Bangladesh, 2022–2026",
+      "status": "Preprint",
+      "date": "2026-11-25",
+      "venue": "",
+      "doi": "10.21203/rs.3.rs-11824857/v1",
+      "coauthors": [
+        "Mst Jannatul Ferdus"
+      ]
     }
   ]
 }

@@ -110,6 +110,9 @@ html body.cx .bodycopy{{color:{p['body']}!important}}
 html body.cx .sitefooter{{border-top:1px solid {p['line']}!important}}
 html body.cx .aboutfacts>div,html body.cx .aboutfacts>div:nth-child(2),html body.cx .aboutfacts>div:nth-child(3){{background:{p['card']}!important;color:{p['text']}!important}}
 html body.cx .aboutfacts>div *{{color:inherit}}html body.cx .aboutfacts>div strong{{color:{p['accent_text']}!important}}
+html body.cx .membership strong,html body.cx .membership h3,html body.cx .membership a{{color:{p['text']}!important;opacity:1!important}}
+html body.cx .membership p,html body.cx .membership span:not(.eyebrow){{color:{p['soft']}!important;opacity:1!important}}
+html body.cx .membership{{opacity:1!important;filter:none!important}}
 html body.cx .savedcopy strong,html body.cx .savedcopy b{{color:{p['text']}!important}}
 html body.cx .savedcopy{{border-left:4px solid {p['accent']}!important}}
 """
