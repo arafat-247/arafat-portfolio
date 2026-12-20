@@ -128,6 +128,23 @@ html[data-theme="dark"] .portfolio-related__all,html[data-theme="dark"] .portfol
 """.strip()
 
 
+EXTRA_CSS = """/* Case study extras */
+.casebyline{font-size:15px;color:var(--muted);margin-top:10px}
+.casefigs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 4px}
+.casefigs div{padding:18px 18px 16px;border-top:3px solid var(--accent);background:#eee7da;border-radius:14px}
+.casefigs b{display:block;font-size:clamp(26px,3.4vw,38px);line-height:1.05;letter-spacing:-.02em}
+.casefigs span{display:block;margin-top:8px;font-size:14px;line-height:1.4;color:var(--muted)}
+.casevoice blockquote{margin:0;padding:18px 22px;border-left:4px solid var(--accent);background:rgb(255 255 255 / 35%);border-radius:0 14px 14px 0}
+.casevoice blockquote p{font-size:clamp(18px,2.2vw,22px);line-height:1.45;margin:0}
+.casevoice blockquote footer{margin-top:10px;font-size:14px;color:var(--muted)}
+.caserelated ul{list-style:none;padding:0;margin:0}
+.caserelated li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.caserelated li span{flex:none;font-size:13px;color:var(--muted)}
+.casefig1{margin:.3rem 0 .2rem}.casefig1 b{font-size:20px;margin-right:4px}
+@media(max-width:700px){.casefigs{grid-template-columns:1fr}.caserelated li{flex-direction:column;gap:2px}}
+"""
+
+
 def esc(value: str) -> str:
     return html.escape(str(value), quote=True)
 
@@ -204,18 +221,105 @@ def schema_block(study: dict, canonical: str, image_url: str | None = None) -> s
     )
 
 
+def nice_date(value: str) -> str:
+    try:
+        from datetime import date
+        d = date.fromisoformat(str(value)[:10])
+        return f"{d.day} {d.strftime('%B %Y')}"
+    except ValueError:
+        return str(value)
+
+
+def story_titles() -> dict:
+    titles = {}
+    for f in (ROOT / "content" / "articles").glob("*.json"):
+        try:
+            a = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if a.get("status") == "published" and a.get("local_url"):
+            titles[a["local_url"]] = (a.get("title", ""), str(a.get("date_published", ""))[:10])
+    return titles
+
+
+TITLES: dict = {}
+
+
+def byline(study: dict) -> str:
+    co = [c for c in study.get("coauthors", []) if c]
+    if not co:
+        return "Reported and written by Arafat Rahaman."
+    return "Reported by Arafat Rahaman with " + " and ".join(esc(c) for c in co) + "."
+
+
 def study_body(study: dict) -> str:
     topics = " · ".join(esc(t) for t in study.get("topics", []))
     evidence = "".join(f"<li>{esc(item)}</li>" for item in study.get("evidence", []))
-    return f'''<section class="page casepage"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/case-studies/">Reporting case studies</a><span aria-hidden="true">›</span><span aria-current="page">{esc(study['title'])}</span></nav><header class="pageintro casehero"><div><span class="eyebrow">Flagship reporting case study</span><h1>{esc(study['title'])}</h1><p>{esc(study['description'])}</p></div></header><div class="casegrid"><div><section class="caseblock"><span class="casekicker">Reporting question</span><h2>What the reporting set out to establish</h2><p>{esc(study['question'])}</p></section><section class="caseblock"><span class="casekicker">Approach</span><h2>How the story was reported</h2><p>{esc(study['reporting_note'])}</p></section><section class="caseblock"><span class="casekicker">Evidence</span><h2>Key evidence used</h2><ul class="caseevidence">{evidence}</ul></section><section class="caseblock"><span class="casekicker">Why it matters</span><h2>What this adds</h2><p>{esc(study['why_it_matters'])}</p></section></div><aside class="casepanel"><span class="casekicker">Original publication</span><h2>{esc(study['source_title'])}</h2><p>Published by The Daily Star on {esc(study.get('date_published',''))}.</p><p><a class="textlink" href="{esc(study['source_url'])}" rel="noopener noreferrer">Read the original Daily Star story ↗</a></p><p><a class="textlink" href="/{esc(study['source_path'])}">Read the archived portfolio copy →</a></p><p>{topics}</p></aside></div><div class="caseoriginal"><strong>About this page</strong><p>This is a portfolio case study, not a replacement publication of the original article. It adds reporting context and evidence notes while preserving a direct link to The Daily Star version.</p></div></section>'''
+    figures = "".join(f'<div><b>{esc(n)}</b><span>{esc(t)}</span></div>' for n, t in study.get("figures", []))
+    figures_html = f'<div class="casefigs" aria-label="Key figures from the story">{figures}</div>' if figures else ""
+    voice = study.get("voice") or []
+    voice_html = ""
+    if len(voice) == 2:
+        voice_html = (
+            '<section class="caseblock casevoice"><span class="casekicker">From the story</span>'
+            f'<blockquote><p>\u201c{esc(voice[0])}\u201d</p><footer>{esc(voice[1])}</footer></blockquote></section>'
+        )
+    rel = []
+    for path in study.get("related", []):
+        if path in TITLES:
+            t, d = TITLES[path]
+            rel.append(f'<li><a href="/{esc(path)}">{esc(t)}</a><span>{esc(nice_date(d))}</span></li>')
+    related_html = ""
+    if rel:
+        related_html = (
+            '<section class="caseblock caserelated"><span class="casekicker">Follow the thread</span>'
+            f'<h2>More of my reporting on this</h2><ul>{"".join(rel)}</ul></section>'
+        )
+    published = nice_date(study.get("date_published", ""))
+    by = byline(study)
+    return (
+        '<section class="page casepage"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a>'
+        '<span aria-hidden="true">\u203a</span><a href="/case-studies/">Reporting case studies</a>'
+        f'<span aria-hidden="true">\u203a</span><span aria-current="page">{esc(study["title"])}</span></nav>'
+        f'<header class="pageintro casehero"><div><span class="eyebrow">Reporting case study \u00b7 {esc(published)}</span>'
+        f'<h1>{esc(study["title"])}</h1><p>{esc(study["description"])}</p><p class="casebyline">{by}</p></div></header>'
+        f'{figures_html}<div class="casegrid"><div>'
+        '<section class="caseblock"><span class="casekicker">Reporting question</span><h2>What the reporting set out to establish</h2>'
+        f'<p>{esc(study["question"])}</p></section>'
+        '<section class="caseblock"><span class="casekicker">Approach</span><h2>How the story was reported</h2>'
+        f'<p>{esc(study["reporting_note"])}</p></section>'
+        '<section class="caseblock"><span class="casekicker">Evidence</span><h2>Key evidence used</h2>'
+        f'<ul class="caseevidence">{evidence}</ul></section>{voice_html}'
+        '<section class="caseblock"><span class="casekicker">Why it matters</span><h2>What this adds</h2>'
+        f'<p>{esc(study["why_it_matters"])}</p></section>{related_html}</div>'
+        f'<aside class="casepanel"><span class="casekicker">Original publication</span><h2>{esc(study["source_title"])}</h2>'
+        f'<p>Published by The Daily Star on {esc(published)}.</p><p>{by}</p>'
+        f'<p><a class="textlink" href="{esc(study["source_url"])}" rel="noopener noreferrer">Read the original Daily Star story \u2197</a></p>'
+        f'<p><a class="textlink" href="/{esc(study["source_path"])}">Read the saved copy on this site \u2192</a></p><p>{topics}</p></aside></div>'
+        '<div class="caseoriginal"><strong>About this page</strong><p>This case study explains how the story was reported. '
+        'It does not replace the original article, which stays at The Daily Star. The figures and quotes above come from the published story.</p></div></section>'
+    )
 
 
 def index_body(studies: list[dict]) -> str:
-    cards = "".join(
-        f'''<article class="casecard"><span class="casekicker">{esc(s.get('date_published',''))}</span><h2><a href="/case-studies/{esc(s['slug'])}/">{esc(s['title'])}</a></h2><p>{esc(s['description'])}</p><a class="textlink" href="/case-studies/{esc(s['slug'])}/">View reporting case study →</a></article>'''
-        for s in sorted(studies, key=lambda s: str(s.get("date_published", "")), reverse=True)
+    def card(s: dict) -> str:
+        figs = s.get("figures") or []
+        lead = f'<p class="casefig1"><b>{esc(figs[0][0])}</b> {esc(figs[0][1])}</p>' if figs else ""
+        co = [c for c in s.get("coauthors", []) if c]
+        withline = f' \u00b7 with {esc(" and ".join(co))}' if co else ""
+        slug = esc(s["slug"])
+        return (
+            f'<article class="casecard"><span class="casekicker">{esc(nice_date(s.get("date_published", "")))}{withline}</span>'
+            f'<h2><a href="/case-studies/{slug}/">{esc(s["title"])}</a></h2>{lead}<p>{esc(s["description"])}</p>'
+            f'<a class="textlink" href="/case-studies/{slug}/">Read the case study \u2192</a></article>'
+        )
+    cards = "".join(card(s) for s in sorted(studies, key=lambda s: str(s.get("date_published", "")), reverse=True))
+    return (
+        '<section class="page"><header class="pageintro casehero"><div><span class="eyebrow">Behind the reporting</span>'
+        '<h1>Reporting case studies</h1><p>Ten stories from my education beat, opened up: the question each one asked, '
+        'how I reported it, the evidence it rests on and the people it heard from. Each links to the original in The Daily Star.</p></div></header>'
+        f'<div class="casecards">{cards}</div></section>'
     )
-    return f'''<section class="page"><header class="pageintro casehero"><div><span class="eyebrow">Selected work</span><h1>Reporting case studies</h1><p>Selected investigations and data-led reports, with notes on the reporting question, evidence and method behind the published story.</p></div></header><div class="casecards">{cards}</div></section>'''
 
 
 def insert_nav_link(source: str) -> str:
@@ -350,6 +454,8 @@ def redesign_article_endings() -> tuple[int, int]:
 
 
 def main() -> None:
+    global TITLES
+    TITLES = story_titles()
     studies = load()
     if not studies:
         print("Case studies: none configured")
@@ -422,6 +528,8 @@ def main() -> None:
             additions.append(CSS)
         if "/* Compact responsive article endings */" not in source:
             additions.append(ARTICLE_END_CSS)
+        if "/* Case study extras */" not in source:
+            additions.append(EXTRA_CSS)
         if additions:
             css.write_text(source + "\n" + "\n".join(additions) + "\n", encoding="utf-8")
 

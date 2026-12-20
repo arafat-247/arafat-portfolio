@@ -17,7 +17,37 @@
         "School-level interviews documented cancelled classes, teachers covering multiple subjects and acting headteachers combining teaching with administrative work."
       ],
       "why_it_matters": "The staffing numbers become more useful when connected to what happens inside classrooms. The case study preserves that link between administrative vacancy data, regional disparities and the learning conditions experienced by children.",
-      "topics": ["primary education", "teacher shortage", "Bangladesh schools", "education data"]
+      "topics": [
+        "primary education",
+        "teacher shortage",
+        "Bangladesh schools",
+        "education data"
+      ],
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "36,235",
+          "headteacher posts vacant across 65,567 government primary schools"
+        ],
+        [
+          "12,935",
+          "schools running with four or fewer teachers"
+        ],
+        [
+          "133",
+          "schools with only one teacher"
+        ]
+      ],
+      "voice": [
+        "One teacher often teaches two classes at the same time and sometimes leaves one class before finishing the lesson.",
+        "Sihab Molla, Class III student, Faridpur"
+      ],
+      "related": [
+        "stories/technical-education-hit-by-teacher-shortage-falling-enrolment/",
+        "stories/govt-plans-big-for-edn-execution-doubts-remain/"
+      ]
     },
     {
       "slug": "bangladesh-foundational-reading-crisis",
@@ -35,7 +65,36 @@
         "The poorest fifth of households recorded substantially lower foundational reading performance than the richest fifth, while rural children also trailed urban children."
       ],
       "why_it_matters": "The central distinction is between being counted as literate and being able to understand a simple text. That difference changes how progress, inequality and future literacy targets should be interpreted.",
-      "topics": ["literacy", "foundational learning", "MICS 2025", "Bangladesh education"]
+      "topics": [
+        "literacy",
+        "foundational learning",
+        "MICS 2025",
+        "Bangladesh education"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "50.2%",
+          "of children aged 7 to 14 met the foundational reading benchmark"
+        ],
+        [
+          "31,859",
+          "children tested in 64 districts"
+        ],
+        [
+          "28.2%",
+          "of class-II and III pupils could read with understanding"
+        ]
+      ],
+      "voice": [
+        "The issue is not only whether children are in school, but also whether they are learning in school.",
+        "Manzoor Ahmed, emeritus professor, BRAC University"
+      ],
+      "related": [
+        "stories/total-literacy-elusive-after-tk-4-000cr-spent/",
+        "stories/a-digital-trail-to-track-learning-gaps/",
+        "stories/give-ssc-students-who-failed-a-second-chance-but-fix-the-learning-gaps-too/"
+      ]
     },
     {
       "slug": "bangladesh-literacy-spending-4000-crore",
@@ -53,7 +112,36 @@
         "The reporting traced programme starts, cancellations, successor projects and new proposals to show how literacy policy repeatedly returned to time-bound projects."
       ],
       "why_it_matters": "Looking at one project in isolation can hide the institutional pattern. The longer timeline makes it possible to compare public spending, policy continuity and the outcomes that successive programmes were meant to improve.",
-      "topics": ["adult literacy", "public spending", "non-formal education", "Bangladesh"]
+      "topics": [
+        "adult literacy",
+        "public spending",
+        "non-formal education",
+        "Bangladesh"
+      ],
+      "coauthors": [
+        "Wasim Bin Habib"
+      ],
+      "figures": [
+        [
+          "Tk 4,000 crore",
+          "spent on literacy programmes over 34 years"
+        ],
+        [
+          "77.9%",
+          "literacy rate among people aged seven and above"
+        ],
+        [
+          "9+",
+          "literacy and non-formal education projects since 1991"
+        ]
+      ],
+      "voice": [
+        "All literacy initiatives have followed a piecemeal approach, which means that the drive ends when the project expires.",
+        "Rasheda K Choudhury, executive director, Campaign for Popular Education"
+      ],
+      "related": [
+        "stories/half-the-children-can-t-read-comprehend/"
+      ]
     },
     {
       "slug": "bangladesh-technical-education-crisis",
@@ -71,7 +159,35 @@
         "At Faridpur Polytechnic Institute, the report found 55 teachers serving more than 4,000 students where 201 teachers were considered necessary."
       ],
       "why_it_matters": "The data connect two problems often discussed separately: the capacity of institutions to teach and the willingness of students to enrol. Together they show why expansion targets cannot be judged by seat numbers alone.",
-      "topics": ["technical education", "polytechnic", "teacher vacancies", "enrolment"]
+      "topics": [
+        "technical education",
+        "polytechnic",
+        "teacher vacancies",
+        "enrolment"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "Over half",
+          "of 15,000 sanctioned teaching posts vacant"
+        ],
+        [
+          "69,000",
+          "diploma enrolments against 1.71 lakh seats"
+        ],
+        [
+          "55",
+          "teachers for over 4,000 students at Faridpur Polytechnic"
+        ]
+      ],
+      "voice": [
+        "We have been told that technical education is the future, but how can we prepare for that future when our labs don't have basic equipment?",
+        "Rafiul Hasan, third-year student, Jhenaidah Polytechnic Institute"
+      ],
+      "related": [
+        "stories/alim-technical-pass-rates-hit-2-decade-lows/",
+        "stories/teacher-shortages-strain-government-primary-schools/"
+      ]
     },
     {
       "slug": "bangladesh-curriculum-churn-students",
@@ -89,7 +205,33 @@
         "The reporting showed how grade-10 students had to compress stream-based study after spending grade 9 under a different framework."
       ],
       "why_it_matters": "Policy change is usually described from the ministry level. Following one cohort makes the cumulative effect visible: altered subjects, assessment rules and preparation demands arrive in the same students' academic lives.",
-      "topics": ["curriculum reform", "NCTB", "secondary education", "assessment"]
+      "topics": [
+        "curriculum reform",
+        "NCTB",
+        "secondary education",
+        "assessment"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "2",
+          "curriculum switches for one cohort in two years"
+        ],
+        [
+          "2.53 lakh",
+          "teachers surveyed by the NCTB"
+        ],
+        [
+          "37.6%",
+          "said they only roughly understood the new assessment"
+        ]
+      ],
+      "voice": [],
+      "related": [
+        "stories/new-school-curriculum-implementation-limps-along/",
+        "stories/new-curriculum-same-old-craze-for-guidebooks/",
+        "stories/draft-guidelines-signal-new-direction-for-primary-curriculum/"
+      ]
     },
     {
       "slug": "nctb-textbook-errors-bangladesh",
@@ -107,7 +249,38 @@
         "Historical comparison showed large batches of errors reported in the 2013 curriculum and a separate 2017 dispute over removed literary content."
       ],
       "why_it_matters": "A single typo can be corrected quickly; a recurring pattern points to the production system. The reporting therefore treated errors, editorial processes and accountability as parts of the same institutional question.",
-      "topics": ["NCTB", "textbooks", "curriculum", "education accountability"]
+      "topics": [
+        "NCTB",
+        "textbooks",
+        "curriculum",
+        "education accountability"
+      ],
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "200+",
+          "errors reported in one 2013 Economics book"
+        ],
+        [
+          "9",
+          "mistakes found in three class IX and X textbooks"
+        ],
+        [
+          "0",
+          "writers or editors punished for the mistakes"
+        ]
+      ],
+      "voice": [
+        "The NCTB has failed to break the cycle of controversy because it hardly pays heed to criticism over the mistakes in textbooks.",
+        "Serajul Islam Choudhury, professor emeritus, Dhaka University"
+      ],
+      "related": [
+        "stories/students-suffer-as-nctb-fails-to-deliver-books/",
+        "stories/textbook-fiasco-end-excuses-act-now/",
+        "stories/school-textbooks-to-get-new-content-on-history/"
+      ]
     },
     {
       "slug": "bangladesh-education-2025-review",
@@ -125,7 +298,35 @@
         "Primary-education allocation fell by more than Tk 3,000 crore in FY2025-26, while the overall education budget was reported at 1.72 percent of GDP."
       ],
       "why_it_matters": "The value of the year-end view is cumulative. It allows classroom disruption, teacher conditions, learning results and public spending to be considered together rather than as unrelated news events.",
-      "topics": ["education policy", "teacher protests", "exam results", "education budget"]
+      "topics": [
+        "education policy",
+        "teacher protests",
+        "exam results",
+        "education budget"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "65,567",
+          "government primary schools hit by the teachers’ strike"
+        ],
+        [
+          "58.83%",
+          "HSC pass rate, the lowest in two decades"
+        ],
+        [
+          "Tk 3,000 crore+",
+          "cut from the primary education allocation"
+        ]
+      ],
+      "voice": [
+        "Nearly 90 percent of students here pass, but many cannot properly read.",
+        "Ahmed Mia, parent, Narsingdi"
+      ],
+      "related": [
+        "stories/reform-missteps-behind-ssc-result-swings-experts/",
+        "stories/give-ssc-students-who-failed-a-second-chance-but-fix-the-learning-gaps-too/"
+      ]
     },
     {
       "slug": "bangladesh-public-university-admission-cluster",
@@ -143,7 +344,36 @@
         "Students described the cluster system as a way to reduce repeated applications, travel and accommodation costs, while universities cited delayed results and session jams."
       ],
       "why_it_matters": "Admission reform creates costs on both sides of the system. The reporting puts the applicant's travel and financial burden beside universities' complaints about timing, allocation and academic calendars.",
-      "topics": ["public universities", "admission tests", "GST cluster", "UGC"]
+      "topics": [
+        "public universities",
+        "admission tests",
+        "GST cluster",
+        "UGC"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "10+",
+          "public universities out of the cluster test"
+        ],
+        [
+          "3 of 3",
+          "engineering-cluster universities gone"
+        ],
+        [
+          "9",
+          "agriculture universities still in their cluster"
+        ]
+      ],
+      "voice": [
+        "I've been preparing for months, and now there's uncertainty about which exam I should sit for.",
+        "Rahim Abdullah, admission seeker, Jhenaidah"
+      ],
+      "related": [
+        "stories/leading-univs-withdrawing-from-cluster-system/",
+        "stories/university-admission-cluster-system-s-fate-hangs-in-balance/",
+        "stories/cluster-admission-tests-22-univs-lag-behind-have-vacant-seats/"
+      ]
     },
     {
       "slug": "dhaka-student-clashes-education-disruption",
@@ -161,7 +391,32 @@
         "A separate clash involving Butex and Dhaka Polytechnic Institute resulted in nine Butex examinations being suspended."
       ],
       "why_it_matters": "The immediate violence was only one part of the story. Mapping closures and postponed examinations showed how conflict at a few locations produced a wider academic cost for tens of thousands of students.",
-      "topics": ["campus clashes", "Dhaka colleges", "education disruption", "student safety"]
+      "topics": [
+        "campus clashes",
+        "Dhaka colleges",
+        "education disruption",
+        "student safety"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "5",
+          "Dhaka institutions shut by clashes"
+        ],
+        [
+          "40,000+",
+          "students affected"
+        ],
+        [
+          "9",
+          "Butex exams suspended after a separate clash"
+        ]
+      ],
+      "voice": [
+        "When we know there are problems in these colleges, immediate security measures should be implemented.",
+        "Samina Luthfa, teacher, Dhaka University"
+      ],
+      "related": []
     },
     {
       "slug": "bangladesh-education-reform-first-100-days",
@@ -179,7 +434,35 @@
         "Experts interviewed for the report questioned financing, monitoring and whether separate parts of the education system had sufficiently coherent implementation plans."
       ],
       "why_it_matters": "Announcements are only the starting point of policy reporting. Placing commitments beside staffing, financing and implementation constraints creates a baseline against which later progress can be checked.",
-      "topics": ["education reform", "teacher vacancies", "education budget", "policy implementation"]
+      "topics": [
+        "education reform",
+        "teacher vacancies",
+        "education budget",
+        "policy implementation"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "92,081",
+          "teaching posts vacant, the minister told parliament"
+        ],
+        [
+          "12",
+          "points in the education agenda"
+        ],
+        [
+          "18+",
+          "public universities given new VCs since the government took office"
+        ]
+      ],
+      "voice": [
+        "If a school does not have leadership, how will change happen?",
+        "Manzoor Ahmed, professor emeritus, Brac University"
+      ],
+      "related": [
+        "stories/teacher-shortages-strain-government-primary-schools/",
+        "stories/public-exams-cut-to-five-subjects-under-proposed-secondary-reforms/"
+      ]
     }
   ]
 }
