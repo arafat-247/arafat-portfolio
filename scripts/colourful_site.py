@@ -17,7 +17,7 @@ from theme import THEME, apply_theme, inner_extra
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '11'
+VERSION = '12'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.
@@ -324,6 +324,15 @@ html body.cx .contactpage>header{grid-column:1 / -1}
 html body.cx .cx-reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
 html body.cx .cx-reveal.cx-in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html body.cx .cx-reveal{opacity:1!important;transform:none!important;transition:none!important}html body.cx *{animation:none!important;transition:none!important}}
+/* case study pages: calmer type sizes */
+html body.cx .casehero h1{font-size:clamp(22px,3.6vw,34px)!important;line-height:1.12!important}
+html body.cx .casehero p,html body.cx .casebyline{font-size:clamp(14px,1.4vw,15.5px)!important}
+html body.cx .caseblock h2,html body.cx .casepanel h2{font-size:clamp(18px,1.9vw,20px)!important}
+html body.cx .caseblock p,html body.cx .caseevidence li,html body.cx .casepanel p,html body.cx .caserelated a,html body.cx .casevoice blockquote p{font-size:15px!important;line-height:1.6!important}
+html body.cx .casefigs b{font-size:clamp(21px,2.6vw,30px)!important}
+html body.cx .casefigs span{font-size:13px!important}
+html body.cx .casecard h2{font-size:clamp(16.5px,1.8vw,19px)!important}
+html body.cx .casecard p{font-size:14px!important}
 """.strip()
 
 JS = r"""

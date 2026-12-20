@@ -1,52 +1,8 @@
 {
   "note": "Drafts are not shown on the site. Fill in the written fields, then run scripts/promote_case_study.py SLUG.",
-  "updated_at": "2026-12-20T05:58:35+00:00",
+  "updated_at": "2026-12-20T06:15:45+00:00",
   "dismissed": [],
   "drafts": [
-    {
-      "status": "draft",
-      "slug": "hsc-result-shock-deep-urban-rural-divide-laid-bare",
-      "source_path": "stories/hsc-result-shock-deep-urban-rural-divide-laid-bare/",
-      "source_title": "HSC result shock: Deep urban-rural divide laid bare",
-      "source_url": "https://www.thedailystar.net/news/bangladesh/news/hsc-result-shock-deep-urban-rural-divide-laid-bare-4314171",
-      "date_published": "2026-11-03",
-      "coauthors": [],
-      "figures": [
-        [
-          "51.62 percent",
-          "it reached 79.33 percent in Dhaka metropolis and 66.20 percent in Chattogram metropolis"
-        ],
-        [
-          "37.5 percent",
-          "despite accounting for only 10.6 percent of examinees"
-        ],
-        [
-          "66.20 percent",
-          "passed in the metropolis"
-        ]
-      ],
-      "evidence": [
-        "Students in major urban education centres have considerably outperformed their counterparts in many outlying districts in terms of pass rates and GPA-5 results in this year’s Higher Secondary Certificate (HSC) examinations.",
-        "While the overall pass rate under the nine general education boards, which used identical question papers for the first time this year, was 51.62 percent, it reached 79.33 percent in Dhaka metropolis and 66.20 percent in Chattogram metropolis.",
-        "In Rajshahi and Sylhet districts, the rates were 55.33 and 57.62 percent respectively."
-      ],
-      "voice": [],
-      "related": [],
-      "topics": [],
-      "title": "",
-      "description": "",
-      "question": "",
-      "reporting_note": "",
-      "why_it_matters": "",
-      "score": 48.41,
-      "needs": [
-        "title",
-        "description",
-        "question",
-        "reporting_note",
-        "why_it_matters"
-      ]
-    },
     {
       "status": "draft",
       "slug": "govt-plans-tk-21-900cr-digital-makeover-for-schools",
@@ -493,55 +449,6 @@
     },
     {
       "status": "draft",
-      "slug": "61-youths-do-not-complete-hsc-unesco",
-      "source_path": "stories/61-youths-do-not-complete-hsc-unesco/",
-      "source_title": "61% youths do not complete HSC: UNESCO",
-      "source_url": "https://www.thedailystar.net/news/education/news/61-youths-do-not-complete-hsc-unesco-4335536",
-      "date_published": "2026-11-29",
-      "coauthors": [],
-      "figures": [
-        [
-          "90 percent",
-          "while the lower secondary rate increased from 23 percent to 74 percent"
-        ],
-        [
-          "72 percent",
-          "of young people of higher secondary school age in Bangladesh were out of school"
-        ],
-        [
-          "15 percent",
-          "of boys of lower secondary school age were out of school"
-        ]
-      ],
-      "evidence": [
-        "The country’s higher secondary completion rate stood at just 38 percent in 2024, well below the South Asian average of 57 percent.",
-        "Between 1990 and 2024, Bangladesh’s primary completion rate rose from 34 percent to 90 percent, while the lower secondary rate increased from 23 percent to 74 percent.",
-        "The higher secondary completion rate stood at just 38 percent in 2024, well below the South Asian average of 57 percent."
-      ],
-      "voice": [
-        "The progress had been more in numbers than in actual learning.",
-        "Manzoor Ahmed"
-      ],
-      "related": [],
-      "topics": [
-        "Education"
-      ],
-      "title": "",
-      "description": "",
-      "question": "",
-      "reporting_note": "",
-      "why_it_matters": "",
-      "score": 33.95,
-      "needs": [
-        "title",
-        "description",
-        "question",
-        "reporting_note",
-        "why_it_matters"
-      ]
-    },
-    {
-      "status": "draft",
       "slug": "reform-missteps-behind-ssc-result-swings-experts",
       "source_path": "stories/reform-missteps-behind-ssc-result-swings-experts/",
       "source_title": "Reform missteps behind SSC result swings: experts",
@@ -578,6 +485,105 @@
       "reporting_note": "",
       "why_it_matters": "",
       "score": 32.51,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "admission-to-class-1-heavy-loads-on-tender-shoulders",
+      "source_path": "stories/admission-to-class-1-heavy-loads-on-tender-shoulders/",
+      "source_title": "Admission to class-1: Heavy loads on tender shoulders",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/admission-class-1-heavy-loads-tender-shoulders-4228761",
+      "date_published": "2026-07-21",
+      "coauthors": [
+        "Tamanna Yesmin Maria"
+      ],
+      "figures": [
+        [
+          "35.46 lakh",
+          "students were enrolled in class-1 across all types of primary schools in the country"
+        ],
+        [
+          "17.48 lakh",
+          "were boys and 17.99 lakh were girls"
+        ]
+      ],
+      "evidence": [
+        "The government’s move to reintroduce written admission tests for class-1 from the next academic year has sparked concern among parents, with many turning to coaching centres and private tutors to help their children prepare for the exams.",
+        "However, visits to several coaching centres in the capital revealed that they are already offering dedicated courses and school-specific guidance for class-1 admission seekers.",
+        "The lottery-based admission system for class-1 was introduced in public schools in 2011 to reduce reliance on coaching centres and address allegations of irregularities in the admission process."
+      ],
+      "voice": [
+        "Children should not be required to take tests to gain admission to schools. It is an injustice to them and also to their families.",
+        "Mohammad Mojibur Rahman"
+      ],
+      "related": [],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 32.44,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "education-health-outlay-to-rise-63",
+      "source_path": "stories/education-health-outlay-to-rise-63/",
+      "source_title": "Education, health outlay to rise 63%",
+      "source_url": "https://www.thedailystar.net/business/bangladesh-budget-2026-27/news/education-health-outlay-rise-63-4195931",
+      "date_published": "2026-06-11",
+      "coauthors": [
+        "Rejaul Karim Byron"
+      ],
+      "figures": [
+        [
+          "Tk 113,921 crore",
+          "in the revised budget for this fiscal year"
+        ],
+        [
+          "Tk 85,867 crore",
+          "up 42.7 percent year-on-year"
+        ],
+        [
+          "14.5 percent",
+          "in the revised budget this fiscal year"
+        ]
+      ],
+      "evidence": [
+        "The government is set to place education and health at the centre of its spending plan for the next fiscal year, with the combined allocation for the two sectors likely to rise by nearly 63 percent from this fiscal year’s revised budget.",
+        "According to budget documents, the two sectors are likely to get Tk 185,347 crore in fiscal 2026-27, up from Tk 113,921 crore in the revised budget for this fiscal year.",
+        "Education is likely to get Tk 122,495 crore from the Tk 938,000 crore-budget, up from Tk 85,867 crore, up 42.7 percent year-on-year."
+      ],
+      "voice": [],
+      "related": [
+        "stories/education-health-outlays-see-slight-rise/",
+        "stories/health-education-spending-to-reach-5-of-gdp-by-2031/",
+        "stories/education-outlay-rises-sharply/"
+      ],
+      "topics": [
+        "Economy"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 32.29,
       "needs": [
         "title",
         "description",

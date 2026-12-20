@@ -463,6 +463,96 @@
         "stories/teacher-shortages-strain-government-primary-schools/",
         "stories/public-exams-cut-to-five-subjects-under-proposed-secondary-reforms/"
       ]
+    },
+    {
+      "slug": "hsc-results-urban-rural-divide",
+      "source_path": "stories/hsc-result-shock-deep-urban-rural-divide-laid-bare/",
+      "source_title": "HSC result shock: Deep urban-rural divide laid bare",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/hsc-result-shock-deep-urban-rural-divide-laid-bare-4314171",
+      "date_published": "2026-11-03",
+      "title": "HSC results: the gap between Bangladesh's cities and outlying districts",
+      "description": "A data-led reporting case study comparing 2026 HSC pass rates and GPA-5 results by district and college across the nine general education boards.",
+      "question": "How unevenly are HSC results spread between the big cities and outlying districts, and what lies behind the gap?",
+      "reporting_note": "The report compared pass rates and GPA-5 counts by district and college under the nine general boards, which used identical question papers for the first time. It set the results against BANBEIS data on teachers per college and the share of rural colleges, looked at individual colleges at both ends of the scale, and asked an economist and an educationist what drives the divide. It also stated the limit of the method: district totals mix urban and rural colleges.",
+      "evidence": [
+        "The overall pass rate was 51.62 percent, but it reached 79.33 percent in Dhaka metropolis, while five outlying districts recorded between 29.85 and 43.84 percent.",
+        "Dhaka metropolis produced 13,482 of the 35,948 GPA-5 achievers, or 37.5 percent, despite accounting for only 10.6 percent of examinees.",
+        "The Daily Star's analysis found that 1,083 of 1,376 colleges under Rajshahi, Barishal and Chattogram boards had pass rates of 50 percent or below."
+      ],
+      "why_it_matters": "Board-wide pass rates hide where students fall behind. Breaking the results down by district and college shows how much a student's chances depend on where they study, and points to fixes that start long before the HSC.",
+      "topics": [
+        "HSC results",
+        "education inequality",
+        "education data"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "41 percentage points",
+          "gap in pass rates between Dhaka metropolis and Manikganj"
+        ],
+        [
+          "37.5 percent",
+          "of GPA-5 achievers came from Dhaka metropolis, with 10.6 percent of examinees"
+        ],
+        [
+          "1,083",
+          "of 1,376 colleges in three boards had pass rates of 50 percent or below"
+        ]
+      ],
+      "voice": [
+        "HSC results are a late-stage expression of inequalities that often begin well before college.",
+        "M Niaz Asadullah, professor of economics, Dhaka University"
+      ],
+      "related": [
+        "stories/only-half-the-students-pass/",
+        "stories/a-second-chance-at-hsc-but-not-at-university-admission/"
+      ]
+    },
+    {
+      "slug": "bangladesh-higher-secondary-completion-unesco",
+      "source_path": "stories/61-youths-do-not-complete-hsc-unesco/",
+      "source_title": "61% youths do not complete HSC: UNESCO",
+      "source_url": "https://www.thedailystar.net/news/education/news/61-youths-do-not-complete-hsc-unesco-4335536",
+      "date_published": "2026-11-29",
+      "title": "Bangladesh higher secondary completion: what UNESCO's GEM Report shows",
+      "description": "A reporting case study on UNESCO's 2026 Global Education Monitoring Report, setting Bangladesh's higher secondary completion rate against South Asian and global averages and three decades of progress.",
+      "question": "Why do most young people in Bangladesh still not finish higher secondary education, despite three decades of expanding access?",
+      "reporting_note": "The report drew on UNESCO's 2026 GEM Report, comparing Bangladesh with South Asian and global averages and tracking completion rates since 1990. It set out the BANBEIS dropout figures and the survey data on early marriage and women's work that the UNESCO report links to progress, and asked an educationist who led the interim government's consultation committees on primary and secondary education to weigh the gap between numbers and learning.",
+      "evidence": [
+        "Bangladesh's higher secondary completion rate was 38 percent in 2024, against 57 percent in South Asia and 61 percent globally.",
+        "Primary completion rose from 34 percent in 1990 to 90 percent in 2024, and lower secondary completion from 23 percent to 74 percent.",
+        "Dropout among students in Classes XI and XII halved from 42 percent in 2009 to 21 percent in 2023, according to BANBEIS data cited in the report."
+      ],
+      "why_it_matters": "Enrolment gains are easy to count, while completion and learning are harder to see. The case study keeps both in view: the real progress since 1990, and the warning that many students reach higher grades without the basics they need to finish.",
+      "topics": [
+        "higher secondary",
+        "UNESCO GEM Report",
+        "education data"
+      ],
+      "coauthors": [],
+      "figures": [
+        [
+          "38 percent",
+          "higher secondary completion rate in 2024"
+        ],
+        [
+          "57 percent",
+          "the South Asian average"
+        ],
+        [
+          "90 percent",
+          "primary completion rate, up from 34 percent in 1990"
+        ]
+      ],
+      "voice": [
+        "Clearly, numerical expansion has been prioritised over ensuring learning outcomes.",
+        "Manzoor Ahmed, professor emeritus, BRAC University"
+      ],
+      "related": [
+        "stories/half-the-children-can-t-read-comprehend/",
+        "stories/a-second-chance-at-hsc-but-not-at-university-admission/"
+      ]
     }
   ]
 }
