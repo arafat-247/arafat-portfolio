@@ -85,6 +85,7 @@ jobs:
           cp -a site/assets/imported/. dist/assets/imported/
           python scripts/finish_site.py
           python scripts/colourful_site.py
+          python scripts/search_share_polish.py
           python scripts/validate.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
