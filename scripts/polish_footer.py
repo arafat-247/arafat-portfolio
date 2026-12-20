@@ -14,7 +14,7 @@ CONTENT = ROOT / "content"
 FOOTER_RE = re.compile(r"<footer(?:\s[^>]*)?>.*?</footer>", re.I | re.S)
 CSS_MARKER = "/* Reference editorial site footer v18.1 */"
 ASSET_VERSION_RE = re.compile(r"portfolio\.css\?v=[0-9.]+", re.I)
-ASSET_VERSION = "18.6.0"
+ASSET_VERSION = "20.0.0"
 
 FOOTER_CSS = r"""
 /* Reference editorial site footer v18.1 */
@@ -111,27 +111,31 @@ html[data-theme="dark"] .sitefooter{background:#052f29}
   .footerlinks a{font-size:10px}
   .footerbase em{font-size:10px}
 }
-/* phone footer v19: name, contact buttons, two link columns */
+/* name band footer v20 */
+html body footer.sitefooter[data-nb][data-nb]{position:relative;overflow:hidden;display:block;max-width:none;width:auto;margin:0;padding:34px max(22px,calc((100vw - 1080px)/2)) 22px;border:0;border-radius:0;background:#0f2f2a;color:#f1ece2;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+html body footer.sitefooter[data-nb][data-nb] a{color:inherit;text-decoration:none}
+.nb-word{display:block;font:900 clamp(56px,17.5vw,124px)/.9 system-ui,Arial,sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgb(217 173 111 / 55%);white-space:nowrap;margin:0 0 22px -4px;user-select:none}
+.nb-top{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.nb-name{display:block;font:400 21px/1.1 "Libre Baskerville",Georgia,serif;color:#f1ece2}
+.nb-sub{display:block!important;margin-top:6px;font-size:12.5px;color:rgb(241 236 226 / 65%)}
+.nb-soc{display:flex;gap:8px}
+.nb-soc a{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid rgb(241 236 226 / 22%);font-size:14px;font-weight:800;transition:background .2s,border-color .2s}
+.nb-soc a:hover{background:rgb(255 255 255 / 8%);border-color:#d9ad6f}
+.nb-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:24px;border-top:1px solid rgb(241 236 226 / 14%);border-bottom:1px solid rgb(241 236 226 / 14%)}
+.nb-nav a{padding:14px 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgb(241 236 226 / 80%)!important;transition:color .2s}
+.nb-nav a:hover{color:#d9ad6f!important}
+.nb-base{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:11.5px;color:rgb(241 236 226 / 55%)}
+.nb-base em{font:italic 12px "Libre Baskerville",Georgia,serif;color:rgb(241 236 226 / 65%)}
 @media(max-width:800px){
-  html body .sitefooter{margin:0!important;padding:28px 20px calc(18px + env(safe-area-inset-bottom))!important;border-radius:26px 26px 0 0!important;border:0!important;max-width:none!important}
-  html body .sitefooter .footergrid{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-areas:"id id" "conn conn" "exp about"!important;gap:20px 18px!important;max-width:none!important}
-  html body .sitefooter .footeridentity,html body .sitefooter .footergroup{min-height:0!important;padding:0!important;border:0!important}
-  html body .sitefooter .footeridentity{grid-area:id}
-  html body .sitefooter .footerconnect{grid-area:conn;padding-bottom:20px!important;border-bottom:1px solid rgb(244 240 231 / 16%)!important}
-  html body .sitefooter .footerexplore{grid-area:exp}
-  html body .sitefooter .footerabout{grid-area:about}
-  html body .sitefooter .footerart{display:none!important}
-  html body .sitefooter .footername{font-size:22px!important;line-height:1.1!important}
-  html body .sitefooter .footerrole{margin-top:6px!important;font-size:12.5px!important}
-  html body .sitefooter .footertagline{max-width:none!important;margin:10px 0 0!important;font-size:15px!important;line-height:1.35!important;transform:none!important}
-  html body .sitefooter .footerconnect .footerlabel{display:none!important}
-  html body .sitefooter .footerconnect .footerlinks{display:flex!important;flex-wrap:wrap!important;gap:8px!important}
-  html body .sitefooter .footerconnect a{width:auto!important;padding:9px 14px!important;border-radius:999px!important;border:1px solid rgb(244 240 231 / 22%)!important;background:rgb(255 255 255 / 6%)!important;font-size:13.5px!important;line-height:1!important;color:#f4f0e7!important}
-  html body .sitefooter .footerlabel{margin:0 0 8px!important;font-size:10.5px!important;letter-spacing:.14em!important}
-  html body .sitefooter .footerlinks{gap:0!important}
-  html body .sitefooter .footerexplore a,html body .sitefooter .footerabout a{padding:6px 0!important;font-size:14.5px!important;line-height:1.25!important}
-  html body .sitefooter .footerbase{display:grid!important;gap:6px!important;max-width:none!important;margin:18px 0 0!important;padding-top:14px!important;font-size:11.5px!important}
-  html body .sitefooter .footerbase em{font-size:12.5px!important}
+  html body footer.sitefooter[data-nb][data-nb]{padding:30px 20px calc(20px + env(safe-area-inset-bottom))}
+  .nb-word{margin-bottom:18px}
+  .nb-name{font-size:19px}
+  .nb-sub{font-size:12px}
+  .nb-soc a{width:38px;height:38px}
+  .nb-nav{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px;border-bottom:0}
+  .nb-nav a{padding:12px 0;border-bottom:1px solid rgb(241 236 226 / 14%)}
+  .nb-base{display:block;margin-top:14px}
+  .nb-base em{display:none}
 }
 @media print{.sitefooter{display:none!important}}
 """.strip()
@@ -170,28 +174,22 @@ def footer_markup(settings: dict) -> str:
       <path class="land" d="M122 85 q7-7 14 0 q7-7 14 0 M151 79 q7-7 14 0 q7-7 14 0"/>
     </svg>"""
 
-    return f'''<footer class="sitefooter">
-      <div class="footergrid">
-        <section class="footeridentity" aria-label="Portfolio identity">
-          <a class="footername" href="/">{esc(name)}</a>
-          <span class="footerrole">Journalist · The Daily Star</span>
-          <p class="footertagline">Stories for a more thoughtful Bangladesh.</p>
-        </section>
-        <nav class="footergroup footerexplore" aria-label="Explore portfolio">
-          <strong class="footerlabel">Explore</strong>
-          <div class="footerlinks"><a href="/">Portfolio</a><a href="/reporting/">Reporting</a><a href="/opinion/">Opinion &amp; Analysis</a><a href="/thoughts/">Thoughts</a><a href="/photography/">Photography</a></div>
-        </nav>
-        <nav class="footergroup footerabout" aria-label="About">
-          <strong class="footerlabel">About</strong>
-          <div class="footerlinks"><a href="/about/">About me</a><a href="/contact/">Contact</a><a href="/all-work/">Complete index</a></div>
-        </nav>
-        <section class="footergroup footerconnect" aria-label="Connect">
-          <strong class="footerlabel">Connect</strong>
-          <div class="footerlinks">{''.join(connect)}</div>
-        </section>
-        <section class="footerart" aria-hidden="true">{monument}<span class="footerartline">DHAKA / PEOPLE / POLICY / A FAIRER TOMORROW</span></section>
+    soc = []
+    if email:
+        soc.append(f'<a href="mailto:{esc(email)}" aria-label="Email">✉</a>')
+    if urlsplit(linkedin).scheme == "https":
+        soc.append(f'<a href="{esc(linkedin)}" rel="me noopener" aria-label="LinkedIn">in</a>')
+    if urlsplit(daily_star).scheme == "https":
+        soc.append(f'<a href="{esc(daily_star)}" rel="me noopener" aria-label="The Daily Star">★</a>')
+    surname = (name.split() or ['Rahaman'])[-1].upper()
+    return f'''<footer class="sitefooter" data-nb="1">
+      <span class="nb-word" aria-hidden="true">{esc(surname)}</span>
+      <div class="nb-top">
+        <div><a class="nb-name" href="/">{esc(name)}</a><span class="nb-sub">Journalist · Dhaka</span></div>
+        <nav class="nb-soc" aria-label="Connect">{''.join(soc)}</nav>
       </div>
-      <div class="footerbase"><span>© {datetime.now().year} {esc(name)}. All rights reserved.</span><em>Journalism for a more equal Bangladesh.</em></div>
+      <nav class="nb-nav" aria-label="Explore portfolio"><a href="/reporting/">Reporting</a><a href="/opinion/">Opinion</a><a href="/thoughts/">Thoughts</a><a href="/photography/">Photos</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+      <div class="nb-base"><span>© {datetime.now().year} {esc(name)}. All rights reserved.</span><em>Journalism for a more equal Bangladesh.</em></div>
     </footer>'''
 
 
