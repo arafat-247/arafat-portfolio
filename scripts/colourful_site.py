@@ -17,7 +17,7 @@ from theme import THEME, apply_theme, inner_extra
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '13'
+VERSION = '14'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.
@@ -352,6 +352,21 @@ html body.cx.inner .sitefooter{border-radius:0!important;max-width:none!importan
 html body.cx .portfolio-related{padding:18px 16px!important}
 html body.cx .portfolio-related h2{font-size:20px!important;margin:0 0 4px!important}
 html body.cx .portfolio-related__head{display:block!important;margin-bottom:12px!important}
+}
+/* contact page on computers: no empty sheet, cards in one row (round 4) */
+@media(min-width:801px){
+html body.cx[data-section="contact"] main#main{min-height:0!important}
+html body.cx .contactpage{display:block!important}
+html body.cx .contactpage .contactgrid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important;margin:0!important}
+html body.cx .contactpage .contactgrid>*{min-height:0!important;grid-template-columns:44px minmax(0,1fr)!important;grid-template-rows:auto auto auto!important;align-content:start!important}
+html body.cx .contactpage .contactgrid>*::before{grid-row:1 / span 3!important;align-self:start!important}
+html body.cx .contactpage .contactgrid strong{word-break:normal!important;overflow-wrap:anywhere!important}
+html body.cx .contactpage .contactgrid i{grid-column:2!important;grid-row:3!important;justify-self:start!important;margin-top:8px!important}
+html body.cx[data-section="contact"]{min-height:100vh!important}
+html body.cx .contactpage .cx-cta{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"t b" "p b"!important;align-items:center!important;column-gap:32px!important;margin:16px 0 0!important;padding:26px 30px!important}
+html body.cx .contactpage .cx-cta h2{grid-area:t;margin:0!important}
+html body.cx .contactpage .cx-cta p{grid-area:p;margin:6px 0 0!important}
+html body.cx .contactpage .cx-cta>div{grid-area:b;margin:0!important;flex-wrap:nowrap!important}
 }
 """.strip()
 
