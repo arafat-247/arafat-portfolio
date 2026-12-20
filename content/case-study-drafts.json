@@ -1,0 +1,590 @@
+{
+  "note": "Drafts are not shown on the site. Fill in the written fields, then run scripts/promote_case_study.py SLUG.",
+  "updated_at": "2026-12-20T05:55:11+00:00",
+  "dismissed": [],
+  "drafts": [
+    {
+      "status": "draft",
+      "slug": "hsc-result-shock-deep-urban-rural-divide-laid-bare",
+      "source_path": "stories/hsc-result-shock-deep-urban-rural-divide-laid-bare/",
+      "source_title": "HSC result shock: Deep urban-rural divide laid bare",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/hsc-result-shock-deep-urban-rural-divide-laid-bare-4314171",
+      "date_published": "2026-11-03",
+      "coauthors": [],
+      "figures": [
+        [
+          "51.62 percent",
+          "it reached 79.33 percent in Dhaka metropolis and 66.20 percent in Chattogram metropolis"
+        ],
+        [
+          "37.5 percent",
+          "despite accounting for only 10.6 percent of examinees"
+        ],
+        [
+          "66.20 percent",
+          "passed in the metropolis"
+        ]
+      ],
+      "evidence": [
+        "Students in major urban education centres have considerably outperformed their counterparts in many outlying districts in terms of pass rates and GPA-5 results in this year’s Higher Secondary Certificate (HSC) examinations.",
+        "While the overall pass rate under the nine general education boards, which used identical question papers for the first time this year, was 51.62 percent, it reached 79.33 percent in Dhaka metropolis and 66.20 percent in Chattogram metropolis.",
+        "In Rajshahi and Sylhet districts, the rates were 55.33 and 57.62 percent respectively."
+      ],
+      "voice": [],
+      "related": [],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 48.41,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "govt-plans-tk-21-900cr-digital-makeover-for-schools",
+      "source_path": "stories/govt-plans-tk-21-900cr-digital-makeover-for-schools/",
+      "source_title": "Govt plans Tk 21,900cr digital makeover for schools",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/govt-plans-tk-21900cr-digital-makeover-schools-4305456",
+      "date_published": "2026-10-23",
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "Tk 3,397 crore",
+          "with a focus on teacher training"
+        ],
+        [
+          "65 percent",
+          "of urban households had internet access at home against 50.5 percent in rural areas"
+        ],
+        [
+          "21.1 percent",
+          "of urban households owned a computer"
+        ]
+      ],
+      "evidence": [
+        "According to proposals by the Directorate of Secondary and Higher Education (DSHE), the projects will cover half of the 20,767 secondary and higher secondary educational institutions and be implemented between January 2027 and December 2031.",
+        "The second project, the NextGen Secondary Education Program (NGEP), will involve Tk 3,397 crore, with a focus on teacher training, classroom expansion and improved facilities for science, technology and practical learning.",
+        "The proposal for the Tk 18,505-crore project is undergoing a feasibility study, she told this newspaper recently."
+      ],
+      "voice": [
+        "The initiatives are intended to foster students’ interest in technology and give them hands-on support in developing their own projects.",
+        "Shefatul Islam"
+      ],
+      "related": [],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 47.05,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "govt-aims-to-deliver-all-textbooks-by-nov",
+      "source_path": "stories/govt-aims-to-deliver-all-textbooks-by-nov/",
+      "source_title": "Govt aims to deliver all textbooks by Nov",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/govt-aims-deliver-all-textbooks-nov-4316831",
+      "date_published": "2026-11-06",
+      "coauthors": [],
+      "figures": [
+        [
+          "63.18 percent",
+          "of secondary textbooks have already reached upazilas"
+        ],
+        [
+          "6.6 crore",
+          "secondary textbooks are still to be delivered"
+        ],
+        [
+          "30 crore",
+          "textbooks for nearly four crore students at pre-primary"
+        ]
+      ],
+      "evidence": [
+        "After years of delays that left students waiting months for textbooks, the authorities hope to deliver all textbooks for the 2027 academic year to upazilas by November 30.",
+        "Around 96 percent of primary textbooks and 63.18 percent of secondary textbooks have already reached upazilas, NCTB Member (Textbooks) Prof Mohammad Abu Naser Tuku told The Daily Star.",
+        "However, an estimated 6.6 crore secondary textbooks are still to be delivered, while only 19.62 percent of class-9 books have reached upazilas."
+      ],
+      "voice": [],
+      "related": [],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 45.25,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "ssc-pass-rate-plunges-to-a-16-year-low",
+      "source_path": "stories/ssc-pass-rate-plunges-to-a-16-year-low/",
+      "source_title": "SSC pass rate plunges to a 16-year low",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/ssc-pass-rate-plunges-16-year-low-3936891",
+      "date_published": "2025-07-10",
+      "coauthors": [],
+      "figures": [
+        [
+          "68.04 percent",
+          "the lowest in 16 years"
+        ],
+        [
+          "68.45 percent",
+          "down by 14.59 percentage points from last year"
+        ],
+        [
+          "53.87 percent",
+          "far below science's 85.68 percent and business studies' 66.32 percent"
+        ]
+      ],
+      "evidence": [
+        "The pass rate in this year's Secondary School Certificate (SSC) examinations across all nine general education boards has dropped to 68.04 percent , the lowest in 16 years.",
+        "The number of GPA-5 achievers also fell sharply from 1,63,845 last year to 1,25,018.",
+        "Girls have now led in pass rates for nine consecutive years and GPA-5s for eight."
+      ],
+      "voice": [],
+      "related": [
+        "stories/hsc-pass-rate-hits-22-year-low-over-5-lakh-fail/",
+        "stories/ssc-pass-rate-hits-19-year-low/",
+        "stories/ssc-equivalent-exams-pass-rate-hits-13-year-low/"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 44.23,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "ssc-pass-rate-hits-19-year-low",
+      "source_path": "stories/ssc-pass-rate-hits-19-year-low/",
+      "source_title": "SSC pass rate hits 19-year low",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/ssc-pass-rate-hits-19-year-low-4244971",
+      "date_published": "2026-08-11",
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "62.25 percent",
+          "down by 6.2 percentage points from last year"
+        ],
+        [
+          "100 percent",
+          "pass rate dropped to 669 from 984 the previous year"
+        ],
+        [
+          "64.05 percent",
+          "of students passed the SSC exams"
+        ]
+      ],
+      "evidence": [
+        "This year’s SSC results painted a grim picture, with the pass rate across the nine general education boards hitting a 19-year low and GPA-5 achievers falling to their lowest level since 2020.",
+        "The overall pass rate fell by four percentage points while the number of students obtaining highest-grade point average, GPA-5, dropped sharply.",
+        "Amid the disappointing results, female students continued to outperform their male counterparts in both pass rates and GPA-5 achievements."
+      ],
+      "voice": [],
+      "related": [
+        "stories/hsc-pass-rate-hits-22-year-low-over-5-lakh-fail/",
+        "stories/ssc-equivalent-exams-pass-rate-hits-13-year-low/",
+        "stories/ssc-pass-rate-plunges-to-a-16-year-low/"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 43.46,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "education-health-outlays-see-slight-rise",
+      "source_path": "stories/education-health-outlays-see-slight-rise/",
+      "source_title": "Education, health outlays see slight rise",
+      "source_url": "https://www.thedailystar.net/business/bangladesh-budget-2025-26/news/education-health-outlays-see-slight-rise-3909861",
+      "date_published": "2025-06-02",
+      "coauthors": [
+        "Tuhin Shubhra Adhikary"
+      ],
+      "figures": [
+        [
+          "1.72 percent",
+          "of the gross domestic product"
+        ],
+        [
+          "20 percent",
+          "of the national budget"
+        ],
+        [
+          "Tk 38,819 crore",
+          "in the current fiscal year"
+        ]
+      ],
+      "evidence": [
+        "Despite pledging special attention to education and health, the government has proposed only slight increases in allocations for both sectors in the national budget for fiscal year (FY) 2025–26 .",
+        "For FY 2025–26, the adviser proposed Tk 95,644 crore for the Ministry of Education's two divisions and the Ministry of Primary and Mass Education.",
+        "This amounts to 12.1 percent of the total budget — which is only 0.23 percentage points higher than FY25 — and just 1.72 percent of the gross domestic product (GDP)."
+      ],
+      "voice": [
+        "We have prioritised people over traditional infrastructure in this year's budget.",
+        "Salehuddin"
+      ],
+      "related": [
+        "stories/education-health-outlay-to-rise-63/",
+        "stories/health-education-spending-to-reach-5-of-gdp-by-2031/"
+      ],
+      "topics": [
+        "Economy"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 40.66,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "health-education-spending-to-reach-5-of-gdp-by-2031",
+      "source_path": "stories/health-education-spending-to-reach-5-of-gdp-by-2031/",
+      "source_title": "Health, education spending to reach 5% of GDP by 2031",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/health-education-spending-reach-5-gdp-2031-4253681",
+      "date_published": "2026-08-22",
+      "coauthors": [
+        "Rejaul Karim Byron"
+      ],
+      "figures": [
+        [
+          "50 percent",
+          "of total health spending"
+        ],
+        [
+          "5 percent",
+          "would amount to about Tk 5.64 lakh crore for each sector"
+        ],
+        [
+          "2.5 million",
+          "e-health cards in Khulna before a phased nationwide rollout"
+        ]
+      ],
+      "evidence": [
+        "By 2031, it aims to cut learning poverty from 50 percent to 22 percent, bring the secondary school dropout rate below 20 percent and reduce the share of healthcare costs paid directly by households to 50 percent of total health spending.",
+        "Learning poverty means a child’s inability to read and understand a simple text by the age of 10.",
+        "The Five-Year Strategic Framework for Reform and Development also targets public spending on each sector at 5 percent of GDP by fiscal 2030-31."
+      ],
+      "voice": [],
+      "related": [
+        "stories/education-health-outlay-to-rise-63/",
+        "stories/education-health-outlays-see-slight-rise/"
+      ],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 38.41,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "school-textbooks-to-get-new-content-on-history",
+      "source_path": "stories/school-textbooks-to-get-new-content-on-history/",
+      "source_title": "School textbooks to get new content on history",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/school-textbooks-get-new-content-history-4293386",
+      "date_published": "2026-10-08",
+      "coauthors": [],
+      "figures": [
+        [
+          "31 crore",
+          "textbooks for roughly four crore students at pre-primary"
+        ],
+        [
+          "13 percent",
+          "of secondary-level books had been delivered"
+        ],
+        [
+          "41 percent",
+          "for the ibtedayi level"
+        ]
+      ],
+      "evidence": [
+        "Students of Classes 3-10 will study new material on Ziaur Rahman, Khaleda Zia, the events of November 7, 1975, the 1990 mass uprising and the July 2024 uprising.",
+        "An NCTB document obtained by The Daily Star lists 14 additions or revisions to Bangla Literature, Bangladesh and Global Studies, and History of Bangladesh and World Civilisation textbooks.",
+        "He also said the Classes 9-10 history textbook would cover disappearances, killings, money laundering, the electoral system, the Pilkhana tragedy, killings of journalists and media interference during the previous Awami League government."
+      ],
+      "voice": [],
+      "related": [
+        "stories/a-school-a-museum-and-a-nation-s-history/"
+      ],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 37.77,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "ssc-equivalent-exams-pass-rate-hits-13-year-low",
+      "source_path": "stories/ssc-equivalent-exams-pass-rate-hits-13-year-low/",
+      "source_title": "SSC & Equivalent Exams: Pass rate hits 13-year low",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/ssc-equivalent-exams-pass-rate-hits-13-year-low-3381011",
+      "date_published": "2023-07-28",
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "71.72 percent",
+          "of humanities students passed the exams"
+        ],
+        [
+          "63.54 percent",
+          "of humanities students passed"
+        ],
+        [
+          "82.39 percent",
+          "girls passed the exams"
+        ]
+      ],
+      "evidence": [
+        "The success rate in this year's SSC and equivalent exams has hit a 13-year low mainly due to poor performances in mathematics and bad results in Sylhet board due to floods in that region, officials said.",
+        "According to the results published yesterday, the pass rate dropped by 7.16 percent from last year's.",
+        "The numbers of GPA-5s in the nine general education boards have also dropped."
+      ],
+      "voice": [],
+      "related": [
+        "stories/hsc-pass-rate-hits-22-year-low-over-5-lakh-fail/",
+        "stories/ssc-pass-rate-hits-19-year-low/",
+        "stories/ssc-pass-rate-plunges-to-a-16-year-low/"
+      ],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 35.41,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "only-half-the-students-pass",
+      "source_path": "stories/only-half-the-students-pass/",
+      "source_title": "Only half the students pass",
+      "source_url": "https://www.thedailystar.net/news/education/news/only-half-the-students-pass-4312376",
+      "date_published": "2026-11-01",
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "51.62 percent",
+          "down 5.5 percentage points year-on-year"
+        ],
+        [
+          "61.80 percent",
+          "although it was down from 64.62 percent last year"
+        ],
+        [
+          "44.84 percent",
+          "followed closely by Jashore"
+        ]
+      ],
+      "evidence": [
+        "The pass rate in this year’s Higher Secondary Certificate (HSC) examination hit a 22-year low of 51.62 percent , down 5.5 percentage points year-on-year.",
+        "The number of GPA-5 achievers , the highest grade in the general boards, fell 43 percent to 35,948, while institutions with zero pass rose to 181 from 177.",
+        "Those with a 100 percent pass rate fell to 61 from 80."
+      ],
+      "voice": [],
+      "related": [],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 34.76,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "61-youths-do-not-complete-hsc-unesco",
+      "source_path": "stories/61-youths-do-not-complete-hsc-unesco/",
+      "source_title": "61% youths do not complete HSC: UNESCO",
+      "source_url": "https://www.thedailystar.net/news/education/news/61-youths-do-not-complete-hsc-unesco-4335536",
+      "date_published": "2026-11-29",
+      "coauthors": [],
+      "figures": [
+        [
+          "90 percent",
+          "while the lower secondary rate increased from 23 percent to 74 percent"
+        ],
+        [
+          "72 percent",
+          "of young people of higher secondary school age in Bangladesh were out of school"
+        ],
+        [
+          "15 percent",
+          "of boys of lower secondary school age were out of school"
+        ]
+      ],
+      "evidence": [
+        "The country’s higher secondary completion rate stood at just 38 percent in 2024, well below the South Asian average of 57 percent.",
+        "Between 1990 and 2024, Bangladesh’s primary completion rate rose from 34 percent to 90 percent, while the lower secondary rate increased from 23 percent to 74 percent.",
+        "The higher secondary completion rate stood at just 38 percent in 2024, well below the South Asian average of 57 percent."
+      ],
+      "voice": [
+        "The progress had been more in numbers than in actual learning.",
+        "Manzoor Ahmed"
+      ],
+      "related": [],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 33.95,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "reform-missteps-behind-ssc-result-swings-experts",
+      "source_path": "stories/reform-missteps-behind-ssc-result-swings-experts/",
+      "source_title": "Reform missteps behind SSC result swings: experts",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/reform-missteps-behind-ssc-result-swings-experts-4254486",
+      "date_published": "2026-08-23",
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "73.20 percent",
+          "the previous year"
+        ],
+        [
+          "67 percent",
+          "a year earlier"
+        ],
+        [
+          "94.08 percent",
+          "one of the highest levels in the country’s history"
+        ]
+      ],
+      "evidence": [
+        "The SSC pass rate has swung from a low of 31.73 percent in 1990 to a pandemic‑era peak of 94.08 percent in 2021, before sliding to a 19‑year low of 64 percent this year.",
+        "A major reform came in 1992 with the introduction of multiple-choice questions (MCQs) based on a 500-question question bank.",
+        "The pass rate stood at 64.95 percent in 1991, but fell to 61.60 percent in 1992 after the new system was introduced and remained almost unchanged at 61.09 percent in 1993."
+      ],
+      "voice": [],
+      "related": [],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 32.51,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    }
+  ]
+}
