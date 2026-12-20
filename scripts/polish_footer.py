@@ -14,7 +14,7 @@ CONTENT = ROOT / "content"
 FOOTER_RE = re.compile(r"<footer(?:\s[^>]*)?>.*?</footer>", re.I | re.S)
 CSS_MARKER = "/* Reference editorial site footer v18.1 */"
 ASSET_VERSION_RE = re.compile(r"portfolio\.css\?v=[0-9.]+", re.I)
-ASSET_VERSION = "20.0.0"
+ASSET_VERSION = "20.1.0"
 
 FOOTER_CSS = r"""
 /* Reference editorial site footer v18.1 */
@@ -111,8 +111,10 @@ html[data-theme="dark"] .sitefooter{background:#052f29}
   .footerlinks a{font-size:10px}
   .footerbase em{font-size:10px}
 }
-/* name band footer v20 */
-html body footer.sitefooter[data-nb][data-nb]{position:relative;overflow:hidden;display:block;max-width:none;width:auto;margin:0;padding:34px max(22px,calc((100vw - 1080px)/2)) 22px;border:0;border-radius:0;background:#0f2f2a;color:#f1ece2;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+/* name band footer v20.1: phones only */
+@media(min-width:801px){.sitefooter>.nb{display:none!important}}
+@media(max-width:800px){
+html body footer.sitefooter[data-nb][data-nb]{position:relative;overflow:hidden;display:block;max-width:none;width:auto;margin:0;padding:34px 22px 22px;border:0;border-radius:0;background:#0f2f2a;color:#f1ece2;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 html body footer.sitefooter[data-nb][data-nb] a{color:inherit;text-decoration:none}
 .nb-word{display:block;font:900 clamp(56px,17.5vw,124px)/.9 system-ui,Arial,sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgb(217 173 111 / 55%);white-space:nowrap;margin:0 0 22px -4px;user-select:none}
 .nb-top{display:flex;justify-content:space-between;align-items:center;gap:14px}
@@ -126,7 +128,9 @@ html body footer.sitefooter[data-nb][data-nb] a{color:inherit;text-decoration:no
 .nb-nav a:hover{color:#d9ad6f!important}
 .nb-base{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:11.5px;color:rgb(241 236 226 / 55%)}
 .nb-base em{font:italic 12px "Libre Baskerville",Georgia,serif;color:rgb(241 236 226 / 65%)}
-@media(max-width:800px){
+
+  html body footer.sitefooter[data-nb]>.footergrid,html body footer.sitefooter[data-nb]>.footerbase{display:none!important}
+
   html body footer.sitefooter[data-nb][data-nb]{padding:30px 20px calc(20px + env(safe-area-inset-bottom))}
   .nb-word{margin-bottom:18px}
   .nb-name{font-size:19px}
@@ -136,6 +140,7 @@ html body footer.sitefooter[data-nb][data-nb] a{color:inherit;text-decoration:no
   .nb-nav a{padding:12px 0;border-bottom:1px solid rgb(241 236 226 / 14%)}
   .nb-base{display:block;margin-top:14px}
   .nb-base em{display:none}
+
 }
 @media print{.sitefooter{display:none!important}}
 """.strip()
@@ -183,6 +188,7 @@ def footer_markup(settings: dict) -> str:
         soc.append(f'<a href="{esc(daily_star)}" rel="me noopener" aria-label="The Daily Star">★</a>')
     surname = (name.split() or ['Rahaman'])[-1].upper()
     return f'''<footer class="sitefooter" data-nb="1">
+      <div class="nb">
       <span class="nb-word" aria-hidden="true">{esc(surname)}</span>
       <div class="nb-top">
         <div><a class="nb-name" href="/">{esc(name)}</a><span class="nb-sub">Journalist · Dhaka</span></div>
@@ -190,6 +196,28 @@ def footer_markup(settings: dict) -> str:
       </div>
       <nav class="nb-nav" aria-label="Explore portfolio"><a href="/reporting/">Reporting</a><a href="/opinion/">Opinion</a><a href="/thoughts/">Thoughts</a><a href="/photography/">Photos</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
       <div class="nb-base"><span>© {datetime.now().year} {esc(name)}. All rights reserved.</span><em>Journalism for a more equal Bangladesh.</em></div>
+      </div>
+      <div class="footergrid">
+        <section class="footeridentity" aria-label="Portfolio identity">
+          <a class="footername" href="/">{esc(name)}</a>
+          <span class="footerrole">Journalist · The Daily Star</span>
+          <p class="footertagline">Stories for a more thoughtful Bangladesh.</p>
+        </section>
+        <nav class="footergroup footerexplore" aria-label="Explore portfolio">
+          <strong class="footerlabel">Explore</strong>
+          <div class="footerlinks"><a href="/">Portfolio</a><a href="/reporting/">Reporting</a><a href="/opinion/">Opinion &amp; Analysis</a><a href="/thoughts/">Thoughts</a><a href="/photography/">Photography</a></div>
+        </nav>
+        <nav class="footergroup footerabout" aria-label="About">
+          <strong class="footerlabel">About</strong>
+          <div class="footerlinks"><a href="/about/">About me</a><a href="/contact/">Contact</a><a href="/all-work/">Complete index</a></div>
+        </nav>
+        <section class="footergroup footerconnect" aria-label="Connect">
+          <strong class="footerlabel">Connect</strong>
+          <div class="footerlinks">{''.join(connect)}</div>
+        </section>
+        <section class="footerart" aria-hidden="true">{monument}<span class="footerartline">DHAKA / PEOPLE / POLICY / A FAIRER TOMORROW</span></section>
+      </div>
+      <div class="footerbase"><span>© {datetime.now().year} {esc(name)}. All rights reserved.</span><em>Journalism for a more equal Bangladesh.</em></div>
     </footer>'''
 
 
