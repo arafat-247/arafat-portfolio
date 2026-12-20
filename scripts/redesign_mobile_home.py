@@ -247,6 +247,9 @@ def lens_block() -> str:
     )
 
 
+HOME_PAPERS = 2
+
+
 def research_block(settings) -> str:
     papers = settings.get('research', [])
     if not papers:
@@ -265,10 +268,11 @@ def research_block(settings) -> str:
             title = f'<a href="https://doi.org/{esc(doi)}" rel="noopener">{title}</a>'
         return f'<li class="cc-card"><span class="cc-tag">{esc(p.get("status"))}</span><strong>{title}</strong>{small}</li>'
 
+    more = f'All {len(papers)} papers' if len(papers) > HOME_PAPERS else 'More'
     return (
         '<section class="cc-sec" aria-labelledby="cc-research-title">'
-        '<div class="cc-head"><h2 id="cc-research-title">Research</h2><a href="about/#research">More <span aria-hidden="true">→</span></a></div>'
-        f'<ul class="cc-papers">{"".join(paper(p) for p in papers)}</ul></section>'
+        f'<div class="cc-head"><h2 id="cc-research-title">Research</h2><a href="about/#research">{more} <span aria-hidden="true">→</span></a></div>'
+        f'<ul class="cc-papers">{"".join(paper(p) for p in papers[:HOME_PAPERS])}</ul></section>'
     )
 
 
@@ -604,6 +608,26 @@ body.home .portalhome-mobile>.cc{
 .cc .cc-contact h2{grid-area:title;font:900 52px/1 var(--sans);letter-spacing:-.035em;color:var(--ink)}
 .cc .cc-contact p{grid-area:text;margin-top:14px;font:500 18px/1.5 var(--sans);color:#4a1f12}
 .cc .cc-contact .cc-btns{grid-area:btns;margin-top:0}
+/* round 3: selected work as one lead story and a compact list; explore straight after it */
+.cc #cc-work .cc-scroll{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-auto-rows:auto;gap:10px 20px}
+.cc #cc-work .cc-story:first-child{grid-row:1/span 5;display:flex;flex-direction:column}
+.cc #cc-work .cc-story:first-child .cc-story-media{flex:1;aspect-ratio:auto;min-height:260px}
+.cc #cc-work .cc-story:first-child .cc-story-copy strong{font-size:22px}
+.cc #cc-work .cc-story:not(:first-child){display:grid;grid-template-columns:128px minmax(0,1fr);align-items:center;border-radius:18px}
+.cc #cc-work .cc-story:not(:first-child) .cc-story-media{aspect-ratio:auto;height:88px}
+.cc #cc-work .cc-story:not(:first-child) .cc-story-media i{top:7px;left:7px;width:28px;height:28px;font-size:11px}
+.cc #cc-work .cc-story:not(:first-child) .cc-story-copy{gap:5px;padding:8px 16px}
+.cc #cc-work .cc-story:not(:first-child) .cc-story-copy small{padding:4px 8px;font-size:10px}
+.cc #cc-work .cc-story:not(:first-child) .cc-story-copy strong{font-size:15.5px;line-height:1.28;-webkit-line-clamp:2}
+.cc #cc-work .cc-story:not(:first-child) .cc-story-copy em{font-size:12px}
+.cc #cc-work .cc-story:not(:first-child):hover{transform:translateX(4px)}
+.cc>section[aria-labelledby="cc-explore-title"]{order:0;padding-top:40px}
+.cc>section[aria-labelledby="cc-explore-title"] .cc-head{margin-bottom:14px}
+.cc .cc-tiles{gap:12px}
+.cc .cc-tiles a{min-height:0;gap:10px;padding:16px 20px;border-radius:20px}
+.cc .cc-tiles b{font-size:32px}
+.cc .cc-tiles span{font-size:15px}
+.cc .cc-tiles i{top:14px;right:16px}
 }
 """.strip()
 
@@ -681,11 +705,11 @@ def main() -> None:
         + about_block(settings)
         + stats_block(work, settings)
         + work_block(work)
+        + explore_block(work)
         + projects_block()
         + recognition_block(settings)
         + lens_block()
         + research_block(settings)
-        + explore_block(work)
         + contact_block(settings)
         + '</div>'
     )

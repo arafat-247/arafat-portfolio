@@ -496,6 +496,16 @@ def add_saved_copy_note(source: str) -> str:
     return source.replace(marker, '<div class="storymain">' + note + '<div class="bodycopy">', 1)
 
 
+END_STRIP_RE = re.compile(r'<section class="publication-strip"[^>]*>.*?</section>', re.I | re.S)
+
+
+def drop_end_source_strip(source: str) -> str:
+    """The saved-copy note at the top already links the original, so drop the repeat at the end."""
+    if f'class="{SAVED_NOTE_ID}"' not in source:
+        return source
+    return END_STRIP_RE.sub('', source, count=1)
+
+
 def polish(path: Path) -> bool:
     source = path.read_text(encoding='utf-8')
     if '<article class="page reading">' not in source:
@@ -534,6 +544,7 @@ def polish(path: Path) -> bool:
         source = source[:match.start()] + rebuilt + source[match.end():]
 
     source = add_saved_copy_note(source)
+    source = drop_end_source_strip(source)
     source = move_related_after_article(source)
     source = STYLE_RE.sub('', source)
     source = source.replace('</head>', f'<style id="{STYLE_ID}">\n{CSS}\n</style></head>', 1)

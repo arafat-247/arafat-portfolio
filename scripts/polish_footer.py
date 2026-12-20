@@ -80,27 +80,8 @@ body.home .homecontent{padding-bottom:0}
 html[data-theme="dark"] .sitefooter{background:#052f29}
 
 @media(min-width:801px){
-  body.inner .sitefooter{
-    max-width:1220px;
-    margin:0 auto 26px;
-    padding:25px 0 13px;
-    border-top:1px solid rgba(245,232,211,.22);
-    color:#f5e9d6;
-    background:transparent;
-  }
-  body.inner .footergrid{
-    max-width:none;
-    grid-template-columns:1.3fr 1.15fr .8fr 1fr;
-    gap:20px;
-  }
-  body.inner .footeridentity,
-  body.inner .footergroup{padding:0 0 0 22px;min-height:104px;border-left:1px solid rgba(245,232,211,.18)}
-  body.inner .footeridentity{padding-left:0;border-left:0}
-  body.inner .footerart{display:none}
-  body.inner .footername{font-family:"Libre Baskerville",Georgia,serif}
-  body.inner .footertagline{font:italic 13px/1.4 "Libre Baskerville",Georgia,serif;transform:none}
-  body.inner .footerbase{max-width:none;margin-top:18px;border-color:rgba(245,232,211,.18)}
-  html[data-theme="dark"] body.inner .sitefooter{background:transparent}
+  body.inner .sitefooter{padding:24px 30px 14px}
+  body.inner .footerbase{max-width:1080px;margin-left:auto;margin-right:auto}
 }
 
 @media(max-width:980px){

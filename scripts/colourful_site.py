@@ -17,7 +17,7 @@ from theme import THEME, apply_theme, inner_extra
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '12'
+VERSION = '13'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.
@@ -333,6 +333,26 @@ html body.cx .casefigs b{font-size:clamp(21px,2.6vw,30px)!important}
 html body.cx .casefigs span{font-size:13px!important}
 html body.cx .casecard h2{font-size:clamp(16.5px,1.8vw,19px)!important}
 html body.cx .casecard p{font-size:14px!important}
+/* story ends and footer (round 3) */
+@media(min-width:801px){
+html body.cx .portfolio-related{margin-top:32px!important;padding:20px 22px!important;border-radius:24px!important}
+html body.cx .portfolio-related h2{font-size:20px!important;margin:0!important}
+html body.cx .portfolio-related__head{margin-bottom:14px!important;align-items:end!important}
+html body.cx .portfolio-related__grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
+html body.cx .portfolio-related article.portfolio-related-card{display:grid!important;grid-template-columns:92px minmax(0,1fr)!important;gap:12px!important;align-items:center!important;min-height:0!important;padding:8px!important;border-radius:16px!important}
+html body.cx .portfolio-related-card__image{display:block!important;width:92px!important;height:92px!important;aspect-ratio:auto!important;border-radius:12px!important;overflow:hidden!important}
+html body.cx .portfolio-related-card__image img{width:100%!important;height:100%!important;object-fit:cover!important}
+html body.cx .portfolio-related-card__body{padding:0!important}
+html body.cx .portfolio-related-card h3{font-size:14.5px!important;line-height:1.25!important;margin:2px 0 4px!important}
+html body.cx .portfolio-related-card p{display:none!important}
+html body.cx .portfolio-related-card__more{font-size:11px!important}
+html body.cx.inner .sitefooter{border-radius:0!important;max-width:none!important;width:auto!important;margin:0!important;border-top:0!important}
+}
+@media(max-width:800px){
+html body.cx .portfolio-related{padding:18px 16px!important}
+html body.cx .portfolio-related h2{font-size:20px!important;margin:0 0 4px!important}
+html body.cx .portfolio-related__head{display:block!important;margin-bottom:12px!important}
+}
 """.strip()
 
 JS = r"""
