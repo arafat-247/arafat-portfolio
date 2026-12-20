@@ -101,6 +101,84 @@ def case_card(study: dict) -> str:
     return 'assets/social/' + filename
 
 
+def polish_sitemap() -> int:
+    path = DIST / 'sitemap.xml'
+    xml = path.read_text(encoding='utf-8')
+    have = set(re.findall(r'<loc>([^<]*)</loc>', xml))
+    add = []
+    for page in sorted((DIST / 'collections').glob('*/index.html')):
+        url = f"{SITE}/collections/{page.parent.name}/"
+        head = page.read_text(encoding='utf-8')[:4000]
+        if url not in have and 'noindex' not in head:
+            add.append(f'<url><loc>{url}</loc></url>')
+    if add:
+        xml = xml.replace('</urlset>', ''.join(add) + '</urlset>')
+        path.write_text(xml, encoding='utf-8')
+    return len(add)
+
+
+def polish_feed() -> int:
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    path = DIST / 'feed.xml'
+    if not path.is_file():
+        return 0
+    xml = path.read_text(encoding='utf-8')
+    dates = dict(re.findall(r'<loc>([^<]*)</loc><lastmod>([^<]*)</lastmod>', (DIST / 'sitemap.xml').read_text(encoding='utf-8')))
+    count = 0
+
+    def add_date(m):
+        nonlocal count
+        item = m.group(0)
+        link = re.search(r'<link>([^<]*)</link>', item)
+        if '<pubDate>' in item or not link or link.group(1) not in dates:
+            return item
+        try:
+            d = datetime.strptime(dates[link.group(1)][:10], '%Y-%m-%d').replace(hour=6, tzinfo=timezone.utc)
+        except ValueError:
+            return item
+        count += 1
+        return item.replace('</item>', f'<pubDate>{format_datetime(d)}</pubDate><author>{NAME}</author></item>')
+
+    xml = re.sub(r'<item>.*?</item>', add_date, xml, flags=re.S)
+    if 'xmlns:atom' not in xml:
+        xml = xml.replace('<rss version="2.0">', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', 1)
+        xml = xml.replace('<channel>', f'<channel><atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/><language>en</language>', 1)
+    path.write_text(xml, encoding='utf-8')
+    return count
+
+
+def research_schema() -> int:
+    settings = json.loads((CONTENT / 'settings.json').read_text(encoding='utf-8'))
+    papers = settings.get('research') or []
+    page = DIST / 'about' / 'index.html'
+    if not papers or not page.is_file():
+        return 0
+    source = page.read_text(encoding='utf-8')
+    if 'id="research-schema"' in source:
+        return 0
+    items = []
+    for p in papers:
+        doi = str(p.get('doi') or '').strip()
+        if not p.get('title') or not re.fullmatch(r'10\.\d{4,9}/[^\s"<>]+', doi):
+            continue
+        authors = [{'@id': f'{SITE}/about/#person', 'name': NAME}] + [{'@type': 'Person', 'name': str(c)} for c in p.get('coauthors', []) if c]
+        item = {'@type': 'ScholarlyArticle', 'name': p['title'], 'author': authors,
+                'url': f'https://doi.org/{doi}', 'sameAs': f'https://doi.org/{doi}',
+                'identifier': {'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': doi}}
+        if p.get('date'):
+            item['datePublished'] = str(p['date'])
+        if p.get('status'):
+            item['creativeWorkStatus'] = str(p['status'])
+        items.append(item)
+    if not items:
+        return 0
+    data = {'@context': 'https://schema.org', '@graph': items}
+    tag = '<script type="application/ld+json" id="research-schema">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+    page.write_text(source.replace('</head>', tag + '</head>', 1), encoding='utf-8')
+    return len(items)
+
+
 def main() -> None:
     studies = json.loads((CONTENT / 'case-studies.json').read_text(encoding='utf-8')).get('case_studies', [])
     by_slug = {s['slug']: s for s in studies if s.get('slug')}
@@ -144,7 +222,8 @@ def main() -> None:
         if new != source:
             path.write_text(new, encoding='utf-8')
             changed += 1
-    print(f'Search and sharing polish: {changed} pages updated, {cards} case study cards')
+    print(f'Search and sharing polish: {changed} pages updated, {cards} case study cards, '
+          f'{polish_sitemap()} topic pages added to sitemap, {polish_feed()} feed dates, {research_schema()} papers described')
 
 
 if __name__ == '__main__':
