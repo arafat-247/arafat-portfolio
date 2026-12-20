@@ -553,6 +553,96 @@
         "stories/half-the-children-can-t-read-comprehend/",
         "stories/a-second-chance-at-hsc-but-not-at-university-admission/"
       ]
+    },
+    {
+      "slug": "ssc-pass-rate-hits-19-year-low",
+      "source_path": "stories/ssc-pass-rate-hits-19-year-low/",
+      "source_title": "SSC pass rate hits 19-year low",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/ssc-pass-rate-hits-19-year-low-4244971",
+      "date_published": "2026-08-11",
+      "title": "SSC 2026: a 19-year low and where the fall was sharpest",
+      "description": "A results-day case study of the 2026 SSC and equivalent examinations, breaking the fall down by board, group, gender and institution.",
+      "question": "How far did SSC results fall in 2026, where was the fall sharpest, and what did officials say lay behind it?",
+      "reporting_note": "The report set the 2026 results against the previous year and against BANBEIS figures going back to 2007. It broke them down by board, by group and by gender, and counted the institutions where every student or no student passed. It put the fall to the education minister at his briefing and asked board officials in Sylhet and Mymensingh what drove it.",
+      "evidence": [
+        "The combined pass rate across all boards was 62.25 percent, down by 6.2 percentage points from last year.",
+        "The combined results also show the number of institutions recording a 100 percent pass rate dropped to 669 from 984 the previous year, while the number of institutions with a zero-pass rate rose to 312 from 134.",
+        "The results show that the pass rate among humanities students stood at 48.74 percent, compared with 80.64 percent among science students and 64.29 percent among business studies students."
+      ],
+      "why_it_matters": "One national pass rate hides where students fall behind. Splitting the results by board, group and institution shows where the fall was sharpest, from humanities students to the 312 institutions where no one passed.",
+      "topics": [
+        "SSC results",
+        "education data"
+      ],
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "64.05 percent",
+          "pass rate in the nine general boards, the lowest since 2007"
+        ],
+        [
+          "312",
+          "institutions where no student passed, up from 134"
+        ],
+        [
+          "8.82 percentage points",
+          "gap between girls' and boys' pass rates"
+        ]
+      ],
+      "voice": [
+        "A student received marks according to how much they studied. You cannot award marks freely in examination scripts",
+        "Education Minister ANM Ehsanul Hoque Milon"
+      ],
+      "related": [
+        "stories/hsc-pass-rate-hits-22-year-low-over-5-lakh-fail/",
+        "stories/ssc-equivalent-exams-pass-rate-hits-13-year-low/",
+        "stories/ssc-pass-rate-plunges-to-a-16-year-low/"
+      ]
+    },
+    {
+      "slug": "govt-plans-tk-21-900cr-digital-makeover-for-schools",
+      "source_path": "stories/govt-plans-tk-21-900cr-digital-makeover-for-schools/",
+      "source_title": "Govt plans Tk 21,900cr digital makeover for schools",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/govt-plans-tk-21900cr-digital-makeover-schools-4305456",
+      "date_published": "2026-10-23",
+      "title": "Tk 21,900 crore for digital classrooms, and what earlier projects left behind",
+      "description": "A case study of the government's plan for two school technology projects, set against the record of earlier digital classroom and lab projects.",
+      "question": "Before the government spends nearly Tk 21,900 crore on digital classrooms, what happened to the money spent on similar projects before?",
+      "reporting_note": "The report took the project figures from DSHE proposals and officials, then traced earlier efforts: the ICT for Education Project and a government evaluation of it, and the digital lab project and the 2025 white paper on it. It asked the white paper's chair and a BRAC University researcher what should come before new spending.",
+      "evidence": [
+        "According to proposals by the Directorate of Secondary and Higher Education (DSHE), the projects will cover half of the 20,767 secondary and higher secondary educational institutions and be implemented between January 2027 and December 2031.",
+        "Three years later, an evaluation by the Implementation Monitoring and Evaluation Division (IMED) found that 24 percent of surveyed teachers had unusable laptops, 14 percent had unusable projectors, and 56 percent said the training they received did not adequately prepare them to develop multimedia content.",
+        "The Tk 1,348-crore project, originally scheduled for completion by June 2020, received four deadline extensions and most recently missed its revised completion target of June 2026."
+      ],
+      "why_it_matters": "Large technology budgets are easy to announce and hard to judge. Setting the new plan beside the record of earlier projects gives readers a test for whether this money will change learning.",
+      "topics": [
+        "school technology",
+        "education spending"
+      ],
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "Tk 21,900 crore",
+          "planned for two projects to modernise classrooms"
+        ],
+        [
+          "24 percent",
+          "of surveyed teachers had unusable laptops in an earlier project"
+        ],
+        [
+          "4,001",
+          "laboratories set up in the first phase of an earlier digital lab project"
+        ]
+      ],
+      "voice": [
+        "Before committing Tk 21,900 crore, the government must explain how these projects will improve learning.",
+        "M Niaz Asadullah, professor of economics at Dhaka University"
+      ],
+      "related": []
     }
   ]
 }

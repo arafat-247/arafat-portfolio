@@ -5,55 +5,6 @@
   "drafts": [
     {
       "status": "draft",
-      "slug": "govt-plans-tk-21-900cr-digital-makeover-for-schools",
-      "source_path": "stories/govt-plans-tk-21-900cr-digital-makeover-for-schools/",
-      "source_title": "Govt plans Tk 21,900cr digital makeover for schools",
-      "source_url": "https://www.thedailystar.net/news/bangladesh/news/govt-plans-tk-21900cr-digital-makeover-schools-4305456",
-      "date_published": "2026-10-23",
-      "coauthors": [
-        "Mohiuddin Alamgir"
-      ],
-      "figures": [
-        [
-          "Tk 3,397 crore",
-          "with a focus on teacher training"
-        ],
-        [
-          "65 percent",
-          "of urban households had internet access at home against 50.5 percent in rural areas"
-        ],
-        [
-          "21.1 percent",
-          "of urban households owned a computer"
-        ]
-      ],
-      "evidence": [
-        "According to proposals by the Directorate of Secondary and Higher Education (DSHE), the projects will cover half of the 20,767 secondary and higher secondary educational institutions and be implemented between January 2027 and December 2031.",
-        "The second project, the NextGen Secondary Education Program (NGEP), will involve Tk 3,397 crore, with a focus on teacher training, classroom expansion and improved facilities for science, technology and practical learning.",
-        "The proposal for the Tk 18,505-crore project is undergoing a feasibility study, she told this newspaper recently."
-      ],
-      "voice": [
-        "The initiatives are intended to foster students’ interest in technology and give them hands-on support in developing their own projects.",
-        "Shefatul Islam"
-      ],
-      "related": [],
-      "topics": [],
-      "title": "",
-      "description": "",
-      "question": "",
-      "reporting_note": "",
-      "why_it_matters": "",
-      "score": 47.05,
-      "needs": [
-        "title",
-        "description",
-        "question",
-        "reporting_note",
-        "why_it_matters"
-      ]
-    },
-    {
-      "status": "draft",
       "slug": "govt-aims-to-deliver-all-textbooks-by-nov",
       "source_path": "stories/govt-aims-to-deliver-all-textbooks-by-nov/",
       "source_title": "Govt aims to deliver all textbooks by Nov",
@@ -138,58 +89,6 @@
       "reporting_note": "",
       "why_it_matters": "",
       "score": 44.23,
-      "needs": [
-        "title",
-        "description",
-        "question",
-        "reporting_note",
-        "why_it_matters"
-      ]
-    },
-    {
-      "status": "draft",
-      "slug": "ssc-pass-rate-hits-19-year-low",
-      "source_path": "stories/ssc-pass-rate-hits-19-year-low/",
-      "source_title": "SSC pass rate hits 19-year low",
-      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/ssc-pass-rate-hits-19-year-low-4244971",
-      "date_published": "2026-08-11",
-      "coauthors": [
-        "Mohiuddin Alamgir"
-      ],
-      "figures": [
-        [
-          "62.25 percent",
-          "down by 6.2 percentage points from last year"
-        ],
-        [
-          "100 percent",
-          "pass rate dropped to 669 from 984 the previous year"
-        ],
-        [
-          "64.05 percent",
-          "of students passed the SSC exams"
-        ]
-      ],
-      "evidence": [
-        "This year’s SSC results painted a grim picture, with the pass rate across the nine general education boards hitting a 19-year low and GPA-5 achievers falling to their lowest level since 2020.",
-        "The overall pass rate fell by four percentage points while the number of students obtaining highest-grade point average, GPA-5, dropped sharply.",
-        "Amid the disappointing results, female students continued to outperform their male counterparts in both pass rates and GPA-5 achievements."
-      ],
-      "voice": [],
-      "related": [
-        "stories/hsc-pass-rate-hits-22-year-low-over-5-lakh-fail/",
-        "stories/ssc-equivalent-exams-pass-rate-hits-13-year-low/",
-        "stories/ssc-pass-rate-plunges-to-a-16-year-low/"
-      ],
-      "topics": [
-        "Education"
-      ],
-      "title": "",
-      "description": "",
-      "question": "",
-      "reporting_note": "",
-      "why_it_matters": "",
-      "score": 43.46,
       "needs": [
         "title",
         "description",
