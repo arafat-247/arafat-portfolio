@@ -438,7 +438,7 @@ def add_contact_card(source: str) -> str:
     if daily_star:
         links += f'<a href="{daily_star.group(1)}" rel="noopener">My Daily Star page</a>'
     card = ('<section class="cx-cta" aria-labelledby="cx-cta-title"><h2 id="cx-cta-title">Got a story or a lead?</h2>'
-            '<p>Write to me about reporting enquiries, story leads and professional work.</p>'
+            '<p>Send a tip, a document or a story idea, or write about professional work.</p>'
             f'<div>{links}</div></section>')
     marker = '<div class="contactgrid">'
     start = source.find(marker)

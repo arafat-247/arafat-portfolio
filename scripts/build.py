@@ -8,7 +8,7 @@ from reference_desk import DESK as DESK_HOME
 from interactive_stories import has_interactive, render_interactive_page
 from PIL import Image, ImageOps
 
-STREAMS={'reporting':('Reports & Features','Reports, interviews, features and separately identified non-byline contributions.'),'opinion':('Opinion & Analysis','Published columns, commentary and analysis.'),'thoughts':('Thoughts','Personal essays, reflections and field notes.')}
+STREAMS={'reporting':('Reports & Features','News reports, features and interviews for The Daily Star, with contributions published without my byline listed separately.'),'opinion':('Opinion & Analysis','Columns, commentary and analysis published in The Daily Star.'),'thoughts':('Thoughts','Personal essays, reflections and field notes.')}
 PATHS={'reporting':'reporting/','opinion':'opinion/','thoughts':'thoughts/'}
 PAGE_PATHS={'reporting':'reporting/index.html','opinion':'opinion/index.html','thoughts':'thoughts/index.html'}
 ASSET_VERSION='21.17.0'

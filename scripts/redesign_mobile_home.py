@@ -146,6 +146,8 @@ def about_block(settings) -> str:
     bio = str(settings.get('biography') or '').split('\n')[0]
     parts = bio.split('. ')
     short_bio = '. '.join(parts[1:3]).strip()
+    # The card is headed "About me", so speak in the first person.
+    short_bio = short_bio.replace(', he has ', ', I have ').replace('His work ', 'My work ').replace(' he has ', ' I have ')
     if short_bio and not short_bio.endswith('.'):
         short_bio += '.'
     pills = ['Staff Reporter', settings.get('organisation', 'The Daily Star'), 'Dhaka', 'Since 2017', 'University of Rajshahi']
