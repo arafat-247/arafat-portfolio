@@ -69,6 +69,8 @@ def enrich_person(person, config):
         "sameAs": unique([
             social.get("daily_star"),
             social.get("muck_rack"),
+            social.get("orcid"),
+            social.get("researchgate"),
             social.get("linkedin"),
             social.get("facebook"),
             social.get("instagram"),
@@ -178,6 +180,8 @@ def enrich_about(document, config):
     identity_links = unique([
         social.get("daily_star"),
         social.get("muck_rack"),
+        social.get("orcid"),
+        social.get("researchgate"),
         social.get("linkedin"),
     ])
     head_additions = [
@@ -193,6 +197,8 @@ def enrich_about(document, config):
         labels = [
             ("The Daily Star author profile", social.get("daily_star")),
             ("Muck Rack", social.get("muck_rack")),
+            ("ORCID", social.get("orcid")),
+            ("ResearchGate", social.get("researchgate")),
             ("LinkedIn", social.get("linkedin")),
         ]
         links = " · ".join(
