@@ -14,7 +14,7 @@ CONTENT = ROOT / "content"
 FOOTER_RE = re.compile(r"<footer(?:\s[^>]*)?>.*?</footer>", re.I | re.S)
 CSS_MARKER = "/* Reference editorial site footer v18.1 */"
 ASSET_VERSION_RE = re.compile(r"portfolio\.css\?v=[0-9.]+", re.I)
-ASSET_VERSION = "18.5.0"
+ASSET_VERSION = "18.6.0"
 
 FOOTER_CSS = r"""
 /* Reference editorial site footer v18.1 */
@@ -110,6 +110,28 @@ html[data-theme="dark"] .sitefooter{background:#052f29}
   .footerart{display:none}
   .footerlinks a{font-size:10px}
   .footerbase em{font-size:10px}
+}
+/* phone footer v19: name, contact buttons, two link columns */
+@media(max-width:800px){
+  html body .sitefooter{margin:0!important;padding:28px 20px calc(18px + env(safe-area-inset-bottom))!important;border-radius:26px 26px 0 0!important;border:0!important;max-width:none!important}
+  html body .sitefooter .footergrid{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-areas:"id id" "conn conn" "exp about"!important;gap:20px 18px!important;max-width:none!important}
+  html body .sitefooter .footeridentity,html body .sitefooter .footergroup{min-height:0!important;padding:0!important;border:0!important}
+  html body .sitefooter .footeridentity{grid-area:id}
+  html body .sitefooter .footerconnect{grid-area:conn;padding-bottom:20px!important;border-bottom:1px solid rgb(244 240 231 / 16%)!important}
+  html body .sitefooter .footerexplore{grid-area:exp}
+  html body .sitefooter .footerabout{grid-area:about}
+  html body .sitefooter .footerart{display:none!important}
+  html body .sitefooter .footername{font-size:22px!important;line-height:1.1!important}
+  html body .sitefooter .footerrole{margin-top:6px!important;font-size:12.5px!important}
+  html body .sitefooter .footertagline{max-width:none!important;margin:10px 0 0!important;font-size:15px!important;line-height:1.35!important;transform:none!important}
+  html body .sitefooter .footerconnect .footerlabel{display:none!important}
+  html body .sitefooter .footerconnect .footerlinks{display:flex!important;flex-wrap:wrap!important;gap:8px!important}
+  html body .sitefooter .footerconnect a{width:auto!important;padding:9px 14px!important;border-radius:999px!important;border:1px solid rgb(244 240 231 / 22%)!important;background:rgb(255 255 255 / 6%)!important;font-size:13.5px!important;line-height:1!important;color:#f4f0e7!important}
+  html body .sitefooter .footerlabel{margin:0 0 8px!important;font-size:10.5px!important;letter-spacing:.14em!important}
+  html body .sitefooter .footerlinks{gap:0!important}
+  html body .sitefooter .footerexplore a,html body .sitefooter .footerabout a{padding:6px 0!important;font-size:14.5px!important;line-height:1.25!important}
+  html body .sitefooter .footerbase{display:grid!important;gap:6px!important;max-width:none!important;margin:18px 0 0!important;padding-top:14px!important;font-size:11.5px!important}
+  html body .sitefooter .footerbase em{font-size:12.5px!important}
 }
 @media print{.sitefooter{display:none!important}}
 """.strip()
