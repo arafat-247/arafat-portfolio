@@ -14,7 +14,7 @@ CONTENT = ROOT / "content"
 FOOTER_RE = re.compile(r"<footer(?:\s[^>]*)?>.*?</footer>", re.I | re.S)
 CSS_MARKER = "/* Reference editorial site footer v18.1 */"
 ASSET_VERSION_RE = re.compile(r"portfolio\.css\?v=[0-9.]+", re.I)
-ASSET_VERSION = "20.1.0"
+ASSET_VERSION = "20.2.0"
 
 FOOTER_CSS = r"""
 /* Reference editorial site footer v18.1 */
@@ -141,6 +141,11 @@ html body footer.sitefooter[data-nb][data-nb] a{color:inherit;text-decoration:no
   .nb-base{display:block;margin-top:14px}
   .nb-base em{display:none}
 
+}
+/* computer footer frame v20.2 */
+@media(min-width:801px){
+  html body footer.sitefooter[data-nb][data-nb]{position:relative;padding-top:40px!important;padding-bottom:34px!important}
+  html body footer.sitefooter[data-nb][data-nb]::before{content:"";position:absolute;z-index:1;top:16px;bottom:16px;left:max(16px,calc((100vw - 1140px)/2));right:max(16px,calc((100vw - 1140px)/2));border:1px solid rgb(217 173 111 / 45%);border-radius:22px;pointer-events:none}
 }
 @media print{.sitefooter{display:none!important}}
 """.strip()
