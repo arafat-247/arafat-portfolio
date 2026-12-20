@@ -136,7 +136,7 @@ EXTRA_CSS = """/* Case study extras */
 .casefigs span{display:block;margin-top:8px;font-size:14px;line-height:1.4;color:var(--muted)}
 .casevoice blockquote{margin:0;padding:18px 22px;border-left:4px solid var(--accent);background:rgb(255 255 255 / 35%);border-radius:0 14px 14px 0}
 .casevoice blockquote p{font-size:clamp(18px,2.2vw,22px);line-height:1.45;margin:0}
-.casevoice blockquote footer{margin-top:10px;font-size:14px;color:var(--muted)}
+.casevoice blockquote p.casecite{margin-top:10px;font-size:14px;line-height:1.4;color:var(--muted)}
 .caserelated ul{list-style:none;padding:0;margin:0}
 .caserelated li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .caserelated li span{flex:none;font-size:13px;color:var(--muted)}
@@ -262,7 +262,7 @@ def study_body(study: dict) -> str:
     if len(voice) == 2:
         voice_html = (
             '<section class="caseblock casevoice"><span class="casekicker">From the story</span>'
-            f'<blockquote><p>\u201c{esc(voice[0])}\u201d</p><footer>{esc(voice[1])}</footer></blockquote></section>'
+            f'<blockquote><p>\u201c{esc(voice[0])}\u201d</p><p class="casecite">{esc(voice[1])}</p></blockquote></section>'
         )
     rel = []
     for path in study.get("related", []):
