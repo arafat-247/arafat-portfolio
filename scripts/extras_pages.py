@@ -26,7 +26,9 @@ NEWSLETTER = None  # set to a sign-up form address once a service is chosen
 e = html.escape
 
 PAGE_CSS = """
-.xpage{display:grid;gap:18px}
+.xpage{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.xpage>*,.xcols>*,.chartgrid>*{min-width:0}
+.xcard p{overflow-wrap:anywhere}
 .xcard{background:#eee7da;border:1px solid #c9bba3;border-radius:22px;padding:22px 24px;color:#1f2b28}
 .xcard h2{font-size:1.15rem;margin:0 0 12px;letter-spacing:-.01em}
 .xcard p{margin:0 0 8px;line-height:1.6}
