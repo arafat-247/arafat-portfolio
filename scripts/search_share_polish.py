@@ -179,7 +179,47 @@ def research_schema() -> int:
     return len(items)
 
 
+NOT_FOUND_MAIN = (
+    '<main id="main"><section class="page nfpage"><header class="pageintro" data-cx-word="404"><div>'
+    '<span class="eyebrow">Error 404</span><h1>Page not found</h1>'
+    '<p>This page has moved or no longer exists. Here are a few places to pick up from.</p></div></header>'
+    '<nav class="nflinks" aria-label="Places to go">'
+    '<a class="nfmain" href="./">Go to the homepage</a><a href="reporting/">Reporting</a>'
+    '<a href="case-studies/">Case studies</a><a href="contact/">Contact</a></nav></section>'
+)
+NOT_FOUND_CSS = (
+    '<style id="nf-css">body[data-section="404"]{min-height:100vh;background:#122f2a}'
+    'body[data-section="404"] main,body[data-section="404"] .page{min-height:0!important}'
+    '.nflinks{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 4px}'
+    '.nflinks a{display:inline-flex;align-items:center;border:1.5px solid #173e38;color:#173e38;border-radius:999px;'
+    'padding:10px 18px;font-weight:700;text-decoration:none;font-size:.95rem}'
+    '.nflinks a.nfmain{background:#173e38;color:#f1ead9}'
+    '@media(max-width:800px){.nflinks a{flex:1 1 calc(50% - 10px);justify-content:center;padding:10px 12px}'
+    '.nflinks a.nfmain{flex-basis:100%}}</style>'
+)
+
+
+def fix_not_found_page() -> bool:
+    """GitHub Pages serves 404.html at whatever address was missed, so its
+    relative links to styles and pages break below the top level. A base
+    address makes them resolve from the site root everywhere."""
+    page = DIST / '404.html'
+    if not page.exists():
+        return False
+    doc = page.read_text(encoding='utf-8')
+    if '<base href="/">' in doc:
+        return False
+    doc = re.sub(r'(<head[^>]*>)', r'\1<base href="/"><meta name="robots" content="noindex">', doc, count=1)
+    doc = doc.replace('</head>', NOT_FOUND_CSS + '</head>', 1)
+    start, end = doc.find('<main id="main">'), doc.find('</main>')
+    if start != -1 and end != -1:
+        doc = doc[:start] + NOT_FOUND_MAIN + doc[end:]
+    page.write_text(doc, encoding='utf-8')
+    return True
+
+
 def main() -> None:
+    fix_not_found_page()
     studies = json.loads((CONTENT / 'case-studies.json').read_text(encoding='utf-8')).get('case_studies', [])
     by_slug = {s['slug']: s for s in studies if s.get('slug')}
     changed = cards = 0
