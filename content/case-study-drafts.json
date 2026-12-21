@@ -1,6 +1,6 @@
 {
   "note": "Drafts are not shown on the site. Fill in the written fields, then run scripts/promote_case_study.py SLUG.",
-  "updated_at": "2026-12-21T01:32:27+00:00",
+  "updated_at": "2026-12-21T06:42:46+00:00",
   "dismissed": [],
   "drafts": [
     {
@@ -483,6 +483,96 @@
       "reporting_note": "",
       "why_it_matters": "",
       "score": 32.29,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "girls-ace-ssc-again",
+      "source_path": "stories/girls-ace-ssc-again/",
+      "source_title": "Girls ace SSC again",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/education/news/girls-ace-ssc-again-3608516",
+      "date_published": "2024-05-12",
+      "coauthors": [
+        "Mohiuddin Alamgir"
+      ],
+      "figures": [
+        [
+          "80.94 percent",
+          "of last year"
+        ],
+        [
+          "85 percent",
+          "of the girls passed the SSC exams"
+        ],
+        [
+          "88 percent",
+          "of the students passed English and Mathematics this year"
+        ]
+      ],
+      "evidence": [
+        "Girls have done better than boys in terms of pass rate in the SSC exams eight years in a row, and they have also outdone boys in achieving GPA-5 for seven consecutive years.",
+        "The results of SSC exams, released yesterday, show a rise in pass rate -- to 83.77 percent from 80.94 percent of last year.",
+        "The number of students achieving GPA-5 and schools with cent percent pass rate have also increased."
+      ],
+      "voice": [],
+      "related": [],
+      "topics": [
+        "Education"
+      ],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 30.54,
+      "needs": [
+        "title",
+        "description",
+        "question",
+        "reporting_note",
+        "why_it_matters"
+      ]
+    },
+    {
+      "status": "draft",
+      "slug": "middle-class-squeezed",
+      "source_path": "stories/middle-class-squeezed/",
+      "source_title": "Middle class squeezed",
+      "source_url": "https://www.thedailystar.net/news/bangladesh/news/middle-class-squeezed-4291546",
+      "date_published": "2026-10-06",
+      "coauthors": [
+        "Sajjad Hossain"
+      ],
+      "figures": [
+        [
+          "8.26 percent",
+          "in August means prices are still rising"
+        ],
+        [
+          "8.05 percent",
+          "year on year in August"
+        ]
+      ],
+      "evidence": [
+        "Delwar Hossain, a 52-year-old pickup driver in Dhaka, spent about 40 minutes in a queue yesterday to buy 4kg of flour at a subsidised government truck sale for Tk 110.",
+        "His wife, who used to focus solely on the household task, has started sewing clothes for neighbours, earning an additional Tk 5,000 a month on top of his Tk 20,000-25,000 income.",
+        "The inflation of 8.26 percent in August means prices are still rising, only more slowly."
+      ],
+      "voice": [],
+      "related": [],
+      "topics": [],
+      "title": "",
+      "description": "",
+      "question": "",
+      "reporting_note": "",
+      "why_it_matters": "",
+      "score": 28.38,
       "needs": [
         "title",
         "description",
