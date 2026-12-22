@@ -93,7 +93,7 @@ const t=d.querySelector('.epaper-toolbar-title');if(t){t.querySelector('strong')
 const cols=d.querySelector('.epaper-columns');
 if(cols&&!cols.querySelector('.ep-pull')){const ps=[...cols.querySelectorAll('p')];
  const q=ps.find(p=>/^[\u201c"]/.test(p.textContent.trim())&&p.textContent.length>50&&p.textContent.length<260);
- if(q&&ps.length>6){const m=/^[\u201c"]([^\u201d"]+)[\u201d"]/.exec(q.textContent.trim());if(m){const b=document.createElement('blockquote');b.className='ep-pull';b.setAttribute('aria-hidden','true');b.textContent='\u201c'+m[1].trim()+'\u201d';const qi=ps.indexOf(q);let ai=qi<ps.length/2?Math.min(ps.length-2,qi+Math.max(6,Math.floor(ps.length/3))):Math.max(1,qi-Math.max(6,Math.floor(ps.length/3)));if(Math.abs(ai-qi)>=4)ps[ai].after(b)}}}
+ if(q&&ps.length>6){const m=/^[\u201c"]([^\u201d"]+)[\u201d"]/.exec(q.textContent.trim());if(m){const b=document.createElement('blockquote');b.className='ep-pull';b.setAttribute('aria-hidden','true');b.textContent='\u201c'+m[1].trim().replace(/[,;:\s]+$/,'').replace(/([^.!?])$/,'$1.')+'\u201d';const qi=ps.indexOf(q);let ai=qi<ps.length/2?Math.min(ps.length-2,qi+Math.max(6,Math.floor(ps.length/3))):Math.max(1,qi-Math.max(6,Math.floor(ps.length/3)));if(Math.abs(ai-qi)>=4)ps[ai].after(b)}}}
 let zt;d.addEventListener('click',e=>{const s=d.querySelector('.epaper-sheet');if(s&&e.target.closest&&e.target.closest('[data-epaper-zoom-in],[data-epaper-zoom-out],[data-epaper-fit]')){s.classList.add('ep-zoom');clearTimeout(zt);zt=setTimeout(()=>s.classList.remove('ep-zoom'),400)}},true);
 })();
 """
