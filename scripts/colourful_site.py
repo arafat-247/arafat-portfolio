@@ -17,7 +17,7 @@ from theme import THEME, apply_theme, inner_extra
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 ASSET_DIR = DIST / 'assets' / 'colourful'
-VERSION = '14'
+VERSION = '15'
 
 # The new style is live for phones only for now (the user's choice on 2026-12-19).
 # Computer-width screens keep the existing design until it is approved.
@@ -509,9 +509,10 @@ def main() -> None:
     if not DIST.is_dir():
         raise FileNotFoundError('dist does not exist; run the build first')
     ASSET_DIR.mkdir(parents=True, exist_ok=True)
-    (ASSET_DIR / 'site.css').write_text(phone_only_css(), encoding='utf-8')
+    from menu_motion import MENU_CSS, MENU_JS
+    (ASSET_DIR / 'site.css').write_text(phone_only_css() + '\n' + MENU_CSS, encoding='utf-8')
     limit = '100000' if ALL_WIDTHS else str(PHONE_MAX)
-    (ASSET_DIR / 'site.js').write_text(JS.replace('__PHONE_MAX__', limit) + '\n', encoding='utf-8')
+    (ASSET_DIR / 'site.js').write_text(JS.replace('__PHONE_MAX__', limit) + '\n' + MENU_JS, encoding='utf-8')
     changed = sum(skin(p) for p in DIST.rglob('*.html') if 'admin' not in p.relative_to(DIST).parts)
     print(f'Colourful skin applied to {changed} inner pages')
 
