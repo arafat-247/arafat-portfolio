@@ -86,7 +86,11 @@ jobs:
           python scripts/finish_site.py
           python scripts/colourful_site.py
           python scripts/search_share_polish.py
+          python scripts/read_next.py
+          python scripts/fast_indexing.py build
           python scripts/validate.py
+      - name: Keep a copy of the live sitemap to spot new pages
+        run: curl -fsS https://arafatrahaman.com/sitemap.xml -o /tmp/old-sitemap.xml || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -94,3 +98,6 @@ jobs:
       - name: Deploy public portfolio
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Tell search engines about new pages
+        continue-on-error: true
+        run: python scripts/fast_indexing.py ping /tmp/old-sitemap.xml
