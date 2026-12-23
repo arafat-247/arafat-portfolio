@@ -15,6 +15,9 @@ MENU_CSS = r"""
 .cx-logo span{display:inline-block;animation:cxDot .6s .5s backwards}
 .cx-logo:hover span{transform:translateY(-3px);transition:transform .2s}
 .cx-links{position:relative}
+.cx-links a,.cx-logo{white-space:nowrap}
+.nb-nav a.nb-beyond{grid-column:1/-1}
+@media(min-width:1000px) and (max-width:1079px){.cx-links a{padding:8px 8px!important;font-size:13px!important}}
 .cx-links a{position:relative;z-index:1;animation:cxRise .4s backwards;background:transparent!important;transition:color .3s!important}
 .cx-links a.cx-hot{color:var(--cx-teal)!important}
 .cx-ind{position:absolute;z-index:0;top:0;height:100%;left:0;width:0;border-radius:999px;background:#eee7da;opacity:0;transition:left .4s cubic-bezier(.2,.8,.2,1),width .4s cubic-bezier(.2,.8,.2,1),opacity .25s}
@@ -42,7 +45,7 @@ MENU_JS = r"""
 const bar=document.querySelector('.cx-bar');if(!bar)return;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const sec=document.body.dataset.section||'';
-const map={about:'about/',work:'all-work/',reporting:'reporting/',opinion:'opinion/',thoughts:'thoughts/',photography:'photography/','case-studies':'case-studies/',collections:'collections/',contact:'contact/'};
+const map={about:'about/',work:'all-work/',reporting:'reporting/',opinion:'opinion/',thoughts:'thoughts/',photography:'photography/','case-studies':'case-studies/',collections:'collections/',contact:'contact/',beyond:'beyond-the-newsroom/'};
 const want=map[sec];
 document.querySelectorAll('.cx-links a,.cx-menu-panel a').forEach(a=>{if(want&&(a.getAttribute('href')||'').endsWith(want))a.classList.add('cx-on')});
 const nav=bar.querySelector('.cx-links');

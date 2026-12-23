@@ -87,6 +87,7 @@ jobs:
           python scripts/colourful_site.py
           python scripts/search_share_polish.py
           python scripts/read_next.py
+          python scripts/projects_page.py
           python scripts/epaper_print.py
           python scripts/fast_indexing.py build
           python scripts/validate.py
