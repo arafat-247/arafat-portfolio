@@ -110,7 +110,8 @@ def build_page() -> bool:
           'url': f'{SITE}/beyond-the-newsroom/', 'name': TITLE, 'description': DESC,
           'isPartOf': {'@type': 'WebSite', '@id': f'{SITE}/#website', 'url': f'{SITE}/'},
           'hasPart': {'@type': 'WebSite', 'name': 'chupichupi', 'url': 'https://chupichupi.xyz/',
-                      'creator': {'@type': 'Person', 'name': 'Arafat Rahaman', 'url': f'{SITE}/about/'}}}
+                      'creator': {'@type': 'Person', '@id': f'{SITE}/about/#person', 'name': 'Arafat Rahaman', 'url': f'{SITE}/about/'},
+                      'publisher': {'@id': 'https://chupichupi.xyz/#organization'}}}
     s = re.sub(r'<script type="application/ld\+json">.*?</script>',
                '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', s, count=1, flags=re.S)
     s = s.replace('data-section="contact"', 'data-section="beyond"').replace('data-page="contact-index-html"', 'data-page="beyond-the-newsroom-index-html"')
@@ -147,6 +148,24 @@ def add_links(path: Path) -> bool:
     new = new.replace('<body ', '<body data-projects-links="1" ', 1)
     path.write_text(new, encoding='utf-8')
     return True
+
+
+ORG_LD = {'@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://chupichupi.xyz/#organization',
+          'name': 'chupichupi', 'alternateName': 'চুপিচুপি', 'url': 'https://chupichupi.xyz/',
+          'description': 'A free anonymous chat site made in Bangladesh, in Bangla, English or Banglish.',
+          'foundingDate': '2026-12-17', 'areaServed': 'Bangladesh',
+          'founder': {'@type': 'Person', '@id': f'{SITE}/about/#person', 'name': 'Arafat Rahaman', 'url': f'{SITE}/about/'}}
+ORG_TAG = ('<script type="application/ld+json" data-founder-ld="1">'
+           + json.dumps(ORG_LD, ensure_ascii=False) + '</script>')
+
+
+def add_founder_ld(path: Path) -> None:
+    """Tell search engines that Arafat Rahaman founded chupichupi. Nothing visible changes."""
+    if not path.is_file():
+        return
+    s = path.read_text(encoding='utf-8')
+    s = re.sub(r'<script type="application/ld\+json" data-founder-ld="1">.*?</script>', '', s, flags=re.S)
+    path.write_text(s.replace('</head>', ORG_TAG + '</head>', 1), encoding='utf-8')
 
 
 def add_section_bits() -> None:
@@ -222,6 +241,8 @@ def main() -> None:
     linked = sum(add_links(p) for p in pages)
     add_section_bits()
     add_home()
+    add_founder_ld(DIST / 'about' / 'index.html')
+    add_founder_ld(DIST / 'beyond-the-newsroom' / 'index.html')
     add_to_sitemap()
     print(f'Beyond the newsroom page {"added" if made else "skipped"}; links added to {linked} pages')
 
