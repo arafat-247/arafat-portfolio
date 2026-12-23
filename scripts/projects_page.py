@@ -84,6 +84,8 @@ CSS = '''<style data-projects-style>
 .researchlist li{display:grid;gap:5px;align-content:start;padding:14px 16px;border-radius:16px;background:var(--cx-cream,#ddd3c1)}
 .researchlist a{font:800 15.5px/1.3 var(--cx-sans);color:var(--cx-ink,#0b2f2b);text-decoration:none}
 .researchlist a:hover{text-decoration:underline}
+.researchlist a.doilink{font:700 12.5px/1.3 var(--cx-sans);color:var(--cx-coral-ink,#8e4a35);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.researchlist small{display:block;padding:2px 0}
 .researchlist span{font:500 13.5px/1.45 var(--cx-sans);color:var(--cx-soft,#3f5b57)}
 .researchlist small{font:600 12px/1.3 var(--cx-sans);color:var(--cx-soft,#55706c);overflow-wrap:anywhere}
 @media(max-width:900px){.projectfeatures{grid-template-columns:1fr 1fr}}
@@ -117,7 +119,7 @@ def research_html() -> str:
         meta = ' · '.join(x for x in (p.get('status', ''), f'{d} {MONTHS[m - 1]} {y}', p.get('venue', '')) if x)
         co = f'<span>With {esc(", ".join(p["coauthors"]))}</span>' if p.get('coauthors') else ''
         items.append(f'<li><a href="{esc(url)}" rel="noopener">{esc(p["title"])}</a><span>{esc(meta)}</span>{co}'
-                     f'<small>DOI {esc(p["doi"])}</small></li>')
+                     f'<small>DOI: <a class="doilink" href="{esc(url)}" rel="noopener">{esc(p["doi"])}</a></small></li>')
     return ('<section class="projectsec projectresearch" id="research" aria-labelledby="pj-research">'
             '<span class="eyebrow">Research</span><h2 id="pj-research">Academic research</h2>'
             f'<p>Papers on Bangladesh\'s secondary schools and on trust in the press, with DOI links.</p>'
