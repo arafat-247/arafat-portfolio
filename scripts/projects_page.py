@@ -17,10 +17,10 @@ SITE = 'https://arafatrahaman.com'
 MARK = 'data-projects="1"'
 
 TITLE = 'Beyond the newsroom — Arafat Rahaman'
-DESC = ('Work by Arafat Rahaman beyond the newsroom, including chupichupi, '
-        'an anonymous chat site they founded and designed.')
+DESC = ('Work by Arafat Rahaman beyond the newsroom: chupichupi, '
+        'an anonymous chat site they founded and designed, and their academic research.')
 
-MAIN = '''<main id="main"><section class="page projectspage" data-projects="1"><header class="pageintro" data-cx-word="BEYOND"><div><span class="eyebrow">Outside my reporting</span><h1>Beyond the newsroom</h1><p>Work outside my journalism that I founded, designed and run.</p></div></header>
+MAIN = '''<main id="main"><section class="page projectspage" data-projects="1"><header class="pageintro" data-cx-word="BEYOND"><div><span class="eyebrow">Outside my reporting</span><h1>Beyond the newsroom</h1><p>Work outside my journalism: a chat site I founded and designed, and my academic research.</p></div></header>
 <article class="projectcard"><a class="projectshot" href="https://chupichupi.xyz/" rel="noopener" aria-label="Open chupichupi"><img src="../assets/projects/chupichupi.webp" alt="The chupichupi welcome page" width="1266" height="800" loading="lazy" decoding="async"></a>
 <div class="projectcopy"><span class="eyebrow">Founder and designer</span><h2>chupichupi</h2>
 <p class="projecttag" lang="bn">চুপিচুপি বলো, কেউ জেনে যাবে!</p>
@@ -43,7 +43,7 @@ MAIN = '''<main id="main"><section class="page projectspage" data-projects="1"><
 <figure><img src="../assets/projects/chupichupi-phone-welcome.webp" alt="chupichupi welcome page on a phone" width="405" height="717" loading="lazy" decoding="async"><figcaption>The welcome page on a phone</figcaption></figure>
 <figure><img src="../assets/projects/chupichupi-phone-about.webp" alt="chupichupi About page on a phone" width="405" height="717" loading="lazy" decoding="async"><figcaption>The About page: what it offers and who it is for</figcaption></figure>
 <div class="projectvisit"><p>chupichupi works in any phone browser. There is no app to install.</p><a class="projectlink" href="https://chupichupi.xyz/" rel="noopener">Visit chupichupi.xyz ↗</a></div>
-</div></section></section></main>'''
+</div></section><!--research--></section></main>'''
 
 CSS = '''<style data-projects-style>
 .projectcard{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;margin:8px 0 10px;padding:22px;border-radius:24px;background:var(--cx-card,#eee7da);border:1px solid var(--cx-line,#c9bba3)}
@@ -79,8 +79,15 @@ CSS = '''<style data-projects-style>
 .projectshots figcaption{margin-top:8px;font:500 13px/1.4 var(--cx-sans);color:var(--cx-soft,#55706c)}
 .projectvisit{align-self:center;display:grid;gap:14px;justify-items:start;padding:22px;border-radius:18px;background:var(--cx-cream,#ddd3c1)}
 .projectvisit p{margin:0;font:400 16px/1.55 var(--cx-serif)}
+.projectresearch .eyebrow{display:inline-block;margin-bottom:8px}
+.researchlist{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 0;padding:0;list-style:none}
+.researchlist li{display:grid;gap:5px;align-content:start;padding:14px 16px;border-radius:16px;background:var(--cx-cream,#ddd3c1)}
+.researchlist a{font:800 15.5px/1.3 var(--cx-sans);color:var(--cx-ink,#0b2f2b);text-decoration:none}
+.researchlist a:hover{text-decoration:underline}
+.researchlist span{font:500 13.5px/1.45 var(--cx-sans);color:var(--cx-soft,#3f5b57)}
+.researchlist small{font:600 12px/1.3 var(--cx-sans);color:var(--cx-soft,#55706c);overflow-wrap:anywhere}
 @media(max-width:900px){.projectfeatures{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.projectpair{grid-template-columns:1fr;gap:14px;margin:14px 0}.projectsec{margin:14px 0;padding:18px 16px;border-radius:18px}.projectsec h2{font-size:19px}.projectfeatures{grid-template-columns:1fr;gap:8px}.projectfeatures li{padding:12px 14px}.projectshots{grid-template-columns:1fr 1fr;gap:12px}.projectvisit{grid-column:1/-1}.projecttag{font-size:17px!important}}
+@media(max-width:760px){.projectpair{grid-template-columns:1fr;gap:14px;margin:14px 0}.projectsec{margin:14px 0;padding:18px 16px;border-radius:18px}.projectsec h2{font-size:19px}.projectfeatures{grid-template-columns:1fr;gap:8px}.projectfeatures li{padding:12px 14px}.projectshots{grid-template-columns:1fr 1fr;gap:12px}.projectvisit{grid-column:1/-1}.researchlist{grid-template-columns:1fr;gap:8px}.researchlist li{padding:12px 14px}.projecttag{font-size:17px!important}}
 @media(max-width:760px){.projectcard{grid-template-columns:1fr;gap:18px;padding:14px;border-radius:20px}.projectfacts{grid-template-columns:1fr 1fr}.projectfacts li:last-child{grid-column:1/-1}.projectcopy p{font-size:16px}}
 </style>'''
 
@@ -89,6 +96,32 @@ ABOUT_NOTE = ('<aside class="membership projectnote" aria-label="Beyond the news
               '<a href="../beyond-the-newsroom/">See it in Beyond the newsroom →</a></p></div></aside>')
 CONTACT_LINE = ('<p class="projectline">Writing about chupichupi, the anonymous chat site I founded and designed? '
                 'Use the same email. <a href="../beyond-the-newsroom/">See Beyond the newsroom →</a></p>')
+
+
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
+          'November', 'December']
+
+
+def research_html() -> str:
+    """The four papers, from content/settings.json, the same data About uses."""
+    try:
+        papers = json.loads((ROOT / 'content' / 'settings.json').read_text(encoding='utf-8')).get('research') or []
+    except (OSError, ValueError):
+        return ''
+    if not papers:
+        return ''
+    items = []
+    for p in papers:
+        url = 'https://doi.org/' + p['doi']
+        y, m, d = (int(x) for x in p['date'].split('-'))
+        meta = ' · '.join(x for x in (p.get('status', ''), f'{d} {MONTHS[m - 1]} {y}', p.get('venue', '')) if x)
+        co = f'<span>With {esc(", ".join(p["coauthors"]))}</span>' if p.get('coauthors') else ''
+        items.append(f'<li><a href="{esc(url)}" rel="noopener">{esc(p["title"])}</a><span>{esc(meta)}</span>{co}'
+                     f'<small>DOI {esc(p["doi"])}</small></li>')
+    return ('<section class="projectsec projectresearch" id="research" aria-labelledby="pj-research">'
+            '<span class="eyebrow">Research</span><h2 id="pj-research">Academic research</h2>'
+            f'<p>Papers on Bangladesh\'s secondary schools and on trust in the press, with DOI links.</p>'
+            f'<ul class="researchlist">{"".join(items)}</ul></section>')
 
 
 def esc(s: str) -> str:
@@ -116,7 +149,8 @@ def build_page() -> bool:
                '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', s, count=1, flags=re.S)
     s = s.replace('data-section="contact"', 'data-section="beyond"').replace('data-page="contact-index-html"', 'data-page="beyond-the-newsroom-index-html"')
     s = re.sub(r'\saria-current="page"', '', s)
-    s = re.sub(r'<main id="main">.*?</main>', lambda m: MAIN, s, count=1, flags=re.S)
+    main = MAIN.replace('<!--research-->', research_html())
+    s = re.sub(r'<main id="main">.*?</main>', lambda m: main, s, count=1, flags=re.S)
     s = re.sub(r'<style data-projects-style>.*?</style>', '', s, flags=re.S)
     s = re.sub(r'<p class="projectline">.*?</p>', '', s, flags=re.S)
     s = s.replace('</head>', CSS + '</head>', 1)
