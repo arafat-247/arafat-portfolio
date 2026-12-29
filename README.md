@@ -39,3 +39,10 @@ Python 3.12+ is sufficient for build/import. Node is only needed to run the Java
 Do not treat Actions cache as an archive, overwrite `content/` with an old release, or force-push over editorial changes. Keep offline backups. Public-repository drafts are not confidential.
 
 See [VALIDATION.md](VALIDATION.md) for what has and has not been tested. Original publisher attribution is preserved for manual imports; verify republication permission before use.
+
+### Reporting guides
+
+The final deploy workflow builds topical pages in `scripts/seo_postprocess.py`.
+Edit `GUIDES` and `NOTES` in `scripts/reporting_guides.py` using permanent byline IDs.
+Run `python scripts/reporting_guides.py` after the e-paper pass on a fresh build.
+It links the guides and places editorial context outside the syndicated text.

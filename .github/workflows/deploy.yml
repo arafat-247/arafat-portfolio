@@ -89,6 +89,7 @@ jobs:
           python scripts/read_next.py
           python scripts/projects_page.py
           python scripts/epaper_print.py
+          python scripts/reporting_guides.py
           python scripts/fast_indexing.py build
           python scripts/validate.py
       - name: Keep a copy of the live sitemap to spot new pages

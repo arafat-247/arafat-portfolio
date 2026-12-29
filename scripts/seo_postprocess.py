@@ -24,12 +24,17 @@ BODYCOPY = re.compile(r'<div class="bodycopy">(.*?)</div>', re.I | re.S)
 TITLE_TAG = re.compile(r'<title>.*?</title>', re.I | re.S)
 MAIN = re.compile(r'<main id="main">.*?</main>', re.I | re.S)
 
+if __package__:
+    from .reporting_guides import GUIDES
+else:
+    from reporting_guides import GUIDES
+
 TOPICS = (
     {
         "slug": "education",
-        "title": "Education reporting",
+        "title": "Education in Bangladesh",
         "short": "Education",
-        "description": "Selected reporting and analysis on schools, curricula, teachers, students and education policy in Bangladesh.",
+        "description": "Arafat Rahaman reports on education in Bangladesh, from teacher shortages and school libraries to exams, university admissions and policy changes.",
         "terms": (
             "education", "school", "teacher", "student", "textbook", "curriculum", "ssc", "hsc",
             "university", "college", "madrasa", "ugc", "nctb", "admission", "academic", "primary",
@@ -69,9 +74,11 @@ TOPICS = (
             "gpa-5", "gpa 5", "percent", "percentage", "results", "official report", "report says",
         ),
     },
-)
+) + GUIDES
 
 ARCHIVE_DESCRIPTIONS = {
+    "/": "Arafat Rahaman is a journalist at The Daily Star in Bangladesh. Explore his reporting on education, campus politics, human rights and public spending.",
+    "/about/": "Meet Arafat Rahaman, staff reporter at The Daily Star. Read about his journalism career in Dhaka and Rajshahi, reporting interests and published work.",
     "/reporting/": "Reports, interviews and features by Arafat Rahaman on education, public institutions, rights, social policy and accountability in Bangladesh.",
     "/opinion/": "Opinion, analysis and commentary by Arafat Rahaman on education, governance, rights, public institutions and accountability in Bangladesh.",
     "/thoughts/": "Personal essays, reflections and field notes by Arafat Rahaman on journalism, public life, sport, culture and everyday experience in Bangladesh.",
@@ -306,6 +313,8 @@ def add_breadcrumbs() -> int:
 
 
 def topic_matches(record: dict, topic: dict) -> bool:
+    if "ids" in topic:
+        return record.get("credit_type") == "byline" and record.get("id") in topic["ids"]
     haystack = " ".join(
         str(record.get(key, "")) for key in ("title", "excerpt", "category")
     ).casefold()
@@ -341,6 +350,8 @@ def build_topic_hubs() -> tuple[int, list[str]]:
     for topic in TOPICS:
         matches = [record for record in records if topic_matches(record, topic)]
         matches = matches[:80]
+        if "ids" in topic and not matches:
+            continue
         cards = []
         for record in matches:
             date = html_lib.escape(str(record.get("date_published", ""))[:10])
@@ -359,7 +370,7 @@ def build_topic_hubs() -> tuple[int, list[str]]:
             '<section class="page topicpage"><header class="pageintro topicintro"><div>'
             '<span class="eyebrow">Reporting topic</span>'
             f'<h1>{html_lib.escape(topic["title"])}</h1><p>{html_lib.escape(topic["description"])}</p>'
-            f'<p class="topiccount">{len(matches)} selected pieces</p></div></header>'
+            f'<p class="topiccount"><a href="/about/">Arafat Rahaman</a> · {len(matches)} selected pieces</p></div></header>'
             f'<div class="work-list">{listing}</div>'
             '<p><a class="textlink" href="/all-work/">Browse the complete portfolio index →</a></p></section>'
         )
