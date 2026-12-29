@@ -32,6 +32,11 @@ def unique(values):
     return result
 
 
+def orcid_id(social):
+    match = re.fullmatch(r"https://orcid[.]org/([0-9]{4}(?:-[0-9]{4}){2}-[0-9]{3}[0-9X])/?", social.get("orcid") or "")
+    return match.group(1) if match else ""
+
+
 def enrich_person(person, config):
     base = config["site_url"].rstrip("/")
     profile_url = base + "/about/"
@@ -77,6 +82,12 @@ def enrich_person(person, config):
             social.get("flickr"),
         ]),
     })
+
+    if identifier := orcid_id(social):
+        person["identifier"] = {
+            "@type": "PropertyValue", "propertyID": "ORCID",
+            "value": identifier, "url": social["orcid"],
+        }
 
     portrait = config.get("portrait")
     if portrait:
@@ -197,7 +208,7 @@ def enrich_about(document, config):
         labels = [
             ("The Daily Star author profile", social.get("daily_star")),
             ("Muck Rack", social.get("muck_rack")),
-            ("ORCID", social.get("orcid")),
+            (f"ORCID iD {orcid_id(social)}", social.get("orcid")),
             ("ResearchGate", social.get("researchgate")),
             ("LinkedIn", social.get("linkedin")),
         ]

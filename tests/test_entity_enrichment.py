@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.enrich_entity import enrich_person, replace_jsonld
+from scripts.enrich_entity import enrich_about, enrich_person, replace_jsonld
 
 
 class EntityEnrichmentTests(unittest.TestCase):
@@ -23,6 +23,13 @@ class EntityEnrichmentTests(unittest.TestCase):
                 "linkedin": "https://bd.linkedin.com/in/arafat-rahaman",
             },
         }
+
+    def test_orcid_is_visible_and_structured(self):
+        identifier = "0009-0008-9115-0034"
+        self.config["social"]["orcid"] = "https://orcid.org/" + identifier
+        self.assertEqual(enrich_person({}, self.config)["identifier"]["value"], identifier)
+        page = enrich_about('<section class="coverage"></section>', self.config)
+        self.assertIn(f"ORCID iD {identifier}</a>", page)
 
     def test_person_has_stable_entity_id_and_identity_links(self):
         person = enrich_person({}, self.config)
